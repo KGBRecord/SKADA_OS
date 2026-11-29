@@ -1,0 +1,417 @@
+D/AndroidRuntime( 3517): 
+D/AndroidRuntime( 3517): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3517): CheckJNI is ON
+D/dalvikvm( 3517): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3517): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3517): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3517): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3517): Calling main entry com.android.commands.am.Am
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 3517): Shutting down VM
+I/ActivityManager( 1366): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 3517
+I/LocationManagerService( 1366): remove gps (pid 1961), next minTime = 2000
+I/AndroidRuntime( 3517): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 3517): GC_CONCURRENT freed 97K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/LocationManagerService( 1366): request gps (pid 1961) 1000 1000
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+--
+D/AndroidRuntime( 3536): 
+D/AndroidRuntime( 3536): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3536): CheckJNI is ON
+D/dalvikvm( 3536): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3536): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3536): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3536): Added shared lib libnativehelper.so 0x0
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 3536): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3536): Shutting down VM
+I/AndroidRuntime( 3536): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 3536): GC_CONCURRENT freed 97K, 77% free 476K/2048K, paused 1ms+0ms, total 1ms
+I/ActivityManager( 1366): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 3536
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+I/LocationManagerService( 1366): remove gps (pid 1961), next minTime = 2000
+I/LocationManagerService( 1366): request gps (pid 1961) 1000 1000
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+--
+D/AndroidRuntime( 3548): 
+D/AndroidRuntime( 3548): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3548): CheckJNI is ON
+D/dalvikvm( 3548): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3548): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3548): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3548): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3548): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3548): Shutting down VM
+I/ActivityManager( 1366): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 3548
+I/LocationManagerService( 1366): remove gps (pid 1961), next minTime = 2000
+D/dalvikvm( 3548): GC_CONCURRENT freed 97K, 77% free 476K/2048K, paused 0ms+1ms, total 1ms
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+I/LocationManagerService( 1366): request gps (pid 1961) 1000 1000
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+--
+D/AndroidRuntime( 3564): 
+D/AndroidRuntime( 3564): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3564): CheckJNI is ON
+D/dalvikvm( 3564): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3564): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3564): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3564): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3564): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3564): Shutting down VM
+D/dalvikvm( 3564): GC_CONCURRENT freed 97K, 77% free 476K/2048K, paused 0ms+0ms, total 1ms
+I/AndroidRuntime( 3564): NOTE: attach of thread 'Binder_3' failed
+I/ActivityManager( 1366): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 3564
+I/LocationManagerService( 1366): remove gps (pid 1961), next minTime = 2000
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+I/LocationManagerService( 1366): request gps (pid 1961) 1000 1000
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+--
+D/AndroidRuntime( 3576): 
+D/AndroidRuntime( 3576): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3576): CheckJNI is ON
+D/dalvikvm( 3576): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3576): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3576): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3576): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3576): Calling main entry com.android.commands.input.Input
+D/AndroidRuntime( 3576): Shutting down VM
+D/dalvikvm( 3576): GC_CONCURRENT freed 95K, 79% free 436K/2048K, paused 0ms+0ms, total 1ms
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 3590): 
+D/AndroidRuntime( 3590): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3590): CheckJNI is ON
+D/dalvikvm( 3590): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3590): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3590): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3590): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3590): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3590): Shutting down VM
+I/AndroidRuntime( 3590): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 3590): GC_CONCURRENT freed 97K, 77% free 476K/2048K, paused 0ms+0ms, total 1ms
+I/ActivityManager( 1366): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 3590
+I/LocationManagerService( 1366): remove gps (pid 1961), next minTime = 2000
+I/LocationManagerService( 1366): request gps (pid 1961) 1000 1000
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+--
+D/AndroidRuntime( 3606): 
+D/AndroidRuntime( 3606): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3606): CheckJNI is ON
+D/dalvikvm( 3606): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3606): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3606): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3606): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3606): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3606): Shutting down VM
+D/dalvikvm( 3606): GC_CONCURRENT freed 97K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/AndroidRuntime( 3606): NOTE: attach of thread 'Binder_3' failed
+I/ActivityManager( 1366): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 3606
+I/LocationManagerService( 1366): remove gps (pid 1961), next minTime = 2000
+I/LocationManagerService( 1366): request gps (pid 1961) 1000 1000
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+D/dalvikvm( 1961): GC_CONCURRENT freed 13208K, 61% free 21370K/53895K, paused 11ms+2ms, total 21ms
+D/dalvikvm( 1961): WAIT_FOR_CONCURRENT_GC blocked 7ms
+D/dalvikvm( 1961): WAIT_FOR_CONCURRENT_GC blocked 12ms
+D/dalvikvm( 1961): GC_FOR_ALLOC freed 814K, 59% free 22418K/53895K, paused 4ms, total 4ms
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+D/dalvikvm( 1961): GC_CONCURRENT freed 1097K, 57% free 23251K/53895K, paused 17ms+1ms, total 22ms
+D/dalvikvm( 1961): WAIT_FOR_CONCURRENT_GC blocked 4ms
+D/dalvikvm( 1961): WAIT_FOR_CONCURRENT_GC blocked 3ms
+--
+D/AndroidRuntime( 3629): 
+D/AndroidRuntime( 3629): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3629): CheckJNI is ON
+D/dalvikvm( 3629): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3629): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3629): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3629): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3629): Calling main entry com.android.commands.input.Input
+I/Input   ( 3629): InjectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=646109, downTime=646109, deviceId=-1, source=0x101 }
+I/Input   ( 3629): InjectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=646109, downTime=646109, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 3629): Shutting down VM
+I/AndroidRuntime( 3629): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 3629): GC_CONCURRENT freed 98K, 79% free 440K/2048K, paused 0ms+0ms, total 0ms
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+--
+D/AndroidRuntime( 3641): 
+D/AndroidRuntime( 3641): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3641): CheckJNI is ON
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+D/dalvikvm( 3641): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3641): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3641): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3641): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3641): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3641): Shutting down VM
+I/ActivityManager( 1366): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 3641
+D/dalvikvm( 3641): GC_CONCURRENT freed 97K, 77% free 476K/2048K, paused 0ms+0ms, total 1ms
+I/LocationManagerService( 1366): remove gps (pid 1961), next minTime = 2000
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+D/dalvikvm( 1961): GC_CONCURRENT freed 1458K, 40% free 32676K/53895K, paused 11ms+1ms, total 19ms
+I/LocationManagerService( 1366): request gps (pid 1961) 1000 1000
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+--
+D/AndroidRuntime( 3660): 
+D/AndroidRuntime( 3660): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3660): CheckJNI is ON
+D/dalvikvm( 3660): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3660): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3660): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3660): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3660): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3660): Shutting down VM
+I/AndroidRuntime( 3660): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 3660): GC_CONCURRENT freed 97K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1366): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 3660
+I/LocationManagerService( 1366): remove gps (pid 1961), next minTime = 2000
+I/LocationManagerService( 1366): request gps (pid 1961) 1000 1000
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+--
+D/AndroidRuntime( 3676): 
+D/AndroidRuntime( 3676): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3676): CheckJNI is ON
+D/dalvikvm( 3676): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3676): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3676): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3676): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3676): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3676): Shutting down VM
+I/AndroidRuntime( 3676): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 3676): GC_CONCURRENT freed 97K, 77% free 476K/2048K, paused 0ms+0ms, total 1ms
+I/ActivityManager( 1366): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 3676
+I/LocationManagerService( 1366): remove gps (pid 1961), next minTime = 2000
+I/LocationManagerService( 1366): request gps (pid 1961) 1000 1000
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+D/dalvikvm( 1961): GC_FOR_ALLOC freed 13549K, 62% free 20614K/53895K, paused 5ms, total 5ms
+D/dalvikvm( 1961): GC_CONCURRENT freed 449K, 59% free 22211K/53895K, paused 11ms+0ms, total 17ms
+D/dalvikvm( 1961): WAIT_FOR_CONCURRENT_GC blocked 4ms
+D/dalvikvm( 1961): WAIT_FOR_CONCURRENT_GC blocked 5ms
+D/dalvikvm( 1961): GC_FOR_ALLOC freed 1160K, 58% free 22963K/53895K, paused 3ms, total 3ms
+D/dalvikvm( 1961): GC_CONCURRENT freed 1129K, 56% free 23764K/53895K, paused 1ms+1ms, total 5ms
+--
+D/AndroidRuntime( 3695): 
+D/AndroidRuntime( 3695): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3695): CheckJNI is ON
+D/dalvikvm( 3695): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3695): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3695): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3695): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3695): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3695): Shutting down VM
+D/dalvikvm( 3695): GC_CONCURRENT freed 96K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1366): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 3695
+I/AndroidRuntime( 3695): NOTE: attach of thread 'Binder_1' failed
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+I/LocationManagerService( 1366): remove gps (pid 1961), next minTime = 2000
+I/LocationManagerService( 1366): request gps (pid 1961) 1000 1000
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+--
+D/AndroidRuntime( 3712): 
+D/AndroidRuntime( 3712): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3712): CheckJNI is ON
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+D/dalvikvm( 3712): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3712): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3712): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3712): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3712): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3712): Shutting down VM
+D/dalvikvm( 3712): GC_CONCURRENT freed 97K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1366): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 3712
+I/LocationManagerService( 1366): remove gps (pid 1961), next minTime = 2000
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+I/LocationManagerService( 1366): request gps (pid 1961) 1000 1000
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+--
+D/AndroidRuntime( 3731): 
+D/AndroidRuntime( 3731): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3731): CheckJNI is ON
+D/dalvikvm( 3731): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3731): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3731): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3731): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3731): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3731): Shutting down VM
+D/dalvikvm( 3731): GC_CONCURRENT freed 97K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/AndroidRuntime( 3731): NOTE: attach of thread 'Binder_3' failed
+I/ActivityManager( 1366): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 3731
+I/LocationManagerService( 1366): remove gps (pid 1961), next minTime = 2000
+I/LocationManagerService( 1366): request gps (pid 1961) 1000 1000
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+--
+D/AndroidRuntime( 3748): 
+D/AndroidRuntime( 3748): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3748): CheckJNI is ON
+D/dalvikvm( 3748): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3748): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3748): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3748): Added shared lib libnativehelper.so 0x0
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 3748): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3748): Shutting down VM
+I/AndroidRuntime( 3748): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 3748): GC_CONCURRENT freed 97K, 77% free 476K/2048K, paused 1ms+0ms, total 1ms
+I/ActivityManager( 1366): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 3748
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+I/LocationManagerService( 1366): remove gps (pid 1961), next minTime = 2000
+I/LocationManagerService( 1366): request gps (pid 1961) 1000 1000
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+--
+D/AndroidRuntime( 3766): 
+D/AndroidRuntime( 3766): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3766): CheckJNI is ON
+D/dalvikvm( 3766): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3766): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3766): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3766): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3766): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3766): Shutting down VM
+I/AndroidRuntime( 3766): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 3766): GC_CONCURRENT freed 97K, 77% free 476K/2048K, paused 0ms+0ms, total 1ms
+I/ActivityManager( 1366): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 3766
+I/LocationManagerService( 1366): remove gps (pid 1961), next minTime = 2000
+I/LocationManagerService( 1366): request gps (pid 1961) 1000 1000
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+--
+D/AndroidRuntime( 3800): 
+D/AndroidRuntime( 3800): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3800): CheckJNI is ON
+D/dalvikvm( 3800): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3800): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3800): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3800): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3800): Calling main entry com.android.commands.am.Am
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 3800): Shutting down VM
+I/ActivityManager( 1366): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 3800
+D/dalvikvm( 3800): GC_CONCURRENT freed 97K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/AndroidRuntime( 3800): NOTE: attach of thread 'Binder_3' failed
+I/LocationManagerService( 1366): remove gps (pid 1961), next minTime = 2000
+I/LocationManagerService( 1366): request gps (pid 1961) 1000 1000
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+--
+D/AndroidRuntime( 3815): 
+D/AndroidRuntime( 3815): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3815): CheckJNI is ON
+D/dalvikvm( 3815): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3815): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3815): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3815): Added shared lib libnativehelper.so 0x0
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 3815): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3815): Shutting down VM
+D/dalvikvm( 3815): GC_CONCURRENT freed 97K, 77% free 476K/2048K, paused 0ms+0ms, total 1ms
+I/ActivityManager( 1366): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 3815
+I/LocationManagerService( 1366): remove gps (pid 1961), next minTime = 2000
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+I/LocationManagerService( 1366): request gps (pid 1961) 1000 1000
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1137): [com.stradaos.launcher.debug/com.stradaos.launcher.Main] updateTexImage: clearing GL error: 0x502
