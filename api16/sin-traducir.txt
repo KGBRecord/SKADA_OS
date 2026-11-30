@@ -1,0 +1,24 @@
+--------- beginning of /dev/log/main
+--------- beginning of /dev/log/system
+W/StradaI18n( 1957): ar	Android Auto
+W/StradaI18n( 1957): ar	Aurora
+W/StradaI18n( 1957): ar	CarPlay
+W/StradaI18n( 1957): ar	Carbono
+W/StradaI18n( 1957): ar	Faro
+W/StradaI18n( 1957): ar	Premium Cards
+W/StradaI18n( 1957): ar	Sport Cockpit
+W/StradaI18n( 1957): ar	StradaOS
+W/StradaI18n( 1957): ar	mph
+W/StradaI18n( 1957): en	16 days
+W/StradaI18n( 1957): en	Air filter
+W/StradaI18n( 1957): en	Android Auto
+W/StradaI18n( 1957): en	Aurora
+W/StradaI18n( 1957): en	CarPlay
+W/StradaI18n( 1957): en	Carbono
+W/StradaI18n( 1957): en	Faro
+W/StradaI18n( 1957): en	Magnetic gray
+W/StradaI18n( 1957): en	Mandatory insurance
+W/StradaI18n( 1957): en	Premium Cards
+W/StradaI18n( 1957): en	Sport Cockpit
+W/StradaI18n( 1957): en	StradaOS
+W/StradaI18n( 1957): en	mph

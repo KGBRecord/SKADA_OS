@@ -1,0 +1,25 @@
+--------- beginning of main
+11-30 08:35:53.008  2326  2326 W StradaI18n: en	Android Auto
+11-30 08:35:53.011  2326  2326 W StradaI18n: en	CarPlay
+11-30 08:35:53.034  2326  2326 W StradaI18n: en	mph
+11-30 08:35:53.043  2326  2326 W StradaI18n: en	Mandatory insurance
+11-30 08:35:53.045  2326  2326 W StradaI18n: en	16 days
+11-30 08:35:53.050  2326  2326 W StradaI18n: en	Air filter
+11-30 08:35:53.058  2326  2326 W StradaI18n: en	Bluetooth
+11-30 08:35:58.999  2326  2326 W StradaI18n: en	StradaOS
+11-30 08:35:59.032  2326  2326 W StradaI18n: en	Carbono
+11-30 08:36:03.221  2326  2326 W StradaI18n: en	Magnetic gray
+11-30 08:36:03.232  2326  2326 W StradaI18n: en	Aurora
+11-30 08:36:03.242  2326  2326 W StradaI18n: en	Faro
+11-30 08:36:03.253  2326  2326 W StradaI18n: en	Premium Cards
+11-30 08:36:03.260  2326  2326 W StradaI18n: en	Sport Cockpit
+11-30 08:36:07.529  2326  2326 W StradaI18n: ar	Android Auto
+11-30 08:36:07.533  2326  2326 W StradaI18n: ar	CarPlay
+11-30 08:36:07.556  2326  2326 W StradaI18n: ar	mph
+11-30 08:36:07.579  2326  2326 W StradaI18n: ar	Bluetooth
+11-30 08:36:13.502  2326  2326 W StradaI18n: ar	StradaOS
+11-30 08:36:13.523  2326  2326 W StradaI18n: ar	Carbono
+11-30 08:36:17.745  2326  2326 W StradaI18n: ar	Aurora
+11-30 08:36:17.755  2326  2326 W StradaI18n: ar	Faro
+11-30 08:36:17.766  2326  2326 W StradaI18n: ar	Premium Cards
+11-30 08:36:17.772  2326  2326 W StradaI18n: ar	Sport Cockpit
