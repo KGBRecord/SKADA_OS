@@ -1,0 +1,61 @@
+--------- beginning of main
+11-30 23:10:08.610  2305  2418 I StradaMapa: calle (archivo): null
+11-30 23:10:11.227  2305  2422 I StradaMapa: calle (archivo): null
+11-30 23:10:13.232  2305  2423 I StradaMapa: calle (archivo): null
+11-30 23:10:15.233  2305  2424 I StradaMapa: calle (archivo): null
+11-30 23:10:18.620  2305  2432 I StradaMapa: calle (archivo): null
+11-30 23:10:20.151  2305  2433 I StradaMapa: calle (archivo): null
+11-30 23:10:22.240  2305  2436 I StradaMapa: calle (archivo): null
+11-30 23:10:27.231  2305  2443 I StradaMapa: calle (archivo): null
+11-30 23:10:29.236  2305  2444 I StradaMapa: calle (archivo): null
+11-30 23:10:32.672  2305  2451 I StradaMapa: calle (archivo): null
+11-30 23:10:34.673  2305  2452 I StradaMapa: calle (archivo): null
+11-30 23:10:36.672  2305  2453 I StradaMapa: calle (archivo): Avenida Calle 63
+11-30 23:10:38.671  2305  2454 I StradaMapa: calle (archivo): Avenida Calle 63
+11-30 23:10:40.236  2305  2455 I StradaMapa: calle (archivo): null
+11-30 23:10:42.671  2305  2456 I StradaMapa: calle (archivo): null
+11-30 23:10:44.235  2305  2457 I StradaMapa: calle (archivo): null
+11-30 23:10:46.671  2305  2458 I StradaMapa: calle (archivo): null
+11-30 23:10:48.235  2305  2459 I StradaMapa: calle (archivo): null
+11-30 23:10:50.671  2305  2460 I StradaMapa: calle (archivo): null
+11-30 23:10:52.235  2305  2465 I StradaMapa: calle (archivo): null
+11-30 23:10:59.415  2305  2501 I StradaMapa: calle (archivo): null
+11-30 23:11:01.242  2305  2502 I StradaMapa: calle (archivo): null
+11-30 23:11:03.421  2305  2503 I StradaMapa: calle (archivo): Avenida Calle 63
+11-30 23:11:05.238  2305  2504 I StradaMapa: calle (archivo): null
+11-30 23:11:07.421  2305  2505 I StradaMapa: calle (archivo): null
+11-30 23:11:09.238  2305  2506 I StradaMapa: calle (archivo): null
+11-30 23:11:11.403  2305  2507 I StradaMapa: calle (archivo): null
+11-30 23:11:13.238  2305  2508 I StradaMapa: calle (archivo): null
+11-30 23:11:15.403  2305  2509 I StradaMapa: calle (archivo): null
+11-30 23:11:17.402  2305  2510 I StradaMapa: calle (archivo): null
+11-30 23:11:22.241  2305  2527 I StradaMapa: calle (archivo): null
+11-30 23:12:03.665  2305  2589 I StradaMapa: calle (archivo): null
+11-30 23:12:05.249  2305  2590 I StradaMapa: calle (archivo): null
+11-30 23:12:07.659  2305  2591 I StradaMapa: calle (archivo): Avenida Calle 63
+11-30 23:12:09.254  2305  2592 I StradaMapa: calle (archivo): null
+11-30 23:12:11.651  2305  2593 I StradaMapa: calle (archivo): null
+11-30 23:12:13.256  2305  2594 I StradaMapa: calle (archivo): null
+11-30 23:12:15.652  2305  2597 I StradaMapa: calle (archivo): null
+11-30 23:12:17.254  2305  2598 I StradaMapa: calle (archivo): null
+11-30 23:12:19.669  2305  2599 I StradaMapa: calle (archivo): null
+11-30 23:12:21.257  2305  2600 I StradaMapa: calle (archivo): null
+11-30 23:12:37.153  2305  2635 I StradaMapa: calle (archivo): null
+11-30 23:12:39.139  2305  2638 I StradaMapa: calle (archivo): Avenida Calle 63
+11-30 23:12:41.139  2305  2639 I StradaMapa: calle (archivo): Avenida Calle 63
+11-30 23:12:43.139  2305  2640 I StradaMapa: calle (archivo): null
+11-30 23:12:45.139  2305  2641 I StradaMapa: calle (archivo): null
+11-30 23:12:47.140  2305  2644 I StradaMapa: calle (archivo): null
+11-30 23:12:49.139  2305  2645 I StradaMapa: calle (archivo): null
+11-30 23:12:51.139  2305  2646 I StradaMapa: calle (archivo): null
+11-30 23:12:53.140  2305  2647 I StradaMapa: calle (archivo): null
+11-30 23:12:55.140  2305  2648 I StradaMapa: calle (archivo): null
+11-30 23:12:57.496  2305  2664 I StradaMapa: calle (archivo): null
+11-30 23:13:10.781  2305  2697 I StradaMapa: calle (archivo): null
+11-30 23:13:13.262  2305  2698 I StradaMapa: calle (archivo): null
+11-30 23:16:37.854  2305  3088 I StradaMapa: calle (archivo): null
+11-30 23:16:53.311  2305  3129 I StradaMapa: calle (archivo): null
+11-30 23:17:23.619  2305  3190 I StradaMapa: calle (Photon): null
+11-30 23:17:35.009  2305  3198 I StradaMapa: calle (Photon): null
+11-30 23:17:51.320  2305  3215 I StradaMapa: calle (Photon): Avenida Calle 63
+11-30 23:18:03.325  2305  3216 I StradaMapa: calle (Photon): null
