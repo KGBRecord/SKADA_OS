@@ -3,8 +3,8 @@
 # Carbono con la barra a la derecha y Premium Cards con el reproductor a la derecha (#91).
 # Uso: bloque28.sh API APK CARPETA
 API=$1; APK=$2; OUT=$3; mkdir -p $OUT
-PKG=com.stradaos.launcher.debug
-ACT=$PKG/com.stradaos.launcher.Main
+PKG=cloud.kgb_record.skada.debug
+ACT=$PKG/cloud.kgb_record.skada.Main
 adb wait-for-device
 for i in $(seq 1 100); do [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = "1" ] && break; sleep 3; done
 sleep 15
@@ -105,6 +105,6 @@ for l in en ar; do go idioma:$l 6; go ajustes:3 4; shot f-$l-inicio-carbono; go 
 go idioma:es 6
 kill $GEO 2>/dev/null
 adb logcat -d 2>/dev/null | grep -E "FATAL EXCEPTION|AndroidRuntime|CIERRE" -A12 > $OUT/logcat-fallos.txt
-adb logcat -d -s StradaI18n 2>/dev/null | sort -u > $OUT/sin-traducir.txt
-adb shell cat /sdcard/StradaDiag/fallos.txt > $OUT/fallos-app.txt 2>/dev/null
+adb logcat -d -s SkadaI18n 2>/dev/null | sort -u > $OUT/sin-traducir.txt
+adb shell cat /sdcard/SkadaDiag/fallos.txt > $OUT/fallos-app.txt 2>/dev/null
 echo "listo"

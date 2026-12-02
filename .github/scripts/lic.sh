@@ -1,11 +1,11 @@
 #!/bin/bash
-# 2.27: desbloqueo de los temas de pago (Fase 3) en StradaOS Prueba con «lic-prueba:1».
+# 2.27: desbloqueo de los temas de pago (Fase 3) en SKADA OS Prueba con «lic-prueba:1».
 # En API 23 se fija el ANDROID_ID (a1b2c3d4e5f60718 → ID P0ZQ-SX0M) y se prueba de punta a punta con el código
 # STRD-X3KM-H3GD que generó la Action «Licencia» (y luego con el archivo por USB).
 # Uso: lic.sh API APK CARPETA
 API=$1; APK=$2; OUT=$3; mkdir -p $OUT
-PKG=com.stradaos.launcher.debug
-ACT=$PKG/com.stradaos.launcher.Main
+PKG=cloud.kgb_record.skada.debug
+ACT=$PKG/cloud.kgb_record.skada.Main
 adb wait-for-device
 for i in $(seq 1 100); do [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = "1" ] && break; sleep 3; done
 sleep 15
@@ -48,14 +48,14 @@ if [ "$API" = 23 ]; then
   adb uninstall $PKG >/dev/null; inst
   adb shell am start -n $ACT --es prueba saltar >/dev/null; sleep 20
   go idioma:es 6; go lic-prueba:1 3
-  curl -sS -f -o /tmp/lic.txt https://raw.githubusercontent.com/lordnordic-debug/StradaOS/licencias/l/d6712d203ce2cee861b532b10263bfc6.txt && \
-    adb push /tmp/lic.txt /sdcard/Download/stradaos-licencia.txt >/dev/null
+  curl -sS -f -o /tmp/lic.txt https://raw.githubusercontent.com/KGBRecord/SKADA_OS/licencias/l/d6712d203ce2cee861b532b10263bfc6.txt && \
+    adb push /tmp/lic.txt /sdcard/Download/skada-licencia.txt >/dev/null
   go lic-usb 12; shot 09-usb-bueno
   back
 fi
 go idioma:en 6; go desbloquear:faro 4; shot 10-dialogo-en; back
 go idioma:ar 6; go desbloquear:faro 4; shot 11-dialogo-ar; back
 go idioma:es 6; go inicio 3
-adb logcat -d | grep -E "FATAL EXCEPTION|AndroidRuntime: (java|Caused|\tat com.stradaos)" | tail -60 > $OUT/logcat.txt
+adb logcat -d | grep -E "FATAL EXCEPTION|AndroidRuntime: (java|Caused|\tat com.skada)" | tail -60 > $OUT/logcat.txt
 adb logcat -d | grep -i "licencia" | tail -20 > $OUT/licencia.txt
-if grep -q "com.stradaos" $OUT/logcat.txt; then echo "CIERRE" > $OUT/CIERRES.txt; fi
+if grep -q "com.skada" $OUT/logcat.txt; then echo "CIERRE" > $OUT/CIERRES.txt; fi

@@ -1,3 +1,5 @@
+> **Nota (fork SKADA OS):** este archivo es el registro de trabajo del proyecto original StradaOS (lordnordic-debug) hasta la 2.43.0, copiado tal cual como historial. Los nombres, URL y dominios que aparecen aquí son los del proyecto original; no describen a SKADA OS.
+
 # Estado del proyecto StradaOS
 
 Última actualización: 2026-12-01 · Versión publicada: **2.41.0** (versionCode 78)

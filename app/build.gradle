@@ -4,30 +4,30 @@ plugins {
 
 // Firma de release: se toma de variables de entorno (GitHub Actions). Sin ellas, el APK de release
 // queda sin firmar (así lo necesita F-Droid, que firma con su propia clave).
-def ksPath = System.getenv('STRADAOS_KEYSTORE')
+def ksPath = System.getenv('SKADA_KEYSTORE')
 
 android {
-    namespace 'com.stradaos.launcher'
+    namespace 'cloud.kgb_record.skada'
     compileSdk 35
 
     defaultConfig {
-        applicationId 'com.stradaos.launcher'
+        applicationId 'cloud.kgb_record.skada'
         // Android 4.1+: el objetivo del proyecto es revivir pantallas de carro antiguas.
         minSdk 16
         // 28 a propósito: mantiene el comportamiento probado en pantallas viejas y nuevas.
         targetSdk 28
         versionCode 80
         versionName '2.43.0'
-        manifestPlaceholders = [appLabel: 'StradaOS']
+        manifestPlaceholders = [appLabel: 'SKADA OS']
     }
 
     signingConfigs {
         if (ksPath) {
             release {
                 storeFile file(ksPath)
-                storePassword System.getenv('STRADAOS_KEYSTORE_PASSWORD')
-                keyAlias System.getenv('STRADAOS_KEY_ALIAS')
-                keyPassword System.getenv('STRADAOS_KEY_PASSWORD')
+                storePassword System.getenv('SKADA_KEYSTORE_PASSWORD')
+                keyAlias System.getenv('SKADA_KEY_ALIAS')
+                keyPassword System.getenv('SKADA_KEY_PASSWORD')
                 enableV1Signing true   // Android 4.x solo entiende la firma v1
                 enableV2Signing true
             }
@@ -44,7 +44,7 @@ android {
         debug {
             applicationIdSuffix '.debug'
             versionNameSuffix '-prueba'
-            manifestPlaceholders = [appLabel: 'StradaOS Prueba']
+            manifestPlaceholders = [appLabel: 'SKADA OS Prueba']
             if (ksPath) signingConfig signingConfigs.release
         }
     }
@@ -67,7 +67,7 @@ android {
 
     applicationVariants.configureEach { variant ->
         variant.outputs.configureEach {
-            outputFileName = "StradaOS-${variant.versionName}.apk"
+            outputFileName = "SKADA-${variant.versionName}.apk"
         }
     }
 }
@@ -90,7 +90,7 @@ def compileStubs = tasks.register('compileHiddenApiStubs', JavaCompile) {
 }
 def compileLegacy = tasks.register('compileLegacyRc', JavaCompile) {
     dependsOn compileStubs
-    source = files('src/legacy/java', 'src/main/java/com/stradaos/launcher/RcCallback.java')
+    source = files('src/legacy/java', 'src/main/java/cloud/kgb_record/skada/RcCallback.java')
     classpath = androidJar + files(stubsDir)
     destinationDirectory = legacyDir
     sourceCompatibility = '1.8'
@@ -99,12 +99,12 @@ def compileLegacy = tasks.register('compileLegacyRc', JavaCompile) {
 }
 def legacyJar = tasks.register('legacyRcJar', Jar) {
     // solo las clases (antes también entraba previous-compilation-data.bin, el registro de compilación incremental de Gradle)
-    from(compileLegacy.flatMap { it.destinationDirectory }) { exclude 'com/stradaos/launcher/RcCallback*' }
-    archiveFileName = 'stradaos-legacy-rc.jar'
+    from(compileLegacy.flatMap { it.destinationDirectory }) { exclude 'cloud/kgb_record/skada/RcCallback*' }
+    archiveFileName = 'skada-legacy-rc.jar'
     destinationDirectory = layout.buildDirectory.dir('intermediates/hiddenapi')
 }
 tasks.named('preBuild') { dependsOn legacyJar }
 
 dependencies {
-    implementation files(layout.buildDirectory.file('intermediates/hiddenapi/stradaos-legacy-rc.jar')).builtBy(legacyJar)
+    implementation files(layout.buildDirectory.file('intermediates/hiddenapi/skada-legacy-rc.jar')).builtBy(legacyJar)
 }

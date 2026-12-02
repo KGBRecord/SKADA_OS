@@ -1,6 +1,6 @@
 # Privacidad
 
-StradaOS **no tiene cuentas, anuncios, rastreadores ni analíticas**, y no envía tus datos a servidores propios.
+SKADA OS **no tiene cuentas, anuncios, rastreadores ni analíticas**, y no envía tus datos a servidores propios.
 
 ## Qué usa y para qué
 
@@ -25,6 +25,6 @@ StradaOS **no tiene cuentas, anuncios, rastreadores ni analíticas**, y no enví
 
 - **Accesibilidad** («Carátula de Android Auto»): solo escucha las notificaciones de Open Headunit para leer la carátula. Es opcional.
 - **Acceso a notificaciones** (Android 5+): solo para leer la canción que suena. Es opcional.
-- **Almacenamiento:** solo para buscar o guardar el archivo del mapa sin conexión (`Download/StradaOS`). Es opcional.
+- **Almacenamiento:** solo para buscar o guardar el archivo del mapa sin conexión (`Download/SKADA OS`). Es opcional.
 
 El diagnóstico de *Ajustes → Sistema → Exportar diagnóstico* se guarda en la memoria del equipo y solo lo compartes tú, si quieres.
