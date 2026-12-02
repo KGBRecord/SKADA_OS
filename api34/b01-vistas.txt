@@ -1,0 +1,42 @@
+== 40,52
+12-02 04:41:02.935  2287  2287 I StradaVistas: com.android.internal.policy.DecorView [0,0 1024x600] a=1.0 layer=0 tx=0.0 bg=ColorDrawable
+12-02 04:41:02.935  2287  2287 I StradaVistas:   android.widget.LinearLayout [0,0 1024x540] a=1.0 layer=0 tx=0.0
+12-02 04:41:02.936  2287  2287 I StradaVistas:     android.widget.FrameLayout [0,0 1024x540] a=1.0 layer=0 tx=0.0
+12-02 04:41:02.936  2287  2287 I StradaVistas:       Main$1 [0,0 1024x540] a=1.0 layer=0 tx=0.0 bg=BitmapDrawable
+12-02 04:41:02.936  2287  2287 I StradaVistas:         PhonePanel [0,0 1024x540] a=1.0 layer=0 tx=0.0
+12-02 04:41:02.936  2287  2287 I StradaVistas:           android.widget.ImageView [0,0 1024x540] a=1.0 layer=0 tx=0.0
+12-02 04:41:02.936  2287  2287 I StradaVistas:           android.view.View [0,0 1024x540] a=1.0 layer=0 tx=0.0 bg=ColorDrawable
+12-02 04:41:02.938  2287  2287 I StradaVistas:           android.widget.FrameLayout [13,13 412x514] a=1.0 layer=0 tx=0.0 bg=GradientDrawable
+12-02 04:41:02.938  2287  2287 I StradaVistas:             android.widget.LinearLayout [13,13 412x514] a=1.0 layer=0 tx=0.0
+12-02 04:41:02.938  2287  2287 I StradaVistas:               android.widget.LinearLayout [24,24 390x36] a=1.0 layer=0 tx=0.0
+12-02 04:41:02.939  2287  2287 I StradaVistas:                 PhonePanel$Glyph [24,26 32x32] a=1.0 layer=0 tx=0.0 bg=GradientDrawable
+== 200,52
+12-02 04:41:05.003  2287  2287 I StradaVistas: com.android.internal.policy.DecorView [0,0 1024x600] a=1.0 layer=0 tx=0.0 bg=ColorDrawable
+12-02 04:41:05.003  2287  2287 I StradaVistas:   android.widget.LinearLayout [0,0 1024x540] a=1.0 layer=0 tx=0.0
+12-02 04:41:05.003  2287  2287 I StradaVistas:     android.widget.FrameLayout [0,0 1024x540] a=1.0 layer=0 tx=0.0
+12-02 04:41:05.003  2287  2287 I StradaVistas:       Main$1 [0,0 1024x540] a=1.0 layer=0 tx=0.0 bg=BitmapDrawable
+12-02 04:41:05.004  2287  2287 I StradaVistas:         PhonePanel [0,0 1024x540] a=1.0 layer=0 tx=0.0
+12-02 04:41:05.004  2287  2287 I StradaVistas:           android.widget.ImageView [0,0 1024x540] a=1.0 layer=0 tx=0.0
+12-02 04:41:05.004  2287  2287 I StradaVistas:           android.view.View [0,0 1024x540] a=1.0 layer=0 tx=0.0 bg=ColorDrawable
+12-02 04:41:05.004  2287  2287 I StradaVistas:           android.widget.FrameLayout [13,13 412x514] a=1.0 layer=0 tx=0.0 bg=GradientDrawable
+12-02 04:41:05.004  2287  2287 I StradaVistas:             android.widget.LinearLayout [13,13 412x514] a=1.0 layer=0 tx=0.0
+12-02 04:41:05.004  2287  2287 I StradaVistas:               android.widget.LinearLayout [24,24 390x36] a=1.0 layer=0 tx=0.0
+12-02 04:41:05.005  2287  2287 I StradaVistas:                 android.widget.LinearLayout [56,25 284x33] a=1.0 layer=0 tx=0.0
+12-02 04:41:05.005  2287  2287 I StradaVistas:                   android.widget.TextView [65,42 270x16] a=1.0 layer=0 tx=0.0
+== 11,300
+12-02 04:41:07.057  2287  2287 I StradaVistas: com.android.internal.policy.DecorView [0,0 1024x600] a=1.0 layer=0 tx=0.0 bg=ColorDrawable
+12-02 04:41:07.057  2287  2287 I StradaVistas:   android.widget.LinearLayout [0,0 1024x540] a=1.0 layer=0 tx=0.0
+12-02 04:41:07.057  2287  2287 I StradaVistas:     android.widget.FrameLayout [0,0 1024x540] a=1.0 layer=0 tx=0.0
+12-02 04:41:07.057  2287  2287 I StradaVistas:       Main$1 [0,0 1024x540] a=1.0 layer=0 tx=0.0 bg=BitmapDrawable
+12-02 04:41:07.057  2287  2287 I StradaVistas:         PhonePanel [0,0 1024x540] a=1.0 layer=0 tx=0.0
+12-02 04:41:07.057  2287  2287 I StradaVistas:           android.widget.ImageView [0,0 1024x540] a=1.0 layer=0 tx=0.0
+12-02 04:41:07.058  2287  2287 I StradaVistas:           android.view.View [0,0 1024x540] a=1.0 layer=0 tx=0.0 bg=ColorDrawable
+12-02 04:41:07.058  2287  2287 I StradaVistas:         PhonePanel$Handle [0,216 23x108] a=1.0 layer=0 tx=0.0
+== 11,100
+12-02 04:41:09.118  2287  2287 I StradaVistas: com.android.internal.policy.DecorView [0,0 1024x600] a=1.0 layer=0 tx=0.0 bg=ColorDrawable
+12-02 04:41:09.118  2287  2287 I StradaVistas:   android.widget.LinearLayout [0,0 1024x540] a=1.0 layer=0 tx=0.0
+12-02 04:41:09.118  2287  2287 I StradaVistas:     android.widget.FrameLayout [0,0 1024x540] a=1.0 layer=0 tx=0.0
+12-02 04:41:09.118  2287  2287 I StradaVistas:       Main$1 [0,0 1024x540] a=1.0 layer=0 tx=0.0 bg=BitmapDrawable
+12-02 04:41:09.118  2287  2287 I StradaVistas:         PhonePanel [0,0 1024x540] a=1.0 layer=0 tx=0.0
+12-02 04:41:09.119  2287  2287 I StradaVistas:           android.widget.ImageView [0,0 1024x540] a=1.0 layer=0 tx=0.0
+12-02 04:41:09.119  2287  2287 I StradaVistas:           android.view.View [0,0 1024x540] a=1.0 layer=0 tx=0.0 bg=ColorDrawable

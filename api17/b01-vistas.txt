@@ -1,0 +1,42 @@
+== 40,52
+I/StradaVistas( 2580): com.android.internal.policy.impl.PhoneWindow$DecorView [0,0 1024x600] a=1.0 layer=0 tx=0.0 bg=ColorDrawable
+I/StradaVistas( 2580):   android.widget.LinearLayout [0,0 1024x600] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):     android.widget.FrameLayout [0,0 1024x600] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):       Main$1 [0,0 1024x600] a=1.0 layer=0 tx=0.0 bg=BitmapDrawable
+I/StradaVistas( 2580):         PhonePanel [0,0 1024x600] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):           android.widget.ImageView [0,0 1024x600] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):           android.view.View [0,0 1024x600] a=1.0 layer=0 tx=0.0 bg=ColorDrawable
+I/StradaVistas( 2580):           android.widget.FrameLayout [14,14 458x572] a=1.0 layer=0 tx=0.0 bg=GradientDrawable
+I/StradaVistas( 2580):             android.widget.LinearLayout [14,14 458x572] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):               android.widget.LinearLayout [26,26 434x40] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):                 PhonePanel$Glyph [26,28 36x36] a=1.0 layer=0 tx=0.0 bg=GradientDrawable
+== 200,52
+I/StradaVistas( 2580): com.android.internal.policy.impl.PhoneWindow$DecorView [0,0 1024x600] a=1.0 layer=0 tx=0.0 bg=ColorDrawable
+I/StradaVistas( 2580):   android.widget.LinearLayout [0,0 1024x600] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):     android.widget.FrameLayout [0,0 1024x600] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):       Main$1 [0,0 1024x600] a=1.0 layer=0 tx=0.0 bg=BitmapDrawable
+I/StradaVistas( 2580):         PhonePanel [0,0 1024x600] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):           android.widget.ImageView [0,0 1024x600] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):           android.view.View [0,0 1024x600] a=1.0 layer=0 tx=0.0 bg=ColorDrawable
+I/StradaVistas( 2580):           android.widget.FrameLayout [14,14 458x572] a=1.0 layer=0 tx=0.0 bg=GradientDrawable
+I/StradaVistas( 2580):             android.widget.LinearLayout [14,14 458x572] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):               android.widget.LinearLayout [26,26 434x40] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):                 android.widget.LinearLayout [62,28 314x36] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):                   android.widget.TextView [72,47 298x17] a=1.0 layer=0 tx=0.0
+== 11,300
+I/StradaVistas( 2580): com.android.internal.policy.impl.PhoneWindow$DecorView [0,0 1024x600] a=1.0 layer=0 tx=0.0 bg=ColorDrawable
+I/StradaVistas( 2580):   android.widget.LinearLayout [0,0 1024x600] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):     android.widget.FrameLayout [0,0 1024x600] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):       Main$1 [0,0 1024x600] a=1.0 layer=0 tx=0.0 bg=BitmapDrawable
+I/StradaVistas( 2580):         PhonePanel [0,0 1024x600] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):           android.widget.ImageView [0,0 1024x600] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):           android.view.View [0,0 1024x600] a=1.0 layer=0 tx=0.0 bg=ColorDrawable
+I/StradaVistas( 2580):         PhonePanel$Handle [0,240 26x120] a=1.0 layer=0 tx=0.0
+== 11,100
+I/StradaVistas( 2580): com.android.internal.policy.impl.PhoneWindow$DecorView [0,0 1024x600] a=1.0 layer=0 tx=0.0 bg=ColorDrawable
+I/StradaVistas( 2580):   android.widget.LinearLayout [0,0 1024x600] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):     android.widget.FrameLayout [0,0 1024x600] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):       Main$1 [0,0 1024x600] a=1.0 layer=0 tx=0.0 bg=BitmapDrawable
+I/StradaVistas( 2580):         PhonePanel [0,0 1024x600] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):           android.widget.ImageView [0,0 1024x600] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):           android.view.View [0,0 1024x600] a=1.0 layer=0 tx=0.0 bg=ColorDrawable

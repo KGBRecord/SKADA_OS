@@ -1,0 +1,3544 @@
+--------- beginning of /dev/log/main
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/AndroidRuntime( 2905): 
+D/AndroidRuntime( 2905): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2905): CheckJNI is ON
+D/dalvikvm( 2905): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2905): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2905): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2905): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2905): Calling main entry com.android.commands.am.Am
+D/dalvikvm( 2905): Note: class Landroid/app/ActivityManagerNative; has 157 unimplemented (abstract) methods
+D/AndroidRuntime( 2905): Shutting down VM
+D/dalvikvm( 2905): GC_CONCURRENT freed 90K, 17% free 483K/576K, paused 1ms+0ms, total 1ms
+--------- beginning of /dev/log/system
+I/ActivityManager( 1453): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2905
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/DropBoxEntryAddedChimeraService( 1902): User is not opted-in to Usage & Diagnostics or Lockbox.
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+I/StradaVistas( 2580): com.android.internal.policy.impl.PhoneWindow$DecorView [0,0 1024x600] a=1.0 layer=0 tx=0.0 bg=ColorDrawable
+I/StradaVistas( 2580):   android.widget.LinearLayout [0,0 1024x600] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):     android.widget.FrameLayout [0,0 1024x600] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):       Main$1 [0,0 1024x600] a=1.0 layer=0 tx=0.0 bg=BitmapDrawable
+I/StradaVistas( 2580):         PhonePanel [0,0 1024x600] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):           android.widget.ImageView [0,0 1024x600] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):           android.view.View [0,0 1024x600] a=1.0 layer=0 tx=0.0 bg=ColorDrawable
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/ConnectivityService( 1453): handleInetConditionHoldEnd: net=0, condition=0, published condition=0
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/AndroidRuntime( 2923): 
+D/AndroidRuntime( 2923): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2923): CheckJNI is ON
+D/dalvikvm( 2923): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2923): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2923): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2923): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2923): Calling main entry com.android.commands.am.Am
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 2923): Note: class Landroid/app/ActivityManagerNative; has 157 unimplemented (abstract) methods
+D/AndroidRuntime( 2923): Shutting down VM
+D/dalvikvm( 2923): GC_CONCURRENT freed 90K, 17% free 483K/576K, paused 0ms+0ms, total 1ms
+I/ActivityManager( 1453): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2923
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 1735): GC_CONCURRENT freed 604K, 23% free 4397K/5700K, paused 1ms+0ms, total 3ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/UdcContextInitService( 1902): registered all accounts: true
+I/GAv4-SVC( 1902): Google Analytics 9.2.56 is starting up.
+D/dalvikvm( 1735): GC_CONCURRENT freed 691K, 25% free 4326K/5700K, paused 1ms+0ms, total 4ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 1902): GC_CONCURRENT freed 701K, 20% free 5306K/6608K, paused 1ms+1ms, total 6ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+W/GLSUser ( 1735): [DeviceKeyStore] Cannot load key: Device key file not found.
+D/GetConfigurationSnapshotOperation( 1720): no corresponding serverToken: com.google.android.gms.playlog.uploader, 1, 
+E/SurfaceFlinger( 1137): GL error 0x0502
+I/PhenotypeFlagCommitter( 1720): Experiment Configs successfully retrieved for com.google.android.gms.playlog.uploader
+W/dalvikvm( 1720): VFY: unable to find class referenced in signature (Landroid/net/Network;)
+W/dalvikvm( 1720): VFY: unable to find class referenced in signature (Landroid/net/Network;)
+I/dalvikvm( 1720): Could not find method java.net.HttpURLConnection.setFixedLengthStreamingMode, referenced from method com.google.android.gms.http.GoogleHttpClient.a
+W/dalvikvm( 1720): VFY: unable to resolve virtual method 46216: Ljava/net/HttpURLConnection;.setFixedLengthStreamingMode (J)V
+D/dalvikvm( 1720): VFY: replacing opcode 0x6e at 0x006a
+W/dalvikvm( 1720): VFY: unable to find class referenced in signature (Landroid/net/Network;)
+I/dalvikvm( 1720): Could not find method android.net.Network.openConnection, referenced from method nrh.a
+W/dalvikvm( 1720): VFY: unable to resolve virtual method 2747: Landroid/net/Network;.openConnection (Ljava/net/URL;)Ljava/net/URLConnection;
+D/dalvikvm( 1720): VFY: replacing opcode 0x6e at 0x00f5
+I/GoogleURLConnFactory( 1720): Using platform SSLCertificateSocketFactory
+D/dalvikvm( 2310): GC_CONCURRENT freed 459K, 41% free 3201K/5368K, paused 0ms+1ms, total 2ms
+I/dalvikvm( 1720): Could not find method android.os.PowerManager.isInteractive, referenced from method hti.a
+W/dalvikvm( 1720): VFY: unable to resolve virtual method 1338: Landroid/os/PowerManager;.isInteractive ()Z
+D/dalvikvm( 1720): VFY: replacing opcode 0x6e at 0x0008
+D/EGL_emulation( 2310): eglCreateContext: 0xb7b8e800: maj 2 min 0 rcv 2
+D/EGL_emulation( 2310): eglMakeCurrent: 0xb7b8e800: ver 2 0
+D/dalvikvm( 1720): GC_CONCURRENT freed 632K, 16% free 4552K/5388K, paused 1ms+1ms, total 5ms
+D/dalvikvm( 1720): WAIT_FOR_CONCURRENT_GC blocked 3ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 1720): GC_CONCURRENT freed 718K, 18% free 4466K/5388K, paused 1ms+0ms, total 4ms
+D/dalvikvm( 1735): GC_CONCURRENT freed 656K, 25% free 4311K/5700K, paused 0ms+0ms, total 3ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+W/GLSUser ( 1735): [AppCertManager] IOException while requesting key: 
+W/GLSUser ( 1735): java.io.IOException: Invalid device key response.
+W/GLSUser ( 1735): 	at dmx.a(:com.google.android.gms:267)
+W/GLSUser ( 1735): 	at dmx.a(:com.google.android.gms:4235)
+W/GLSUser ( 1735): 	at dmw.a(:com.google.android.gms:47)
+W/GLSUser ( 1735): 	at dmq.a(:com.google.android.gms:55)
+W/GLSUser ( 1735): 	at dmp.a(:com.google.android.gms:113)
+W/GLSUser ( 1735): 	at com.google.android.gms.auth.account.be.legacy.AuthCronChimeraService.a(:com.google.android.gms:3054)
+W/GLSUser ( 1735): 	at mwx.run(:com.google.android.gms:179)
+D/dalvikvm( 1735): GC_CONCURRENT freed 653K, 24% free 4344K/5700K, paused 2ms+0ms, total 4ms
+E/StrictMode( 1735): A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+E/StrictMode( 1735): java.lang.Throwable: Explicit termination method 'close' not called
+E/StrictMode( 1735): 	at dalvik.system.CloseGuard.open(CloseGuard.java:184)
+E/StrictMode( 1735): 	at com.google.android.gms.org.conscrypt.Platform.closeGuardOpen(:com.google.android.gms:383)
+E/StrictMode( 1735): 	at com.google.android.gms.org.conscrypt.OpenSSLSocketImpl.startHandshake(:com.google.android.gms:297)
+E/StrictMode( 1735): 	at com.google.android.gms.org.conscrypt.PreKitKatPlatformOpenSSLSocketImplAdapter.startHandshake(:com.google.android.gms:318)
+E/StrictMode( 1735): 	at com.google.android.gms.common.net.SSLCertificateSocketFactory.verifyHostname(:com.google.android.gms:217)
+E/StrictMode( 1735): 	at com.google.android.gms.common.net.SSLCertificateSocketFactory.createSocket(:com.google.android.gms:507)
+E/StrictMode( 1735): 	at libcore.net.http.HttpConnection.setupSecureSocket(HttpConnection.java:197)
+E/StrictMode( 1735): 	at libcore.net.http.HttpsURLConnectionImpl$HttpsEngine.makeSslConnection(HttpsURLConnectionImpl.java:478)
+E/StrictMode( 1735): 	at libcore.net.http.HttpsURLConnectionImpl$HttpsEngine.connect(HttpsURLConnectionImpl.java:433)
+E/StrictMode( 1735): 	at libcore.net.http.HttpEngine.sendSocketRequest(HttpEngine.java:290)
+E/StrictMode( 1735): 	at libcore.net.http.HttpEngine.sendRequest(HttpEngine.java:240)
+E/StrictMode( 1735): 	at libcore.net.http.HttpURLConnectionImpl.connect(HttpURLConnectionImpl.java:81)
+E/StrictMode( 1735): 	at libcore.net.http.HttpURLConnectionImpl.getOutputStream(HttpURLConnectionImpl.java:197)
+E/StrictMode( 1735): 	at libcore.net.http.HttpsURLConnectionImpl.getOutputStream(HttpsURLConnectionImpl.java:281)
+E/StrictMode( 1735): 	at com.google.android.gms.http.GoogleHttpClient.a(:com.google.android.gms:943)
+E/StrictMode( 1735): 	at com.google.android.gms.http.GoogleHttpClient.a(:com.google.android.gms:761)
+E/StrictMode( 1735): 	at com.google.android.gms.http.GoogleHttpClient.execute(:com.google.android.gms:669)
+E/StrictMode( 1735): 	at com.google.android.gms.http.GoogleHttpClient.execute(:com.google.android.gms:653)
+E/StrictMode( 1735): 	at cyh.a(:com.google.android.gms:233)
+E/StrictMode( 1735): 	at dmx.a(:com.google.android.gms:263)
+E/StrictMode( 1735): 	at dmx.a(:com.google.android.gms:4235)
+E/StrictMode( 1735): 	at dmw.a(:com.google.android.gms:47)
+E/StrictMode( 1735): 	at dmq.a(:com.google.android.gms:55)
+E/StrictMode( 1735): 	at dmp.a(:com.google.android.gms:113)
+E/StrictMode( 1735): 	at com.google.android.gms.auth.account.be.legacy.AuthCronChimeraService.a(:com.google.android.gms:3054)
+E/StrictMode( 1735): 	at mwx.run(:com.google.android.gms:179)
+E/StrictMode( 1735): A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+E/StrictMode( 1735): java.lang.Throwable: Explicit termination method 'end' not called
+E/StrictMode( 1735): 	at dalvik.system.CloseGuard.open(CloseGuard.java:184)
+E/StrictMode( 1735): 	at java.util.zip.Inflater.<init>(Inflater.java:82)
+E/StrictMode( 1735): 	at java.util.zip.GZIPInputStream.<init>(GZIPInputStream.java:96)
+E/StrictMode( 1735): 	at java.util.zip.GZIPInputStream.<init>(GZIPInputStream.java:81)
+E/StrictMode( 1735): 	at libcore.net.http.HttpEngine.initContentStream(HttpEngine.java:541)
+E/StrictMode( 1735): 	at libcore.net.http.HttpEngine.readResponse(HttpEngine.java:844)
+E/StrictMode( 1735): 	at libcore.net.http.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:283)
+E/StrictMode( 1735): 	at libcore.net.http.HttpURLConnectionImpl.getResponseCode(HttpURLConnectionImpl.java:495)
+E/StrictMode( 1735): 	at libcore.net.http.HttpsURLConnectionImpl.getResponseCode(HttpsURLConnectionImpl.java:134)
+E/StrictMode( 1735): 	at com.google.android.gms.http.GoogleHttpClient.a(:com.google.android.gms:797)
+E/StrictMode( 1735): 	at com.google.android.gms.http.GoogleHttpClient.a(:com.google.android.gms:762)
+E/StrictMode( 1735): 	at com.google.android.gms.http.GoogleHttpClient.execute(:com.google.android.gms:669)
+E/StrictMode( 1735): 	at com.google.android.gms.http.GoogleHttpClient.execute(:com.google.android.gms:653)
+E/StrictMode( 1735): 	at cyh.a(:com.google.android.gms:233)
+E/StrictMode( 1735): 	at dmx.a(:com.google.android.gms:263)
+E/StrictMode( 1735): 	at dmx.a(:com.google.android.gms:4235)
+E/StrictMode( 1735): 	at dmw.a(:com.google.android.gms:47)
+E/StrictMode( 1735): 	at dmq.a(:com.google.android.gms:55)
+E/StrictMode( 1735): 	at dmp.a(:com.google.android.gms:113)
+E/StrictMode( 1735): 	at com.google.android.gms.auth.account.be.legacy.AuthCronChimeraService.a(:com.google.android.gms:3054)
+E/StrictMode( 1735): 	at mwx.run(:com.google.android.gms:179)
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 1720): GC_CONCURRENT freed 580K, 16% free 4531K/5388K, paused 0ms+1ms, total 3ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 1720): GC_CONCURRENT freed 641K, 16% free 4538K/5388K, paused 0ms+0ms, total 3ms
+D/dalvikvm( 1735): GC_CONCURRENT freed 695K, 24% free 4340K/5700K, paused 1ms+0ms, total 5ms
+D/dalvikvm( 1735): WAIT_FOR_CONCURRENT_GC blocked 4ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/AndroidRuntime( 2956): 
+D/AndroidRuntime( 2956): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2956): CheckJNI is ON
+D/dalvikvm( 2956): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2956): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2956): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2956): Added shared lib libnativehelper.so 0x0
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/AndroidRuntime( 2956): Calling main entry com.android.commands.am.Am
+D/dalvikvm( 2956): Note: class Landroid/app/ActivityManagerNative; has 157 unimplemented (abstract) methods
+D/AndroidRuntime( 2956): Shutting down VM
+D/dalvikvm( 2956): GC_CONCURRENT freed 90K, 17% free 483K/576K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1453): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2956
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 2580): GC_CONCURRENT freed 1916K, 10% free 20667K/22764K, paused 4ms+1ms, total 9ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/AndroidRuntime( 2967): 
+D/AndroidRuntime( 2967): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2967): CheckJNI is ON
+D/dalvikvm( 2967): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2967): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2967): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2967): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2967): Calling main entry com.android.commands.am.Am
+D/dalvikvm( 2967): Note: class Landroid/app/ActivityManagerNative; has 157 unimplemented (abstract) methods
+D/AndroidRuntime( 2967): Shutting down VM
+I/AndroidRuntime( 2967): NOTE: attach of thread 'Binder_1' failed
+D/dalvikvm( 2967): GC_CONCURRENT freed 89K, 17% free 483K/576K, paused 0ms+0ms, total 1ms
+I/ActivityManager( 1453): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2967
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+I/CheckinChimeraService( 1902): Checking schedule, now: 1796186491260 next: 1796186491251
+I/CheckinChimeraService( 1902): active receiver: enabled
+D/dalvikvm( 1453): GC_CONCURRENT freed 862K, 59% free 6170K/14936K, paused 0ms+1ms, total 8ms
+I/CheckinChimeraService( 1902): Preparing to send checkin request
+I/EventLogChimeraService( 1902): Accumulating logs since 1796186430986
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+I/CheckinRequestBuilder( 1902): Checkin reason type: 1 attempt count: 1
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/ActivityThread( 1902): Failed to find provider info for com.google.android.wearable.settings
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/        ( 2310): HostConnection::get() New Host Connection established 0xb7b94550, tid 2334
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/EGL_emulation( 2310): eglCreateContext: 0xb7b96ab0: maj 2 min 0 rcv 2
+D/EGL_emulation( 2310): eglMakeCurrent: 0xb7b96ab0: ver 2 0
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+I/CheckinTask( 1902): Sending checkin request (3163 bytes)
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/CheckinTask( 1902): Checkin failed: https://android.clients.google.com/checkin (request #0): java.io.IOException: Rejected response from server: Unauthorized
+I/CheckinChimeraService( 1902): Checking schedule, now: 1796186491604 next: 1796186596603
+I/CheckinChimeraService( 1902): active receiver: disabled
+D/GCM     ( 1735): GcmService start Intent { act=com.google.android.checkin.CHECKIN_COMPLETE flg=0x10 cmp=com.google.android.gms/.gcm.GcmService (has extras) } com.google.android.checkin.CHECKIN_COMPLETE
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/AndroidRuntime( 2988): 
+D/AndroidRuntime( 2988): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2988): CheckJNI is ON
+D/dalvikvm( 2988): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2988): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2988): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2988): Added shared lib libnativehelper.so 0x0
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/AndroidRuntime( 2988): Calling main entry com.android.commands.am.Am
+D/dalvikvm( 2988): Note: class Landroid/app/ActivityManagerNative; has 157 unimplemented (abstract) methods
+D/AndroidRuntime( 2988): Shutting down VM
+I/ActivityManager( 1453): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2988
+D/dalvikvm( 2988): GC_CONCURRENT freed 90K, 17% free 483K/576K, paused 0ms+0ms, total 1ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 1902): GC_CONCURRENT freed 921K, 21% free 5274K/6608K, paused 0ms+0ms, total 4ms
+E/StrictMode( 1902): A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+E/StrictMode( 1902): java.lang.Throwable: Explicit termination method 'close' not called
+E/StrictMode( 1902): 	at dalvik.system.CloseGuard.open(CloseGuard.java:184)
+E/StrictMode( 1902): 	at com.google.android.gms.org.conscrypt.Platform.closeGuardOpen(:com.google.android.gms:383)
+E/StrictMode( 1902): 	at com.google.android.gms.org.conscrypt.OpenSSLSocketImpl.startHandshake(:com.google.android.gms:297)
+E/StrictMode( 1902): 	at com.google.android.gms.org.conscrypt.PreKitKatPlatformOpenSSLSocketImplAdapter.startHandshake(:com.google.android.gms:318)
+E/StrictMode( 1902): 	at com.google.android.gms.common.net.SSLCertificateSocketFactory.verifyHostname(:com.google.android.gms:217)
+E/StrictMode( 1902): 	at com.google.android.gms.common.net.SSLCertificateSocketFactory.createSocket(:com.google.android.gms:507)
+E/StrictMode( 1902): 	at libcore.net.http.HttpConnection.setupSecureSocket(HttpConnection.java:197)
+E/StrictMode( 1902): 	at libcore.net.http.HttpsURLConnectionImpl$HttpsEngine.makeSslConnection(HttpsURLConnectionImpl.java:478)
+E/StrictMode( 1902): 	at libcore.net.http.HttpsURLConnectionImpl$HttpsEngine.connect(HttpsURLConnectionImpl.java:433)
+E/StrictMode( 1902): 	at libcore.net.http.HttpEngine.sendSocketRequest(HttpEngine.java:290)
+E/StrictMode( 1902): 	at libcore.net.http.HttpEngine.sendRequest(HttpEngine.java:240)
+E/StrictMode( 1902): 	at libcore.net.http.HttpURLConnectionImpl.connect(HttpURLConnectionImpl.java:81)
+E/StrictMode( 1902): 	at libcore.net.http.HttpURLConnectionImpl.getOutputStream(HttpURLConnectionImpl.java:197)
+E/StrictMode( 1902): 	at libcore.net.http.HttpsURLConnectionImpl.getOutputStream(HttpsURLConnectionImpl.java:281)
+E/StrictMode( 1902): 	at fla.a(:com.google.android.gms:386)
+E/StrictMode( 1902): 	at fla.a(:com.google.android.gms:249)
+E/StrictMode( 1902): 	at fks.a(:com.google.android.gms:825)
+E/StrictMode( 1902): 	at fks.doInBackground(:com.google.android.gms:792)
+E/StrictMode( 1902): 	at android.os.AsyncTask$2.call(AsyncTask.java:287)
+E/StrictMode( 1902): 	at java.util.concurrent.FutureTask.run(FutureTask.java:234)
+E/StrictMode( 1902): 	at java.lang.Thread.run(Thread.java:856)
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/AndroidRuntime( 3001): 
+D/AndroidRuntime( 3001): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3001): CheckJNI is ON
+D/dalvikvm( 3001): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3001): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3001): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3001): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3001): Calling main entry com.android.commands.am.Am
+D/dalvikvm( 3001): Note: class Landroid/app/ActivityManagerNative; has 157 unimplemented (abstract) methods
+D/AndroidRuntime( 3001): Shutting down VM
+D/dalvikvm( 3001): GC_CONCURRENT freed 90K, 17% free 483K/576K, paused 0ms+0ms, total 2ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+I/ActivityManager( 1453): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3001
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+I/InputReader( 1453): Reconfiguring input devices.  changes=0x00000010
+I/Launcher( 1819): setLoadOnResume
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/PkgBroadcastIntentOp( 1902): Received broadcast action=android.intent.action.PACKAGE_CHANGED and uri=com.google.android.gms
+D/WearableController( 1902): Received broadcast action=android.intent.action.PACKAGE_CHANGED and uri=com.google.android.gms
+I/Icing   ( 1902): updateResources: need to parse ntu{com.google.android.gms}
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+I/Icing   ( 1902): Indexing EF00F71A6B877209C497618D999CED22DFF634DF from com.google.android.gms
+E/SurfaceFlinger( 1137): GL error 0x0502
+I/Icing   ( 1902): Indexing done EF00F71A6B877209C497618D999CED22DFF634DF
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/AndroidRuntime( 3023): 
+D/AndroidRuntime( 3023): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3023): CheckJNI is ON
+D/dalvikvm( 3023): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3023): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3023): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3023): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3023): Calling main entry com.android.commands.am.Am
+D/dalvikvm( 3023): Note: class Landroid/app/ActivityManagerNative; has 157 unimplemented (abstract) methods
+D/AndroidRuntime( 3023): Shutting down VM
+I/ActivityManager( 1453): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3023
+D/dalvikvm( 3023): GC_CONCURRENT freed 90K, 17% free 483K/576K, paused 0ms+0ms, total 0ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 2580): GC_CONCURRENT freed 1910K, 9% free 20676K/22688K, paused 0ms+1ms, total 7ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/AndroidRuntime( 3034): 
+D/AndroidRuntime( 3034): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3034): CheckJNI is ON
+D/dalvikvm( 3034): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3034): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3034): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3034): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3034): Calling main entry com.android.commands.am.Am
+D/dalvikvm( 3034): Note: class Landroid/app/ActivityManagerNative; has 157 unimplemented (abstract) methods
+D/AndroidRuntime( 3034): Shutting down VM
+I/AndroidRuntime( 3034): NOTE: attach of thread 'Binder_2' failed
+D/dalvikvm( 3034): GC_CONCURRENT freed 90K, 17% free 483K/576K, paused 0ms+1ms, total 1ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+I/ActivityManager( 1453): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3034
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/AndroidRuntime( 3047): 
+D/AndroidRuntime( 3047): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3047): CheckJNI is ON
+D/dalvikvm( 3047): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3047): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3047): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3047): Added shared lib libnativehelper.so 0x0
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/AndroidRuntime( 3047): Calling main entry com.android.commands.am.Am
+D/dalvikvm( 3047): Note: class Landroid/app/ActivityManagerNative; has 157 unimplemented (abstract) methods
+D/AndroidRuntime( 3047): Shutting down VM
+D/dalvikvm( 3047): GC_CONCURRENT freed 90K, 17% free 483K/576K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1453): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3047
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/AndroidRuntime( 3060): 
+D/AndroidRuntime( 3060): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3060): CheckJNI is ON
+D/dalvikvm( 3060): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3060): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3060): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3060): Added shared lib libnativehelper.so 0x0
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/AndroidRuntime( 3060): Calling main entry com.android.commands.am.Am
+D/dalvikvm( 3060): Note: class Landroid/app/ActivityManagerNative; has 157 unimplemented (abstract) methods
+D/AndroidRuntime( 3060): Shutting down VM
+D/dalvikvm( 3060): GC_CONCURRENT freed 90K, 17% free 483K/576K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1453): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3060
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/AndroidRuntime( 3072): 
+D/AndroidRuntime( 3072): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3072): CheckJNI is ON
+D/dalvikvm( 3072): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3072): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3072): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3072): Added shared lib libnativehelper.so 0x0
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/AndroidRuntime( 3072): Calling main entry com.android.commands.am.Am
+D/dalvikvm( 3072): Note: class Landroid/app/ActivityManagerNative; has 157 unimplemented (abstract) methods
+D/AndroidRuntime( 3072): Shutting down VM
+I/ActivityManager( 1453): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3072
+D/dalvikvm( 3072): GC_CONCURRENT freed 90K, 17% free 483K/576K, paused 0ms+0ms, total 1ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 1518K, 8% free 20953K/22728K, paused 4ms, total 4ms
+E/SurfaceFlinger( 1137): ro.sf.lcd_density must be defined as a build property
+E/SurfaceFlinger( 1137): GL error 0x0502
+I/OMXClient( 2580): Using client-side OMX mux.
+E/OMXNodeInstance( 2580): OMX_GetExtensionIndex failed
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/gralloc_ranchu( 1137): gralloc_alloc: Creating ashmem region of size 540672
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/        ( 2580): HostConnection::get() New Host Connection established 0xb7f88f60, tid 3083
+D/gralloc_ranchu( 1137): gralloc_alloc: Creating ashmem region of size 540672
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/gralloc_ranchu( 1137): gralloc_alloc: Creating ashmem region of size 540672
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/AndroidRuntime( 3096): 
+D/AndroidRuntime( 3096): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3096): CheckJNI is ON
+D/dalvikvm( 3096): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3096): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3096): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3096): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3096): Calling main entry com.android.commands.am.Am
+D/dalvikvm( 3096): Note: class Landroid/app/ActivityManagerNative; has 157 unimplemented (abstract) methods
+I/ActivityManager( 1453): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3096
+D/AndroidRuntime( 3096): Shutting down VM
+D/dalvikvm( 3096): GC_CONCURRENT freed 90K, 17% free 483K/576K, paused 0ms+1ms, total 1ms
+D/dalvikvm( 1453): GC_CONCURRENT freed 842K, 59% free 6172K/14936K, paused 0ms+1ms, total 10ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/AndroidRuntime( 3109): 
+D/AndroidRuntime( 3109): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3109): CheckJNI is ON
+D/dalvikvm( 3109): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3109): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3109): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3109): Added shared lib libnativehelper.so 0x0
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/AndroidRuntime( 3109): Calling main entry com.android.commands.am.Am
+D/dalvikvm( 3109): Note: class Landroid/app/ActivityManagerNative; has 157 unimplemented (abstract) methods
+D/AndroidRuntime( 3109): Shutting down VM
+D/dalvikvm( 3109): GC_CONCURRENT freed 90K, 17% free 483K/576K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1453): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3109
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/AndroidRuntime( 3122): 
+D/AndroidRuntime( 3122): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3122): CheckJNI is ON
+D/dalvikvm( 3122): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3122): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3122): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3122): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3122): Calling main entry com.android.commands.am.Am
+D/dalvikvm( 3122): Note: class Landroid/app/ActivityManagerNative; has 157 unimplemented (abstract) methods
+I/ActivityManager( 1453): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3122
+D/AndroidRuntime( 3122): Shutting down VM
+D/dalvikvm( 3122): GC_CONCURRENT freed 90K, 17% free 483K/576K, paused 0ms+0ms, total 0ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 2580): GC_CONCURRENT freed 2250K, 11% free 20632K/22948K, paused 0ms+1ms, total 5ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 230K, 11% free 20522K/22948K, paused 4ms, total 4ms
+I/dalvikvm-heap( 2580): Grow heap (frag case) to 20.685MB for 614412-byte allocation
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 10K, 11% free 21111K/23552K, paused 4ms, total 4ms
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 314K, 11% free 21168K/23552K, paused 2ms, total 3ms
+I/dalvikvm-heap( 2580): Grow heap (frag case) to 22.059MB for 1392780-byte allocation
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 1K, 10% free 22526K/24916K, paused 3ms, total 3ms
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 174K, 7% free 23222K/24916K, paused 2ms, total 2ms
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 19K, 7% free 23465K/25176K, paused 2ms, total 2ms
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 2K, 7% free 23727K/25436K, paused 1ms, total 2ms
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 3K, 7% free 23988K/25696K, paused 2ms, total 2ms
+E/SurfaceFlinger( 1137): ro.sf.lcd_density must be defined as a build property
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/gralloc_ranchu( 1137): gralloc_alloc: Creating ashmem region of size 49152
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+I/ClearcutLoggerApiImpl( 1902): disconnect managed GoogleApiClient
+D/GCM     ( 1735): GcmService start Intent { act=com.google.android.c2dm.intent.REGISTER pkg=com.google.android.gms cmp=com.google.android.gms/.gcm.GcmService (has extras) } com.google.android.c2dm.intent.REGISTER
+D/dalvikvm( 1735): GC_CONCURRENT freed 654K, 25% free 4288K/5700K, paused 0ms+0ms, total 2ms
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+D/AndroidRuntime( 3141): 
+D/AndroidRuntime( 3141): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3141): CheckJNI is ON
+D/dalvikvm( 3141): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3141): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3141): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3141): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3141): Calling main entry com.android.commands.am.Am
+D/dalvikvm( 3141): Note: class Landroid/app/ActivityManagerNative; has 157 unimplemented (abstract) methods
+D/AndroidRuntime( 3141): Shutting down VM
+D/dalvikvm( 3141): GC_CONCURRENT freed 90K, 17% free 483K/576K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1453): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3141
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 251K, 7% free 24292K/25900K, paused 3ms, total 3ms
+I/dalvikvm-heap( 2580): Grow heap (frag case) to 24.842MB for 1112332-byte allocation
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 24K, 7% free 25354K/26988K, paused 1ms, total 1ms
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 18K, 7% free 25341K/26988K, paused 2ms, total 2ms
+I/dalvikvm-heap( 2580): Grow heap (frag case) to 25.867MB for 1112332-byte allocation
+D/dalvikvm( 2580): GC_FOR_ALLOC freed <1K, 6% free 26427K/28076K, paused 2ms, total 2ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 1624K, 12% free 25161K/28336K, paused 3ms, total 6ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 1048K, 10% free 25616K/28336K, paused 7ms, total 7ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 334K, 8% free 26122K/28336K, paused 4ms, total 4ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 337K, 8% free 26131K/28336K, paused 4ms, total 4ms
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 10K, 7% free 26378K/28336K, paused 3ms, total 3ms
+I/dalvikvm-heap( 2580): Grow heap (frag case) to 26.068MB for 262156-byte allocation
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 0K, 7% free 26634K/28596K, paused 2ms, total 2ms
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 326K, 8% free 26384K/28596K, paused 2ms, total 2ms
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 7K, 7% free 26634K/28596K, paused 4ms, total 4ms
+I/dalvikvm-heap( 2580): Grow heap (frag case) to 26.318MB for 262156-byte allocation
+D/dalvikvm( 2580): GC_FOR_ALLOC freed <1K, 7% free 26890K/28856K, paused 4ms, total 4ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 328K, 8% free 26639K/28856K, paused 4ms, total 4ms
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 9K, 7% free 26890K/28856K, paused 2ms, total 2ms
+I/dalvikvm-heap( 2580): Grow heap (frag case) to 26.569MB for 262156-byte allocation
+D/dalvikvm( 2580): GC_FOR_ALLOC freed <1K, 7% free 27146K/29116K, paused 2ms, total 2ms
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 324K, 8% free 26897K/29116K, paused 4ms, total 4ms
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 7K, 7% free 27146K/29116K, paused 2ms, total 3ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+I/dalvikvm-heap( 2580): Grow heap (frag case) to 26.819MB for 262156-byte allocation
+D/dalvikvm( 2580): GC_FOR_ALLOC freed <1K, 7% free 27402K/29376K, paused 2ms, total 2ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 352K, 8% free 27151K/29376K, paused 8ms, total 8ms
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 3K, 7% free 27404K/29376K, paused 2ms, total 2ms
+I/dalvikvm-heap( 2580): Grow heap (frag case) to 27.070MB for 262156-byte allocation
+D/dalvikvm( 2580): GC_FOR_ALLOC freed <1K, 7% free 27660K/29636K, paused 4ms, total 4ms
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 29K, 7% free 27659K/29636K, paused 3ms, total 3ms
+I/dalvikvm-heap( 2580): Grow heap (frag case) to 27.319MB for 262156-byte allocation
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 256K, 8% free 27658K/29896K, paused 2ms, total 2ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 338K, 8% free 27665K/29896K, paused 5ms, total 6ms
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 7K, 7% free 27914K/29896K, paused 4ms, total 4ms
+I/dalvikvm-heap( 2580): Grow heap (frag case) to 27.569MB for 262156-byte allocation
+D/dalvikvm( 2580): GC_FOR_ALLOC freed <1K, 7% free 28170K/30156K, paused 2ms, total 2ms
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 321K, 8% free 27920K/30156K, paused 2ms, total 2ms
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 6K, 7% free 28170K/30156K, paused 3ms, total 3ms
+I/dalvikvm-heap( 2580): Grow heap (frag case) to 27.819MB for 262156-byte allocation
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 0K, 7% free 28426K/30416K, paused 3ms, total 3ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 327K, 8% free 28175K/30416K, paused 3ms, total 3ms
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 5K, 7% free 28426K/30416K, paused 3ms, total 3ms
+I/dalvikvm-heap( 2580): Grow heap (frag case) to 28.069MB for 262156-byte allocation
+D/dalvikvm( 2580): GC_FOR_ALLOC freed <1K, 7% free 28682K/30676K, paused 2ms, total 2ms
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 324K, 8% free 28434K/30676K, paused 3ms, total 3ms
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 7K, 7% free 28683K/30676K, paused 2ms, total 2ms
+I/dalvikvm-heap( 2580): Grow heap (frag case) to 28.319MB for 262156-byte allocation
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 2580): GC_FOR_ALLOC freed <1K, 7% free 28939K/30936K, paused 3ms, total 4ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 332K, 8% free 28690K/30936K, paused 4ms, total 4ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 8K, 7% free 28939K/30936K, paused 3ms, total 3ms
+I/dalvikvm-heap( 2580): Grow heap (frag case) to 28.569MB for 262156-byte allocation
+D/dalvikvm( 2580): GC_FOR_ALLOC freed <1K, 7% free 29195K/31196K, paused 4ms, total 4ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 324K, 8% free 28945K/31196K, paused 4ms, total 4ms
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 6K, 7% free 29195K/31196K, paused 2ms, total 2ms
+I/dalvikvm-heap( 2580): Grow heap (frag case) to 28.819MB for 262156-byte allocation
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 0K, 7% free 29451K/31456K, paused 3ms, total 3ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 321K, 8% free 29199K/31456K, paused 3ms, total 4ms
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 4K, 7% free 29451K/31456K, paused 3ms, total 3ms
+I/dalvikvm-heap( 2580): Grow heap (frag case) to 29.069MB for 262156-byte allocation
+D/dalvikvm( 2580): GC_FOR_ALLOC freed <1K, 7% free 29707K/31716K, paused 3ms, total 3ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 332K, 8% free 29462K/31716K, paused 3ms, total 3ms
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 11K, 7% free 29707K/31716K, paused 3ms, total 3ms
+I/dalvikvm-heap( 2580): Grow heap (frag case) to 29.319MB for 262156-byte allocation
+D/dalvikvm( 2580): GC_FOR_ALLOC freed <1K, 7% free 29963K/31976K, paused 2ms, total 2ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 332K, 8% free 29717K/31976K, paused 3ms, total 3ms
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 10K, 7% free 29963K/31976K, paused 3ms, total 3ms
+I/dalvikvm-heap( 2580): Grow heap (frag case) to 29.569MB for 262156-byte allocation
+D/dalvikvm( 2580): GC_FOR_ALLOC freed <1K, 7% free 30219K/32236K, paused 3ms, total 3ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 323K, 8% free 29970K/32236K, paused 3ms, total 3ms
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 6K, 7% free 30219K/32236K, paused 4ms, total 4ms
+I/dalvikvm-heap( 2580): Grow heap (frag case) to 29.819MB for 262156-byte allocation
+D/dalvikvm( 2580): GC_FOR_ALLOC freed <1K, 7% free 30475K/32496K, paused 2ms, total 2ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 319K, 7% free 30223K/32496K, paused 3ms, total 3ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 4K, 7% free 30475K/32496K, paused 3ms, total 3ms
+I/dalvikvm-heap( 2580): Grow heap (frag case) to 30.070MB for 262156-byte allocation
+D/dalvikvm( 2580): GC_FOR_ALLOC freed <1K, 7% free 30731K/32756K, paused 2ms, total 2ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 322K, 7% free 30481K/32756K, paused 6ms, total 6ms
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 7K, 7% free 30731K/32756K, paused 4ms, total 4ms
+I/dalvikvm-heap( 2580): Grow heap (frag case) to 30.320MB for 262156-byte allocation
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 0K, 7% free 30987K/33016K, paused 4ms, total 4ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 313K, 7% free 30730K/33016K, paused 5ms, total 5ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 2K, 7% free 30984K/33016K, paused 6ms, total 6ms
+I/dalvikvm-heap( 2580): Grow heap (frag case) to 30.566MB for 262156-byte allocation
+D/dalvikvm( 2580): GC_FOR_ALLOC freed <1K, 7% free 31240K/33276K, paused 6ms, total 6ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/AndroidRuntime( 3157): 
+D/AndroidRuntime( 3157): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3157): CheckJNI is ON
+D/dalvikvm( 3157): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3157): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3157): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3157): Added shared lib libnativehelper.so 0x0
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/AndroidRuntime( 3157): Calling main entry com.android.commands.am.Am
+D/dalvikvm( 3157): Note: class Landroid/app/ActivityManagerNative; has 157 unimplemented (abstract) methods
+D/AndroidRuntime( 3157): Shutting down VM
+D/dalvikvm( 3157): GC_CONCURRENT freed 90K, 17% free 483K/576K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1453): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3157
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): ro.sf.lcd_density must be defined as a build property
+I/OMXClient( 2580): Using client-side OMX mux.
+E/OMXNodeInstance( 2580): OMX_GetExtensionIndex failed
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/gralloc_ranchu( 1137): gralloc_alloc: Creating ashmem region of size 540672
+D/        ( 2580): HostConnection::get() New Host Connection established 0xb7bea540, tid 3167
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/gralloc_ranchu( 1137): gralloc_alloc: Creating ashmem region of size 540672
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/gralloc_ranchu( 1137): gralloc_alloc: Creating ashmem region of size 540672
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/AndroidRuntime( 3181): 
+D/AndroidRuntime( 3181): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3181): CheckJNI is ON
+D/dalvikvm( 3181): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3181): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3181): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3181): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3181): Calling main entry com.android.commands.am.Am
+D/dalvikvm( 3181): Note: class Landroid/app/ActivityManagerNative; has 157 unimplemented (abstract) methods
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/AndroidRuntime( 3181): Shutting down VM
+D/dalvikvm( 3181): GC_CONCURRENT freed 90K, 17% free 483K/576K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1453): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3181
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/AndroidRuntime( 3193): 
+D/AndroidRuntime( 3193): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3193): CheckJNI is ON
+D/dalvikvm( 3193): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3193): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3193): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3193): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3193): Calling main entry com.android.commands.am.Am
+D/dalvikvm( 3193): Note: class Landroid/app/ActivityManagerNative; has 157 unimplemented (abstract) methods
+D/AndroidRuntime( 3193): Shutting down VM
+D/dalvikvm( 3193): GC_CONCURRENT freed 90K, 17% free 483K/576K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1453): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3193
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 2580): GC_CONCURRENT freed 2033K, 7% free 31134K/33276K, paused 0ms+1ms, total 8ms
+D/dalvikvm( 2580): WAIT_FOR_CONCURRENT_GC blocked 6ms
+I/dalvikvm-heap( 2580): Grow heap (frag case) to 31.048MB for 614412-byte allocation
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 26K, 7% free 31707K/33880K, paused 3ms, total 3ms
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 439K, 7% free 31747K/33880K, paused 3ms, total 3ms
+I/dalvikvm-heap( 2580): Grow heap (frag case) to 31.331MB for 281892-byte allocation
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 3K, 7% free 32019K/34156K, paused 3ms, total 3ms
+D/dalvikvm( 2580): GC_FOR_ALLOC freed 3090K, 15% free 29214K/34156K, paused 2ms, total 2ms
+E/SurfaceFlinger( 1137): ro.sf.lcd_density must be defined as a build property
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/gralloc_ranchu( 1137): gralloc_alloc: Creating ashmem region of size 53248
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+D/AndroidRuntime( 3207): 
+D/AndroidRuntime( 3207): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3207): CheckJNI is ON
+D/dalvikvm( 3207): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3207): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3207): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3207): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3207): Calling main entry com.android.commands.am.Am
+D/dalvikvm( 3207): Note: class Landroid/app/ActivityManagerNative; has 157 unimplemented (abstract) methods
+D/AndroidRuntime( 3207): Shutting down VM
+D/dalvikvm( 3207): GC_CONCURRENT freed 90K, 17% free 483K/576K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1453): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3207
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/AndroidRuntime( 3219): 
+D/AndroidRuntime( 3219): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3219): CheckJNI is ON
+D/dalvikvm( 3219): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3219): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3219): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3219): Added shared lib libnativehelper.so 0x0
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/AndroidRuntime( 3219): Calling main entry com.android.commands.am.Am
+D/dalvikvm( 3219): Note: class Landroid/app/ActivityManagerNative; has 157 unimplemented (abstract) methods
+D/AndroidRuntime( 3219): Shutting down VM
+I/AndroidRuntime( 3219): NOTE: attach of thread 'Binder_1' failed
+D/dalvikvm( 3219): GC_CONCURRENT freed 89K, 17% free 483K/576K, paused 0ms+0ms, total 1ms
+I/ActivityManager( 1453): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3219
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/dalvikvm( 2580): GC_CONCURRENT freed 1733K, 14% free 29491K/34068K, paused 1ms+0ms, total 9ms
+D/dalvikvm( 2580): WAIT_FOR_CONCURRENT_GC blocked 5ms
+E/SurfaceFlinger( 1137): ro.sf.lcd_density must be defined as a build property
+E/SurfaceFlinger( 1137): GL error 0x0502
+I/OMXClient( 2580): Using client-side OMX mux.
+E/OMXNodeInstance( 2580): OMX_GetExtensionIndex failed
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/gralloc_ranchu( 1137): gralloc_alloc: Creating ashmem region of size 540672
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/        ( 2580): HostConnection::get() New Host Connection established 0xb7de1790, tid 3228
+D/gralloc_ranchu( 1137): gralloc_alloc: Creating ashmem region of size 540672
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/gralloc_ranchu( 1137): gralloc_alloc: Creating ashmem region of size 540672
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/AndroidRuntime( 3242): 
+D/AndroidRuntime( 3242): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3242): CheckJNI is ON
+D/dalvikvm( 3242): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3242): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3242): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3242): Added shared lib libnativehelper.so 0x0
+E/SurfaceFlinger( 1137): GL error 0x0502
+D/AndroidRuntime( 3242): Calling main entry com.android.commands.am.Am
+D/dalvikvm( 3242): Note: class Landroid/app/ActivityManagerNative; has 157 unimplemented (abstract) methods
+D/AndroidRuntime( 3242): Shutting down VM
+D/dalvikvm( 3242): GC_CONCURRENT freed 90K, 17% free 483K/576K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1453): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3242
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/BluetoothAdapter( 2580): Bluetooth binder is null
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502
+E/SurfaceFlinger( 1137): GL error 0x0502

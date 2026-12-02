@@ -1,0 +1,1372 @@
+--------- beginning of system
+12-02 04:41:07.611   502   517 W ActivityTaskManager: callingPackage for (uid=2000, pid=2508) has no WPC
+--------- beginning of main
+12-02 04:41:07.613   795   929 D KeyguardService: setOccluded(false)
+12-02 04:41:07.613   795   929 D KeyguardViewMediator: setOccluded(false)
+12-02 04:41:07.613   795   795 D KeyguardViewMediator: handleSetOccluded(false)
+12-02 04:41:07.616   795   830 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.stradaos.launcher.debug/com.stradaos.launcher.Main}
+12-02 04:41:07.617   502   517 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+12-02 04:41:07.617   921  2500 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:119
+12-02 04:41:07.618   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda13@c71bd05
+12-02 04:41:07.618   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda12@ae3315a
+12-02 04:41:07.626   795   876 D EGL_emulation: app_time_stats: avg=146.12ms min=10.69ms max=1753.05ms count=14
+12-02 04:41:07.634   921  2511 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:70
+12-02 04:41:07.654   502   525 D OomAdjuster: Not killing cached processes
+12-02 04:41:07.762  2287  2309 D EGL_emulation: app_time_stats: avg=33.52ms min=17.47ms max=75.85ms count=30
+12-02 04:41:08.216   921  2511 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:08.216   921  2511 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:08.216   921  2511 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:08.216   921  2511 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:08.488   502   525 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
+12-02 04:41:08.764   324   352 I netd    : tetherGetStats() -> {[]} <0.33ms>
+12-02 04:41:08.766   324   352 I netd    : bandwidthSetGlobalAlert(2097152) <0.09ms>
+12-02 04:41:08.773  2287  2309 D EGL_emulation: app_time_stats: avg=32.37ms min=12.56ms max=49.02ms count=31
+12-02 04:41:09.118  2287  2287 I StradaVistas: com.android.internal.policy.DecorView [0,0 1024x600] a=1.0 layer=0 tx=0.0 bg=ColorDrawable
+12-02 04:41:09.118  2287  2287 I StradaVistas:   android.widget.LinearLayout [0,0 1024x540] a=1.0 layer=0 tx=0.0
+12-02 04:41:09.118  2287  2287 I StradaVistas:     android.widget.FrameLayout [0,0 1024x540] a=1.0 layer=0 tx=0.0
+12-02 04:41:09.118  2287  2287 I StradaVistas:       Main$1 [0,0 1024x540] a=1.0 layer=0 tx=0.0 bg=BitmapDrawable
+12-02 04:41:09.118  2287  2287 I StradaVistas:         PhonePanel [0,0 1024x540] a=1.0 layer=0 tx=0.0
+12-02 04:41:09.119  2287  2287 I StradaVistas:           android.widget.ImageView [0,0 1024x540] a=1.0 layer=0 tx=0.0
+12-02 04:41:09.119  2287  2287 I StradaVistas:           android.view.View [0,0 1024x540] a=1.0 layer=0 tx=0.0 bg=ColorDrawable
+12-02 04:41:09.216   921  2511 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:09.216   921  2511 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:09.216   921  2511 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:09.216   921  2511 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+--------- beginning of kernel
+12-02 04:41:09.847     0     0 I logd    : logdr: UID=2000 GID=2000 PID=2512 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+12-02 04:41:09.676   502  1622 W ActivityTaskManager: callingPackage for (uid=2000, pid=2517) has no WPC
+12-02 04:41:09.678   795   929 D KeyguardService: setOccluded(false)
+12-02 04:41:09.678   795   929 D KeyguardViewMediator: setOccluded(false)
+12-02 04:41:09.678   795   795 D KeyguardViewMediator: handleSetOccluded(false)
+12-02 04:41:09.678   502  1622 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+12-02 04:41:09.679   795   830 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.stradaos.launcher.debug/com.stradaos.launcher.Main}
+12-02 04:41:09.688   921  2511 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:119
+12-02 04:41:09.688   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda13@c71bd05
+12-02 04:41:09.688   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda12@ae3315a
+12-02 04:41:09.711   795   876 D EGL_emulation: app_time_stats: avg=148.79ms min=11.52ms max=1787.01ms count=14
+12-02 04:41:09.717   921  2520 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:70
+12-02 04:41:09.789  2287  2309 D EGL_emulation: app_time_stats: avg=33.83ms min=22.11ms max=51.71ms count=30
+12-02 04:41:10.216   921  2520 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:10.216   921  2520 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:10.216   921  2520 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:10.216   921  2520 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:10.552   502   525 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
+12-02 04:41:10.806  2287  2309 D EGL_emulation: app_time_stats: avg=32.63ms min=16.43ms max=49.10ms count=31
+12-02 04:41:11.216   921  2520 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:11.216   921  2520 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:11.216   921  2520 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:11.216   921  2520 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:11.838  2287  2309 D EGL_emulation: app_time_stats: avg=32.24ms min=16.55ms max=37.81ms count=32
+12-02 04:41:11.929  2287  2447 D BufferPoolAccessor2.0: bufferpool2 0x797ef4160768 : 4(25165824 size) total buffers - 4(25165824 size) used buffers - 0/6 (recycle/alloc) - 6/901 (fetch/transfer)
+12-02 04:41:12.216   921  2520 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:12.216   921  2520 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:12.216   921  2520 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:12.216   921  2520 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:12.615   502   525 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
+12-02 04:41:12.759  2521  2521 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-02 04:41:12.759  2521  2521 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-02 04:41:12.779   132   132 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-02 04:41:12.779  2521  2523 I Gralloc4: mapper 4.x is not supported
+12-02 04:41:12.977     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-02 04:41:12.857  2287  2309 D EGL_emulation: app_time_stats: avg=32.53ms min=8.08ms max=50.00ms count=31
+12-02 04:41:12.911  2287  2452 D CCodecBuffers: [c2.goldfish.h264.decoder#290:1D-Input.Impl[N]] codec released a buffer owned by client (index 1)
+12-02 04:41:12.977   502  1165 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+12-02 04:41:12.977   502  1165 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }: 0
+12-02 04:41:12.978   502   532 D OomAdjuster: Not killing cached processes
+12-02 04:41:12.982   502   522 I ActivityManager: Broadcast completed: result=0
+12-02 04:41:12.983  1459  1950 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+12-02 04:41:13.185     0     0 W audit   : audit_lost=5 audit_rate_limit=5 audit_backlog_limit=64
+12-02 04:41:13.190     0     0 E audit   : rate limit exceeded
+12-02 04:41:12.993  1459  1950 W ModernMediaScanner: Failed to visit /data/local/tmp/s.png: java.nio.file.AccessDeniedException: /data/local/tmp/s.png
+12-02 04:41:12.993  1459  1950 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 10ms, 0 inserts 0 updates 0 deletes
+12-02 04:41:12.994  1459  1950 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+12-02 04:41:12.980  1459  1459 W com.android.providers.media.module: type=1400 audit(0.0:31): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-38" ino=65538 scontext=u:r:mediaprovider_app:s0:c136,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.android.providers.media.module
+12-02 04:41:12.980  1459  1459 W com.android.providers.media.module: type=1400 audit(0.0:32): avc:  denied  { getattr } for  comm=4173796E635461736B202331 path="/data/local/tmp" dev="dm-38" ino=65538 scontext=u:r:mediaprovider_app:s0:c136,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.android.providers.media.module
+12-02 04:41:12.980  1459  1459 W com.android.providers.media.module: type=1400 audit(0.0:33): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-38" ino=65538 scontext=u:r:mediaprovider_app:s0:c136,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.android.providers.media.module
+12-02 04:41:12.980  1459  1459 W com.android.providers.media.module: type=1400 audit(0.0:34): avc:  denied  { getattr } for  comm=4173796E635461736B202331 path="/data/local/tmp" dev="dm-38" ino=65538 scontext=u:r:mediaprovider_app:s0:c136,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.android.providers.media.module
+12-02 04:41:12.984  1459  1459 W com.android.providers.media.module: type=1400 audit(0.0:35): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-38" ino=65538 scontext=u:r:mediaprovider_app:s0:c136,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.android.providers.media.module
+12-02 04:41:13.047   502  1165 W ActivityTaskManager: callingPackage for (uid=2000, pid=2531) has no WPC
+12-02 04:41:13.050   795  1322 D KeyguardService: setOccluded(false)
+12-02 04:41:13.050   795  1322 D KeyguardViewMediator: setOccluded(false)
+12-02 04:41:13.050   795   795 D KeyguardViewMediator: handleSetOccluded(false)
+12-02 04:41:13.050   502  1165 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+12-02 04:41:13.050   795   830 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.stradaos.launcher.debug/com.stradaos.launcher.Main}
+12-02 04:41:13.057   921  2520 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:119
+12-02 04:41:13.058   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda13@c71bd05
+12-02 04:41:13.058   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda12@ae3315a
+12-02 04:41:13.076   795   876 D EGL_emulation: app_time_stats: avg=240.28ms min=12.13ms max=3071.52ms count=14
+12-02 04:41:13.077   921  2534 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:70
+12-02 04:41:13.175   795   795 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-02 04:41:13.216   921  2534 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:13.216   921  2534 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:13.216   921  2534 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:13.216   921  2534 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:13.775   795   795 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-02 04:41:13.872  2287  2309 D EGL_emulation: app_time_stats: avg=32.71ms min=16.22ms max=45.34ms count=31
+12-02 04:41:13.924  2287  2452 D CCodecBuffers: [c2.goldfish.h264.decoder#290:1D-Input.Impl[N]] codec released a buffer owned by client (index 3)
+12-02 04:41:14.216   921  2534 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:14.216   921  2534 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:14.216   921  2534 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:14.216   921  2534 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:14.679   502   525 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
+12-02 04:41:14.890  2287  2309 D EGL_emulation: app_time_stats: avg=32.84ms min=14.64ms max=51.51ms count=31
+12-02 04:41:15.084   502  1165 W ActivityTaskManager: callingPackage for (uid=2000, pid=2537) has no WPC
+12-02 04:41:15.086   502  1165 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+12-02 04:41:15.088   795  1317 D KeyguardService: setOccluded(false)
+12-02 04:41:15.088   795  1317 D KeyguardViewMediator: setOccluded(false)
+12-02 04:41:15.088   795   795 D KeyguardViewMediator: handleSetOccluded(false)
+12-02 04:41:15.091   921  2534 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:119
+12-02 04:41:15.092   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda13@c71bd05
+12-02 04:41:15.092   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda12@ae3315a
+12-02 04:41:15.092   795   830 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.stradaos.launcher.debug/com.stradaos.launcher.Main}
+12-02 04:41:15.113   795   876 D EGL_emulation: app_time_stats: avg=145.44ms min=13.77ms max=1739.57ms count=14
+12-02 04:41:15.117   921  2540 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:70
+12-02 04:41:15.216   921  2540 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:15.216   921  2540 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:15.216   921  2540 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:15.216   921  2540 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:15.923  2287  2309 D EGL_emulation: app_time_stats: avg=32.24ms min=15.09ms max=47.85ms count=32
+12-02 04:41:16.217   921  2540 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:16.217   921  2540 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:16.217   921  2540 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:16.217   921  2540 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:16.939  2287  2309 D EGL_emulation: app_time_stats: avg=32.29ms min=6.45ms max=49.87ms count=31
+12-02 04:41:16.992  2287  2447 D BufferPoolAccessor2.0: bufferpool2 0x797ef4160768 : 4(25165824 size) total buffers - 4(25165824 size) used buffers - 0/6 (recycle/alloc) - 6/1051 (fetch/transfer)
+12-02 04:41:17.217   921  2540 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:17.217   921  2540 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:17.217   921  2540 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:17.217   921  2540 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:17.955  2287  2309 D EGL_emulation: app_time_stats: avg=33.87ms min=28.24ms max=49.80ms count=30
+12-02 04:41:18.050   502   525 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
+12-02 04:41:18.194  2541  2541 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-02 04:41:18.195  2541  2541 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-02 04:41:18.209   132   132 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-02 04:41:18.405     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-02 04:41:18.212  2541  2543 I Gralloc4: mapper 4.x is not supported
+12-02 04:41:18.217   921  2540 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:18.217   921  2540 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:18.217   921  2540 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:18.217   921  2540 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:18.246  2287  2452 D CCodecBuffers: [c2.goldfish.h264.decoder#290:1D-Input.Impl[N]] codec released a buffer owned by client (index 3)
+12-02 04:41:18.277  2287  2452 D CCodecBuffers: [c2.goldfish.h264.decoder#290:1D-Input.Impl[N]] codec released a buffer owned by client (index 0)
+12-02 04:41:18.309   502  1526 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+12-02 04:41:18.310   502  1526 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }: 0
+12-02 04:41:18.310   502   532 D OomAdjuster: Not killing cached processes
+12-02 04:41:18.314   502   522 I ActivityManager: Broadcast completed: result=0
+12-02 04:41:18.315  1459  1950 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+12-02 04:41:18.312  1459  1459 W com.android.providers.media.module: type=1400 audit(0.0:39): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-38" ino=65538 scontext=u:r:mediaprovider_app:s0:c136,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.android.providers.media.module
+12-02 04:41:18.329  1459  1950 W ModernMediaScanner: Failed to visit /data/local/tmp/s.png: java.nio.file.AccessDeniedException: /data/local/tmp/s.png
+12-02 04:41:18.329  1459  1950 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 5ms, 0 inserts 0 updates 0 deletes
+12-02 04:41:18.330  1459  1950 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+12-02 04:41:18.526     0     0 W audit   : audit_lost=8 audit_rate_limit=5 audit_backlog_limit=64
+12-02 04:41:18.528     0     0 E audit   : rate limit exceeded
+12-02 04:41:18.324  1459  1459 W com.android.providers.media.module: type=1400 audit(0.0:40): avc:  denied  { getattr } for  comm=4173796E635461736B202331 path="/data/local/tmp" dev="dm-38" ino=65538 scontext=u:r:mediaprovider_app:s0:c136,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.android.providers.media.module
+12-02 04:41:18.324  1459  1459 W com.android.providers.media.module: type=1400 audit(0.0:41): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-38" ino=65538 scontext=u:r:mediaprovider_app:s0:c136,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.android.providers.media.module
+12-02 04:41:18.324  1459  1459 W com.android.providers.media.module: type=1400 audit(0.0:42): avc:  denied  { getattr } for  comm=4173796E635461736B202331 path="/data/local/tmp" dev="dm-38" ino=65538 scontext=u:r:mediaprovider_app:s0:c136,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.android.providers.media.module
+12-02 04:41:18.324  1459  1459 W com.android.providers.media.module: type=1400 audit(0.0:43): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-38" ino=65538 scontext=u:r:mediaprovider_app:s0:c136,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.android.providers.media.module
+12-02 04:41:18.366   502  1165 W ActivityTaskManager: callingPackage for (uid=2000, pid=2551) has no WPC
+12-02 04:41:18.369   795  1322 D KeyguardService: setOccluded(false)
+12-02 04:41:18.370   795  1322 D KeyguardViewMediator: setOccluded(false)
+12-02 04:41:18.370   502  1165 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+12-02 04:41:18.371   795   795 D KeyguardViewMediator: handleSetOccluded(false)
+12-02 04:41:18.374   921  2540 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:119
+12-02 04:41:18.375   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda13@c71bd05
+12-02 04:41:18.375   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda12@ae3315a
+12-02 04:41:18.375   795   830 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.stradaos.launcher.debug/com.stradaos.launcher.Main}
+12-02 04:41:18.390   795   876 D EGL_emulation: app_time_stats: avg=234.05ms min=11.29ms max=2981.79ms count=14
+12-02 04:41:18.393   921  2554 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:70
+12-02 04:41:18.973  2287  2309 D EGL_emulation: app_time_stats: avg=32.37ms min=5.91ms max=59.63ms count=31
+12-02 04:41:19.217   921  2554 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:19.217   921  2554 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:19.217   921  2554 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:19.217   921  2554 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:19.989  2287  2309 D EGL_emulation: app_time_stats: avg=32.76ms min=18.23ms max=50.28ms count=31
+12-02 04:41:20.089   502   525 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
+12-02 04:41:20.138  2287  2452 D CCodecBuffers: [c2.goldfish.h264.decoder#290:1D-Input.Impl[N]] codec released a buffer owned by client (index 3)
+12-02 04:41:20.217   921  2554 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:20.217   921  2554 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:20.217   921  2554 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:20.217   921  2554 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:20.399   502  1165 W ActivityTaskManager: callingPackage for (uid=2000, pid=2557) has no WPC
+12-02 04:41:20.401   502  1165 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+12-02 04:41:20.402   795  1322 D KeyguardService: setOccluded(false)
+12-02 04:41:20.402   795  1322 D KeyguardViewMediator: setOccluded(false)
+12-02 04:41:20.406   795   795 D KeyguardViewMediator: handleSetOccluded(false)
+12-02 04:41:20.406   795   830 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.stradaos.launcher.debug/com.stradaos.launcher.Main}
+12-02 04:41:20.407   921  2554 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:119
+12-02 04:41:20.411   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda13@c71bd05
+12-02 04:41:20.411   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda12@ae3315a
+12-02 04:41:20.423   795   876 D EGL_emulation: app_time_stats: avg=145.12ms min=14.60ms max=1732.33ms count=14
+12-02 04:41:20.428   921  2560 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:70
+12-02 04:41:21.022  2287  2309 D EGL_emulation: app_time_stats: avg=32.92ms min=7.43ms max=60.61ms count=31
+12-02 04:41:21.218   921  2560 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:21.218   921  2560 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:21.218   921  2560 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:21.218   921  2560 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:22.043  2287  2309 D EGL_emulation: app_time_stats: avg=31.16ms min=7.03ms max=51.64ms count=32
+12-02 04:41:22.061  2287  2447 D BufferPoolAccessor2.0: bufferpool2 0x797ef4160768 : 4(25165824 size) total buffers - 4(25165824 size) used buffers - 0/6 (recycle/alloc) - 6/1201 (fetch/transfer)
+12-02 04:41:22.218   921  2560 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:22.218   921  2560 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:22.218   921  2560 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:22.218   921  2560 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:23.059  2287  2309 D EGL_emulation: app_time_stats: avg=33.85ms min=22.54ms max=50.21ms count=30
+12-02 04:41:23.213   324   352 I netd    : tetherGetStats() -> {[]} <0.36ms>
+12-02 04:41:23.215   324   352 I netd    : bandwidthSetGlobalAlert(2097152) <0.11ms>
+12-02 04:41:23.218   921  2560 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:23.218   921  2560 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:23.218   921  2560 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:23.218   921  2560 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:23.373   502   525 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
+12-02 04:41:23.498  2561  2561 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-02 04:41:23.498  2561  2561 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-02 04:41:23.525   132   132 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-02 04:41:23.525  2561  2563 I Gralloc4: mapper 4.x is not supported
+12-02 04:41:23.724     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-02 04:41:23.624   502  1165 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+12-02 04:41:23.625   502   532 D OomAdjuster: Not killing cached processes
+12-02 04:41:23.627   502  1165 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }: 0
+12-02 04:41:23.628   502   522 I ActivityManager: Broadcast completed: result=0
+12-02 04:41:23.629  1459  1950 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+12-02 04:41:23.628  1459  1459 W com.android.providers.media.module: type=1400 audit(0.0:47): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-38" ino=65538 scontext=u:r:mediaprovider_app:s0:c136,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.android.providers.media.module
+12-02 04:41:23.831     0     0 W audit   : audit_lost=11 audit_rate_limit=5 audit_backlog_limit=64
+12-02 04:41:23.835     0     0 E audit   : rate limit exceeded
+12-02 04:41:23.628  1459  1459 W com.android.providers.media.module: type=1400 audit(0.0:48): avc:  denied  { getattr } for  comm=4173796E635461736B202331 path="/data/local/tmp" dev="dm-38" ino=65538 scontext=u:r:mediaprovider_app:s0:c136,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.android.providers.media.module
+12-02 04:41:23.628  1459  1459 W com.android.providers.media.module: type=1400 audit(0.0:49): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-38" ino=65538 scontext=u:r:mediaprovider_app:s0:c136,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.android.providers.media.module
+12-02 04:41:23.644  1459  1950 W ModernMediaScanner: Failed to visit /data/local/tmp/s.png: java.nio.file.AccessDeniedException: /data/local/tmp/s.png
+12-02 04:41:23.644  1459  1950 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 15ms, 0 inserts 0 updates 0 deletes
+12-02 04:41:23.645  1459  1950 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+12-02 04:41:23.628  1459  1459 W com.android.providers.media.module: type=1400 audit(0.0:50): avc:  denied  { getattr } for  comm=4173796E635461736B202331 path="/data/local/tmp" dev="dm-38" ino=65538 scontext=u:r:mediaprovider_app:s0:c136,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.android.providers.media.module
+12-02 04:41:23.658  2287  2452 D CCodecBuffers: [c2.goldfish.h264.decoder#290:1D-Input.Impl[N]] codec released a buffer owned by client (index 3)
+12-02 04:41:23.628  1459  1459 W com.android.providers.media.module: type=1400 audit(0.0:51): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-38" ino=65538 scontext=u:r:mediaprovider_app:s0:c136,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.android.providers.media.module
+12-02 04:41:23.696   502   517 W ActivityTaskManager: callingPackage for (uid=2000, pid=2571) has no WPC
+12-02 04:41:23.697   502   517 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+12-02 04:41:23.698   795  1322 D KeyguardService: setOccluded(false)
+12-02 04:41:23.698   795  1322 D KeyguardViewMediator: setOccluded(false)
+12-02 04:41:23.698   795   795 D KeyguardViewMediator: handleSetOccluded(false)
+12-02 04:41:23.699   795   830 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.stradaos.launcher.debug/com.stradaos.launcher.Main}
+12-02 04:41:23.712   921  2560 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:119
+12-02 04:41:23.712   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda13@c71bd05
+12-02 04:41:23.712   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda12@ae3315a
+12-02 04:41:23.725   795   876 D EGL_emulation: app_time_stats: avg=235.79ms min=16.12ms max=3001.77ms count=14
+12-02 04:41:23.729   921  2574 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:70
+12-02 04:41:23.780   795   795 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-02 04:41:24.074  2287  2309 D EGL_emulation: app_time_stats: avg=30.04ms min=9.10ms max=48.89ms count=33
+12-02 04:41:24.222   921  2574 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:24.222   921  2574 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:24.222   921  2574 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:24.222   921  2574 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:25.092  2287  2309 D EGL_emulation: app_time_stats: avg=31.06ms min=7.71ms max=50.11ms count=32
+12-02 04:41:25.195   795   795 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-02 04:41:25.218   921  2574 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:25.218   921  2574 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:25.218   921  2574 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:25.218   921  2574 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:25.405   502   525 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
+12-02 04:41:25.728   502  1165 W ActivityTaskManager: callingPackage for (uid=2000, pid=2577) has no WPC
+12-02 04:41:25.730   502  1165 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+12-02 04:41:25.730   795  1317 D KeyguardService: setOccluded(false)
+12-02 04:41:25.731   921  2574 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:119
+12-02 04:41:25.731   795  1317 D KeyguardViewMediator: setOccluded(false)
+12-02 04:41:25.731   795   795 D KeyguardViewMediator: handleSetOccluded(false)
+12-02 04:41:25.731   795   830 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.stradaos.launcher.debug/com.stradaos.launcher.Main}
+12-02 04:41:25.732   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda13@c71bd05
+12-02 04:41:25.732   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda12@ae3315a
+12-02 04:41:25.743   795   876 D EGL_emulation: app_time_stats: avg=144.07ms min=11.61ms max=1703.43ms count=14
+12-02 04:41:25.762   921  2580 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:70
+12-02 04:41:26.106  2287  2309 D EGL_emulation: app_time_stats: avg=31.68ms min=17.94ms max=38.82ms count=32
+12-02 04:41:26.222   921  2580 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:26.222   921  2580 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:26.222   921  2580 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:26.222   921  2580 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:27.131  2287  2447 D BufferPoolAccessor2.0: bufferpool2 0x797ef4160768 : 4(25165824 size) total buffers - 4(25165824 size) used buffers - 0/6 (recycle/alloc) - 6/1351 (fetch/transfer)
+12-02 04:41:27.140  2287  2309 D EGL_emulation: app_time_stats: avg=33.32ms min=25.28ms max=42.41ms count=31
+12-02 04:41:27.219   921  2580 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:27.219   921  2580 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:27.219   921  2580 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:27.219   921  2580 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:27.254  2287  2447 D CCodecBufferChannel: [c2.goldfish.h264.decoder#290] MediaCodec discarded an unknown buffer
+12-02 04:41:27.254  2287  2447 D CCodecBufferChannel: [c2.goldfish.h264.decoder#290] MediaCodec discarded an unknown buffer
+12-02 04:41:27.254  2287  2447 D CCodecBufferChannel: [c2.goldfish.h264.decoder#290] MediaCodec discarded an unknown buffer
+12-02 04:41:27.255  2287  2447 D CCodecBufferChannel: [c2.goldfish.h264.decoder#290] MediaCodec discarded an unknown buffer
+12-02 04:41:27.255   340   367 D C2BqBuffer: configuring null producer: igbp_information(0)
+12-02 04:41:27.256  2287  2447 D SurfaceUtils: disconnecting from surface 0x797e54114bf0, reason disconnectFromSurface
+12-02 04:41:27.257   340   367 D C2BqBuffer: configuring null producer: igbp_information(0)
+12-02 04:41:27.264  2287  2447 D MediaCodec: flushMediametrics
+12-02 04:41:27.265  2287  2447 D MediaCodec: flushMediametrics
+12-02 04:41:27.265  2287  2447 W MediaCodec: no metrics handle found
+12-02 04:41:27.265   340   367 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-02 04:41:27.266   340   367 I GoldfishComponentStore: in ~ComponentModule
+12-02 04:41:27.266   340   367 I GoldfishComponentStore: unloading dll
+12-02 04:41:27.266  2287  2581 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-02 04:41:28.219   921  2580 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:28.219   921  2580 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:28.219   921  2580 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:28.219   921  2580 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:28.700   502   525 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
+12-02 04:41:28.755   502  1165 W ActivityTaskManager: callingPackage for (uid=2000, pid=2586) has no WPC
+12-02 04:41:28.758   795  1317 D KeyguardService: setOccluded(false)
+12-02 04:41:28.758   795  1317 D KeyguardViewMediator: setOccluded(false)
+12-02 04:41:28.759   502  1165 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+12-02 04:41:28.759   795   830 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.stradaos.launcher.debug/com.stradaos.launcher.Main}
+12-02 04:41:28.759   795   795 D KeyguardViewMediator: handleSetOccluded(false)
+12-02 04:41:28.763   921  2580 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:119
+12-02 04:41:28.764   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda13@c71bd05
+12-02 04:41:28.764   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda12@ae3315a
+12-02 04:41:28.773   795   876 D EGL_emulation: app_time_stats: avg=216.18ms min=15.05ms max=2732.48ms count=14
+12-02 04:41:28.780   921  2589 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:70
+12-02 04:41:28.796  2287  2309 D EGL_emulation: app_time_stats: avg=331.23ms min=34.48ms max=996.90ms count=5
+12-02 04:41:28.801   502   525 D OomAdjuster: Not killing cached processes
+12-02 04:41:29.219   921  2589 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:29.219   921  2589 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:29.219   921  2589 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:29.219   921  2589 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:29.799  2287  2309 D EGL_emulation: app_time_stats: avg=499.79ms min=20.95ms max=978.62ms count=2
+12-02 04:41:30.219   921  2589 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:30.219   921  2589 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:30.219   921  2589 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:30.219   921  2589 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:30.816  2287  2309 D EGL_emulation: app_time_stats: avg=251.19ms min=7.54ms max=564.02ms count=4
+12-02 04:41:31.219   921  2589 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:31.219   921  2589 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:31.219   921  2589 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:31.219   921  2589 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:31.824  2287  2309 D EGL_emulation: app_time_stats: avg=503.79ms min=22.34ms max=985.25ms count=2
+12-02 04:41:32.219   921  2589 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:32.219   921  2589 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:32.219   921  2589 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:32.219   921  2589 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:32.259  2287  2451 D BufferPoolAccessor2.0: bufferpool2 0x797ef4160768 : 0(0 size) total buffers - 0(0 size) used buffers - 0/6 (recycle/alloc) - 6/1354 (fetch/transfer)
+12-02 04:41:32.260  2287  2451 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-02 04:41:33.219   921  2589 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:33.219   921  2589 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:33.219   921  2589 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:33.219   921  2589 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:327
+12-02 04:41:33.250  2287  2309 D EGL_emulation: app_time_stats: avg=712.65ms min=434.01ms max=991.29ms count=2
+12-02 04:41:33.775   795   795 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-02 04:41:34.219   921  2589 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:34.219   921  2589 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:34.219   921  2589 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:34.219   921  2589 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
+12-02 04:41:34.270  2287  2309 D EGL_emulation: app_time_stats: avg=43.95ms min=10.34ms max=52.15ms count=23
+12-02 04:41:34.791   502  1165 W ActivityTaskManager: callingPackage for (uid=2000, pid=2593) has no WPC
+12-02 04:41:34.793   795   861 D KeyguardService: setOccluded(false)
+12-02 04:41:34.793   795   861 D KeyguardViewMediator: setOccluded(false)
+12-02 04:41:34.793   795   795 D KeyguardViewMediator: handleSetOccluded(false)
+12-02 04:41:34.793   502  1165 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+12-02 04:41:34.795   795   830 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.stradaos.launcher.debug/com.stradaos.launcher.Main}
+12-02 04:41:34.807   921  2589 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:119
+12-02 04:41:34.807   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda13@c71bd05
+12-02 04:41:34.807   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda12@ae3315a
+12-02 04:41:34.822   921  2596 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:70
+12-02 04:41:34.824   795   876 D EGL_emulation: app_time_stats: avg=432.13ms min=15.28ms max=5734.39ms count=14
+12-02 04:41:34.868   502   525 D OomAdjuster: Not killing cached processes
+12-02 04:41:35.223   921  2596 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:35.223   921  2596 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:35.223   921  2596 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:35.223   921  2596 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:35.295  2287  2309 D EGL_emulation: app_time_stats: avg=23.51ms min=11.73ms max=33.80ms count=42
+12-02 04:41:36.223   921  2596 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:36.223   921  2596 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:36.223   921  2596 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:36.223   921  2596 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:36.866  2287  2309 D EGL_emulation: app_time_stats: avg=523.71ms min=33.62ms max=995.17ms count=3
+12-02 04:41:37.223   921  2596 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:37.223   921  2596 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:37.223   921  2596 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:37.223   921  2596 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:37.871  2287  2309 D EGL_emulation: app_time_stats: avg=502.39ms min=34.20ms max=970.59ms count=2
+12-02 04:41:38.223   921  2596 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:38.223   921  2596 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:38.223   921  2596 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:38.223   921  2596 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:38.818   502   517 W ActivityTaskManager: callingPackage for (uid=2000, pid=2599) has no WPC
+12-02 04:41:38.819   502   517 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+12-02 04:41:38.820   795   929 D KeyguardService: setOccluded(false)
+12-02 04:41:38.820   795   929 D KeyguardViewMediator: setOccluded(false)
+12-02 04:41:38.821   795   830 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.stradaos.launcher.debug/com.stradaos.launcher.Main}
+12-02 04:41:38.821   795   795 D KeyguardViewMediator: handleSetOccluded(false)
+12-02 04:41:38.821   921  2596 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:119
+12-02 04:41:38.823   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda13@c71bd05
+12-02 04:41:38.823   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda12@ae3315a
+12-02 04:41:38.834   921  2602 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:70
+12-02 04:41:38.849   795   876 D EGL_emulation: app_time_stats: avg=287.46ms min=13.95ms max=3723.52ms count=14
+12-02 04:41:38.872  2287  2309 D EGL_emulation: app_time_stats: avg=500.47ms min=26.58ms max=974.35ms count=2
+12-02 04:41:39.223   921  2602 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:39.224   921  2602 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:39.224   921  2602 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:39.224   921  2602 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:39.886  2287  2309 D EGL_emulation: app_time_stats: avg=505.35ms min=31.26ms max=979.45ms count=2
+12-02 04:41:40.224   921  2602 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:40.224   921  2602 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:40.224   921  2602 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:40.224   921  2602 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:40.643  2287  2287 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+12-02 04:41:40.644  2287  2287 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+12-02 04:41:40.645  2287  2605 D CCodec  : allocate(c2.goldfish.h264.decoder)
+12-02 04:41:40.646  2287  2605 I CCodec  : setting up 'default' as default (vendor) store
+12-02 04:41:40.646   340  1763 I GoldfishComponentStore: in init
+12-02 04:41:40.646   340  1763 I GoldfishComponentStore: loading dll of path libcodec2_goldfish_avcdec.so
+12-02 04:41:40.646   340  1763 I GoldfishComponentStore: Create()
+12-02 04:41:40.646   340  1763 I GoldfishComponentStore: created interface
+12-02 04:41:40.647   340  1763 I GoldfishComponentStore: created component
+12-02 04:41:40.647  2287  2605 I CCodec  : Created component [c2.goldfish.h264.decoder]
+12-02 04:41:40.647  2287  2605 D CCodecConfig: read media type: video/avc
+12-02 04:41:40.648  2287  2605 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-02 04:41:40.648  2287  2605 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-02 04:41:40.648  2287  2605 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-02 04:41:40.648  2287  2605 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-02 04:41:40.648  2287  2605 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-02 04:41:40.648  2287  2605 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-02 04:41:40.648  2287  2605 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-02 04:41:40.649  2287  2605 D ReflectedParamUpdater: ignored struct field coded.color-format.locations
+12-02 04:41:40.649  2287  2605 D CCodecConfig: ignoring local param raw.size (0xd2001800) as it is already supported
+12-02 04:41:40.649  2287  2605 D CCodecConfig: ignoring local param default.color (0x5200180b) as it is already supported
+12-02 04:41:40.649  2287  2605 D ReflectedParamUpdater: ignored struct field raw.hdr-static-info.mastering
+12-02 04:41:40.650  2287  2605 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+12-02 04:41:40.650  2287  2605 D CCodecConfig: c2 config diff is Dict {
+12-02 04:41:40.650  2287  2605 D CCodecConfig:   c2::u32 coded.pl.level = 20496
+12-02 04:41:40.650  2287  2605 D CCodecConfig:   c2::u32 coded.pl.profile = 20481
+12-02 04:41:40.650  2287  2605 D CCodecConfig:   c2::u32 coded.vui.color.matrix = 0
+12-02 04:41:40.650  2287  2605 D CCodecConfig:   c2::u32 coded.vui.color.primaries = 0
+12-02 04:41:40.650  2287  2605 D CCodecConfig:   c2::u32 coded.vui.color.range = 2
+12-02 04:41:40.650  2287  2605 D CCodecConfig:   c2::u32 coded.vui.color.transfer = 0
+12-02 04:41:40.650  2287  2605 D CCodecConfig:   c2::u32 default.color.matrix = 0
+12-02 04:41:40.650  2287  2605 D CCodecConfig:   c2::u32 default.color.primaries = 0
+12-02 04:41:40.650  2287  2605 D CCodecConfig:   c2::u32 default.color.range = 0
+12-02 04:41:40.650  2287  2605 D CCodecConfig:   c2::u32 default.color.transfer = 0
+12-02 04:41:40.650  2287  2605 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 6291456
+12-02 04:41:40.650  2287  2605 D CCodecConfig:   c2::u32 input.delay.value = 0
+12-02 04:41:40.650  2287  2605 D CCodecConfig:   string input.media-type.value = "video/avc"
+12-02 04:41:40.650  2287  2605 D CCodecConfig:   c2::u32 output.delay.value = 8
+12-02 04:41:40.650  2287  2605 D CCodecConfig:   string output.media-type.value = "video/raw"
+12-02 04:41:40.650  2287  2605 D CCodecConfig:   c2::u32 raw.color.matrix = 0
+12-02 04:41:40.650  2287  2605 D CCodecConfig:   c2::u32 raw.color.primaries = 0
+12-02 04:41:40.650  2287  2605 D CCodecConfig:   c2::u32 raw.color.range = 2
+12-02 04:41:40.650  2287  2605 D CCodecConfig:   c2::u32 raw.color.transfer = 0
+12-02 04:41:40.650  2287  2605 D CCodecConfig:   c2::u32 raw.max-size.height = 240
+12-02 04:41:40.650  2287  2605 D CCodecConfig:   c2::u32 raw.max-size.width = 320
+12-02 04:41:40.650  2287  2605 D CCodecConfig:   c2::u32 raw.pixel-format.value = 35
+12-02 04:41:40.650  2287  2605 D CCodecConfig:   c2::i32 raw.rotation.flip = 0
+12-02 04:41:40.650  2287  2605 D CCodecConfig:   c2::i32 raw.rotation.value = 0
+12-02 04:41:40.650  2287  2605 D CCodecConfig:   c2::u32 raw.sar.height = 1
+12-02 04:41:40.650  2287  2605 D CCodecConfig:   c2::u32 raw.sar.width = 1
+12-02 04:41:40.650  2287  2605 D CCodecConfig:   c2::u32 raw.size.height = 240
+12-02 04:41:40.650  2287  2605 D CCodecConfig:   c2::u32 raw.size.width = 320
+12-02 04:41:40.650  2287  2605 D CCodecConfig:   c2:
+12-02 04:41:40.650  2287  2605 W ColorUtils: expected specified color aspects (2:0:0:0)
+12-02 04:41:40.656  2287  2604 D MediaCodec: flushMediametrics
+12-02 04:41:40.656  2287  2604 D SurfaceUtils: connecting to surface 0x797e540ea2b0, reason connectToSurface
+12-02 04:41:40.656  2287  2604 I MediaCodec: [c2.goldfish.h264.decoder] setting surface generation to 2341890
+12-02 04:41:40.656  2287  2604 D SurfaceUtils: disconnecting from surface 0x797e540ea2b0, reason connectToSurface(reconnect)
+12-02 04:41:40.656  2287  2604 D SurfaceUtils: connecting to surface 0x797e540ea2b0, reason connectToSurface(reconnect)
+12-02 04:41:40.656  2287  2605 D CCodec  : [c2.goldfish.h264.decoder] buffers are bound to CCodec for this session
+12-02 04:41:40.657  2287  2605 D CCodecConfig: no c2 equivalents for csd-1
+12-02 04:41:40.657  2287  2605 D CCodecConfig: no c2 equivalents for native-window
+12-02 04:41:40.657  2287  2605 D CCodecConfig: no c2 equivalents for flags
+12-02 04:41:40.657  2287  2605 D CCodecConfig: config failed => CORRUPTED
+12-02 04:41:40.657  2287  2605 D CCodecConfig: c2 config diff is   c2::u32 raw.size.height = 768
+12-02 04:41:40.657  2287  2605 D CCodecConfig:   c2::u32 raw.size.width = 352
+12-02 04:41:40.657  2287  2605 W Codec2Client: query -- param skipped: index = 1107298332.
+12-02 04:41:40.657  2287  2605 D CCodec  : client requested max input size 270336, which is smaller than what component recommended (6291456); overriding with component recommendation.
+12-02 04:41:40.657  2287  2605 W CCodec  : This behavior is subject to change. It is recommended that app developers double check whether the requested max input size is in reasonable range.
+12-02 04:41:40.657  2287  2605 D CCodec  : encoding statistics level = 0
+12-02 04:41:40.657  2287  2605 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+12-02 04:41:40.657  2287  2605 D CCodec  :   int32_t height = 768
+12-02 04:41:40.657  2287  2605 D CCodec  :   int32_t level = 65536
+12-02 04:41:40.657  2287  2605 D CCodec  :   int32_t max-input-size = 6291456
+12-02 04:41:40.657  2287  2605 D CCodec  :   string mime = "video/avc"
+12-02 04:41:40.657  2287  2605 D CCodec  :   int32_t profile = 65536
+12-02 04:41:40.657  2287  2605 D CCodec  :   int32_t width = 352
+12-02 04:41:40.657  2287  2605 D CCodec  :   Rect crop(0, 0, 351, 767)
+12-02 04:41:40.657  2287  2605 D CCodec  : }
+12-02 04:41:40.658  2287  2605 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+12-02 04:41:40.658  2287  2605 D CCodec  :   int32_t android._color-format = 2135033992
+12-02 04:41:40.658  2287  2605 D CCodec  :   int32_t android._video-scaling = 1
+12-02 04:41:40.658  2287  2605 D CCodec  :   int32_t rotation-degrees = 0
+12-02 04:41:40.658  2287  2605 D CCodec  :   int32_t color-standard = 1
+12-02 04:41:40.658  2287  2605 D CCodec  :   int32_t color-range = 2
+12-02 04:41:40.658  2287  2605 D CCodec  :   int32_t color-transfer = 3
+12-02 04:41:40.658  2287  2605 D CCodec  :   int32_t sar-height = 1
+12-02 04:41:40.658  2287  2605 D CCodec  :   int32_t sar-width = 1
+12-02 04:41:40.658  2287  2605 D CCodec  :   Rect crop(0, 0, 351, 767)
+12-02 04:41:40.658  2287  2605 D CCodec  :   int32_t width = 352
+12-02 04:41:40.658  2287  2605 D CCodec  :   int32_t height = 768
+12-02 04:41:40.658  2287  2605 D CCodec  :   int32_t max-height = 240
+12-02 04:41:40.658  2287  2605 D CCodec  :   int32_t max-width = 320
+12-02 04:41:40.658  2287  2605 D CCodec  :   string mime = "video/raw"
+12-02 04:41:40.658  2287  2605 D CCodec  :   int32_t android._dataspace = 260
+12-02 04:41:40.658  2287  2605 D CCodec  :   int32_t color-format = 2130708361
+12-02 04:41:40.658  2287  2605 D CCodec  : }
+12-02 04:41:40.658  2287  2605 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+12-02 04:41:40.658  2287  2605 D CCodecConfig: c2 config diff is   c2::u32 raw.max-size.height = 768
+12-02 04:41:40.658  2287  2605 D CCodecConfig:   c2::u32 raw.max-size.width = 352
+12-02 04:41:40.659   340  2606 D C2GoldfishAvcDec: calling onInit
+12-02 04:41:40.659  2287  2605 W Codec2Client: query -- param skipped: index = 1342179345.
+12-02 04:41:40.659  2287  2605 W Codec2Client: query -- param skipped: index = 2415921170.
+12-02 04:41:40.659  2287  2605 W Codec2Client: query -- param skipped: index = 1610614798.
+12-02 04:41:40.659  2287  2605 W Codec2Client: query -- param skipped: index = 2684356609.
+12-02 04:41:40.659  2287  2605 D CCodecBufferChannel: [c2.goldfish.h264.decoder#898] Created input block pool with allocatorID 16 => poolID 18 - OK (0)
+12-02 04:41:40.659  2287  2605 D CCodecBufferChannel: [c2.goldfish.h264.decoder#898] Query output surface allocator returned 0 params => BAD_INDEX (6)
+12-02 04:41:40.660  2287  2605 I CCodecBufferChannel: [c2.goldfish.h264.decoder#898] Created output block pool with allocatorID 18 => poolID 18 - OK
+12-02 04:41:40.660  2287  2605 D CCodecBufferChannel: [c2.goldfish.h264.decoder#898] Configured output block pool ids 18 => OK
+12-02 04:41:40.660  2287  2605 D Codec2-OutputBufferQueue: remote graphic buffer migration 0/0
+12-02 04:41:40.660  2287  2605 D Codec2Client: setOutputSurface -- failed to set consumer usage (6/BAD_INDEX)
+12-02 04:41:40.660  2287  2605 D Codec2Client: setOutputSurface -- generation=2341890 consumer usage=0x900
+12-02 04:41:40.661   340   340 D C2BqBuffer: local generation change 2341890 , bqId: 9822590205954 migrated buffers # 0
+12-02 04:41:40.661  2287  2605 D Codec2Client: Surface configure completed
+12-02 04:41:40.662   455  2167 W ResourceManagerService: Ignoring request to add new resource entry with value <= 0
+12-02 04:41:40.663  2287  2452 D BufferPoolAccessor2.0: bufferpool2 0x797ef4160768 : 0(0 size) total buffers - 0(0 size) used buffers - 0/6 (recycle/alloc) - 6/1354 (fetch/transfer)
+12-02 04:41:40.663  2287  2452 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x797ef4160768 cached: 0/0M, 0/0% in use; allocs: 6, 0% recycled; transfers: 1354, 100% unfetched
+12-02 04:41:40.663   340  2606 D SimpleC2Component: Using output block pool with poolID 18 => got 18 - 0
+12-02 04:41:40.746  2287  2605 D CCodecConfig: c2 config diff is   c2::u32 raw.crop.height = 768
+12-02 04:41:40.746  2287  2605 D CCodecConfig:   c2::u32 raw.crop.left = 0
+12-02 04:41:40.746  2287  2605 D CCodecConfig:   c2::u32 raw.crop.top = 0
+12-02 04:41:40.746  2287  2605 D CCodecConfig:   c2::u32 raw.crop.width = 352
+12-02 04:41:40.887  2287  2309 D EGL_emulation: app_time_stats: avg=49.87ms min=16.40ms max=474.27ms count=19
+12-02 04:41:41.224   921  2602 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:41.224   921  2602 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:41.224   921  2602 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:41.224   921  2602 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:41.898  2287  2309 D EGL_emulation: app_time_stats: avg=32.41ms min=13.21ms max=42.24ms count=31
+12-02 04:41:42.224   921  2602 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:42.224   921  2602 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:42.224   921  2602 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:42.224   921  2602 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:42.915  2287  2309 D EGL_emulation: app_time_stats: avg=33.91ms min=24.19ms max=50.41ms count=30
+12-02 04:41:43.224   795   795 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-02 04:41:43.224   921  2602 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:43.224   921  2602 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:43.224   921  2602 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:43.224   921  2602 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:327
+12-02 04:41:43.775   795   795 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-02 04:41:43.824   502   525 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
+12-02 04:41:43.930  2287  2309 D EGL_emulation: app_time_stats: avg=32.70ms min=18.32ms max=50.73ms count=31
+12-02 04:41:44.225   921  2602 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:44.225   921  2602 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:44.225   921  2602 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:44.225   921  2602 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
+12-02 04:41:44.931  2287  2309 D EGL_emulation: app_time_stats: avg=33.35ms min=24.00ms max=42.39ms count=30
+12-02 04:41:45.225   921  2602 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:45.225   921  2602 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:45.225   921  2602 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:45.225   921  2602 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:45.660  2287  2451 D BufferPoolAccessor2.0: bufferpool2 0x797ef4140608 : 6(37748736 size) total buffers - 4(25165824 size) used buffers - 0/6 (recycle/alloc) - 6/150 (fetch/transfer)
+12-02 04:41:45.660  2287  2451 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-02 04:41:45.939  2287  2309 D EGL_emulation: app_time_stats: avg=32.49ms min=16.91ms max=50.52ms count=31
+12-02 04:41:46.225   921  2602 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:46.225   921  2602 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:46.225   921  2602 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:46.225   921  2602 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
+12-02 04:41:46.228   795   795 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-02 04:41:46.660  2287  2451 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 0
+12-02 04:41:46.917  2609  2609 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-02 04:41:46.918  2609  2609 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-02 04:41:47.123     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-02 04:41:46.924   132   132 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-02 04:41:46.924  2609  2611 I Gralloc4: mapper 4.x is not supported
+12-02 04:41:46.945  2287  2309 D EGL_emulation: app_time_stats: avg=34.67ms min=24.14ms max=55.62ms count=29
+12-02 04:41:47.016   502  1622 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+12-02 04:41:47.017   502  1622 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }: 0
+12-02 04:41:47.017   502   532 D OomAdjuster: Not killing cached processes
+12-02 04:41:47.024   502   522 I ActivityManager: Broadcast completed: result=0
+12-02 04:41:47.025  1459  1950 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+12-02 04:41:47.024  1459  1459 W com.android.providers.media.module: type=1400 audit(0.0:55): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-38" ino=65538 scontext=u:r:mediaprovider_app:s0:c136,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.android.providers.media.module
+12-02 04:41:47.232     0     0 W audit   : audit_lost=14 audit_rate_limit=5 audit_backlog_limit=64
+12-02 04:41:47.236     0     0 E audit   : rate limit exceeded
+12-02 04:41:47.036  1459  1950 W ModernMediaScanner: Failed to visit /data/local/tmp/s.png: java.nio.file.AccessDeniedException: /data/local/tmp/s.png
+12-02 04:41:47.037  1459  1950 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 7ms, 0 inserts 0 updates 0 deletes
+12-02 04:41:47.039  1459  1950 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+12-02 04:41:47.028  1459  1459 W com.android.providers.media.module: type=1400 audit(0.0:56): avc:  denied  { getattr } for  comm=4173796E635461736B202331 path="/data/local/tmp" dev="dm-38" ino=65538 scontext=u:r:mediaprovider_app:s0:c136,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.android.providers.media.module
+12-02 04:41:47.028  1459  1459 W com.android.providers.media.module: type=1400 audit(0.0:57): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-38" ino=65538 scontext=u:r:mediaprovider_app:s0:c136,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.android.providers.media.module
+12-02 04:41:47.028  1459  1459 W com.android.providers.media.module: type=1400 audit(0.0:58): avc:  denied  { getattr } for  comm=4173796E635461736B202331 path="/data/local/tmp" dev="dm-38" ino=65538 scontext=u:r:mediaprovider_app:s0:c136,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.android.providers.media.module
+12-02 04:41:47.028  1459  1459 W com.android.providers.media.module: type=1400 audit(0.0:59): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-38" ino=65538 scontext=u:r:mediaprovider_app:s0:c136,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.android.providers.media.module
+12-02 04:41:47.076   502  1622 W ActivityTaskManager: callingPackage for (uid=2000, pid=2619) has no WPC
+12-02 04:41:47.079   795  1322 D KeyguardService: setOccluded(false)
+12-02 04:41:47.079   795  1322 D KeyguardViewMediator: setOccluded(false)
+12-02 04:41:47.079   795   795 D KeyguardViewMediator: handleSetOccluded(false)
+12-02 04:41:47.079   502  1622 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+12-02 04:41:47.079   795   830 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.stradaos.launcher.debug/com.stradaos.launcher.Main}
+12-02 04:41:47.091   921  2602 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:119
+12-02 04:41:47.092   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda13@c71bd05
+12-02 04:41:47.092   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda12@ae3315a
+12-02 04:41:47.109   795   876 D EGL_emulation: app_time_stats: avg=589.81ms min=12.83ms max=7967.65ms count=14
+12-02 04:41:47.114   921  2622 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:70
+12-02 04:41:47.225   921  2622 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:47.225   921  2622 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:47.225   921  2622 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:47.225   921  2622 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:47.972  2287  2309 D EGL_emulation: app_time_stats: avg=33.13ms min=17.08ms max=51.28ms count=31
+12-02 04:41:48.225   921  2622 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:48.225   921  2622 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:48.225   921  2622 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:48.225   921  2622 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:48.614  2287  2604 D CCodecBufferChannel: [c2.goldfish.h264.decoder#898] MediaCodec discarded an unknown buffer
+12-02 04:41:48.615  2287  2604 D CCodecBufferChannel: [c2.goldfish.h264.decoder#898] MediaCodec discarded an unknown buffer
+12-02 04:41:48.615   340   340 D C2BqBuffer: configuring null producer: igbp_information(0)
+12-02 04:41:48.615  2287  2604 D CCodecBufferChannel: [c2.goldfish.h264.decoder#898] MediaCodec discarded an unknown buffer
+12-02 04:41:48.615  2287  2604 D CCodecBufferChannel: [c2.goldfish.h264.decoder#898] MediaCodec discarded an unknown buffer
+12-02 04:41:48.616  2287  2604 D SurfaceUtils: disconnecting from surface 0x797e540ea2b0, reason disconnectFromSurface
+12-02 04:41:48.617   340   340 D C2BqBuffer: configuring null producer: igbp_information(0)
+12-02 04:41:48.621  2287  2604 D MediaCodec: flushMediametrics
+12-02 04:41:48.621  2287  2604 D MediaCodec: flushMediametrics
+12-02 04:41:48.621  2287  2604 W MediaCodec: no metrics handle found
+12-02 04:41:48.622   340   340 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-02 04:41:48.623  2287  2623 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-02 04:41:48.624   340   340 I GoldfishComponentStore: in ~ComponentModule
+12-02 04:41:48.624   340   340 I GoldfishComponentStore: unloading dll
+12-02 04:41:49.149  2287  2309 D EGL_emulation: app_time_stats: avg=58.81ms min=26.59ms max=507.88ms count=20
+12-02 04:41:49.225   921  2622 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:49.225   921  2622 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:49.225   921  2622 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:49.225   921  2622 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:50.104   502   517 W ActivityTaskManager: callingPackage for (uid=2000, pid=2629) has no WPC
+12-02 04:41:50.107   502   517 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+12-02 04:41:50.107   795  1322 D KeyguardService: setOccluded(false)
+12-02 04:41:50.107   795  1322 D KeyguardViewMediator: setOccluded(false)
+12-02 04:41:50.107   795   795 D KeyguardViewMediator: handleSetOccluded(false)
+12-02 04:41:50.108   795   830 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.stradaos.launcher.debug/com.stradaos.launcher.Main}
+12-02 04:41:50.108   921  2622 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:119
+12-02 04:41:50.109   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda13@c71bd05
+12-02 04:41:50.109   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda12@ae3315a
+12-02 04:41:50.127   795   876 D EGL_emulation: app_time_stats: avg=215.58ms min=12.81ms max=2719.92ms count=14
+12-02 04:41:50.130   921  2632 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:70
+12-02 04:41:50.163  2287  2309 D EGL_emulation: app_time_stats: avg=506.77ms min=21.76ms max=991.79ms count=2
+12-02 04:41:50.225   921  2632 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:50.225   921  2632 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:50.225   921  2632 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:50.225   921  2632 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:51.171  2287  2309 D EGL_emulation: app_time_stats: avg=503.80ms min=32.80ms max=974.81ms count=2
+12-02 04:41:51.225   921  2632 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:51.225   921  2632 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:51.225   921  2632 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:51.225   921  2632 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:52.226   921  2632 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:52.226   921  2632 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:52.226   921  2632 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:52.226   921  2632 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:53.152  2287  2309 D EGL_emulation: app_time_stats: avg=495.27ms min=15.79ms max=984.66ms count=4
+12-02 04:41:53.226   921  2632 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:53.226   921  2632 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:53.226   921  2632 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:53.226   921  2632 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:53.620  2287  2451 D BufferPoolAccessor2.0: bufferpool2 0x797ef4140608 : 0(0 size) total buffers - 0(0 size) used buffers - 0/6 (recycle/alloc) - 6/237 (fetch/transfer)
+12-02 04:41:53.620  2287  2451 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-02 04:41:53.775   795   795 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-02 04:41:54.167  2287  2309 D EGL_emulation: app_time_stats: avg=506.62ms min=20.12ms max=993.12ms count=2
+12-02 04:41:54.226   921  2632 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:54.226   921  2632 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:54.226   921  2632 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:54.226   921  2632 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:327
+12-02 04:41:55.188  2287  2309 D EGL_emulation: app_time_stats: avg=48.60ms min=15.11ms max=85.11ms count=21
+12-02 04:41:55.226   921  2632 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:55.226   921  2632 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:55.226   921  2632 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:55.226   921  2632 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
+12-02 04:41:56.146   502  1793 W ActivityTaskManager: callingPackage for (uid=2000, pid=2636) has no WPC
+12-02 04:41:56.148   795   929 D KeyguardService: setOccluded(false)
+12-02 04:41:56.148   795   929 D KeyguardViewMediator: setOccluded(false)
+12-02 04:41:56.148   795   795 D KeyguardViewMediator: handleSetOccluded(false)
+12-02 04:41:56.148   502  1793 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+12-02 04:41:56.149   795   830 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.stradaos.launcher.debug/com.stradaos.launcher.Main}
+12-02 04:41:56.159   921  2632 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:119
+12-02 04:41:56.164   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda13@c71bd05
+12-02 04:41:56.164   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda12@ae3315a
+12-02 04:41:56.183   795   876 D EGL_emulation: app_time_stats: avg=432.48ms min=15.85ms max=5760.24ms count=14
+12-02 04:41:56.190   921  2639 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:70
+12-02 04:41:56.208  2287  2309 D EGL_emulation: app_time_stats: avg=24.35ms min=12.01ms max=42.73ms count=40
+12-02 04:41:56.210   502   525 D OomAdjuster: Not killing cached processes
+12-02 04:41:56.226   921  2639 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:56.226   921  2639 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:56.226   921  2639 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:56.226   921  2639 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:57.226   921  2639 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:57.227   921  2639 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:57.227   921  2639 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:57.227   921  2639 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:57.237  2287  2309 D EGL_emulation: app_time_stats: avg=256.93ms min=21.80ms max=939.21ms count=4
+12-02 04:41:57.808   502  1793 D WifiNl80211Manager: Scan result ready event
+12-02 04:41:57.808   502  1793 D WifiNative: Scan result ready event
+12-02 04:41:57.887   502  1793 D CompatibilityChangeReporter: Compat change id reported: 168419799; UID 10141; state: DISABLED
+12-02 04:41:57.887   502  1793 D CompatibilityChangeReporter: Compat change id reported: 273564678; UID 10141; state: DISABLED
+12-02 04:41:57.894   502  1793 D CoreBackPreview: Window{bea698c u0 Toast}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@d1798ea, mPriority=0, mIsAnimationCallback=false}
+12-02 04:41:58.226   921  2639 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:58.227   921  2639 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:58.227   921  2639 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:58.227   921  2639 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:41:59.227   921  2639 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:59.227   921  2639 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:41:59.227   921  2639 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:41:59.227   921  2639 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:42:00.040   795   876 D EGL_emulation: app_time_stats: avg=275.47ms min=15.18ms max=3565.76ms count=14
+12-02 04:42:00.227   921  2639 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:00.227   921  2639 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:00.227   921  2639 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:00.227   921  2639 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:327
+12-02 04:42:01.227   921  2639 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:01.227   921  2639 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:01.227   921  2639 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:01.227   921  2639 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:42:01.261  2287  2287 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@fe7e908
+12-02 04:42:01.262   502  1793 D CoreBackPreview: Window{bea698c u0 Toast}: Setting back callback null
+12-02 04:42:01.263   502  1793 W InputManager-JNI: Input channel object 'bea698c Toast (client)' was disposed without first being removed with the input manager!
+12-02 04:42:01.266   502   517 W NotificationService: Toast already killed. pkg=com.stradaos.launcher.debug token=android.os.BinderProxy@e7ae98e
+12-02 04:42:01.888   502   525 W WindowManager: Unable to start animation, surface is null or no children.
+12-02 04:42:02.227   921  2639 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:02.227   921  2639 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:02.227   921  2639 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:02.227   921  2639 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
+12-02 04:42:03.227   921  2639 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:03.227   921  2639 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:03.227   921  2639 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:03.227   921  2639 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
+12-02 04:42:03.775   795   795 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-02 04:42:04.175   502   517 W ActivityTaskManager: callingPackage for (uid=2000, pid=2644) has no WPC
+12-02 04:42:04.178   921  2639 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:119
+12-02 04:42:04.178   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda13@c71bd05
+12-02 04:42:04.178   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda12@ae3315a
+12-02 04:42:04.179   502   517 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+12-02 04:42:04.179   795  1322 D KeyguardService: setOccluded(false)
+12-02 04:42:04.179   795  1322 D KeyguardViewMediator: setOccluded(false)
+12-02 04:42:04.180   795   795 D KeyguardViewMediator: handleSetOccluded(false)
+12-02 04:42:04.180   795   830 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.stradaos.launcher.debug/com.stradaos.launcher.Main}
+12-02 04:42:04.190   795   876 D EGL_emulation: app_time_stats: avg=4149.92ms min=4149.92ms max=4149.92ms count=1
+12-02 04:42:04.195   921  2647 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:70
+12-02 04:42:04.198   502   525 D OomAdjuster: Not killing cached processes
+12-02 04:42:04.227   921  2647 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:04.227   921  2647 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:04.227   921  2647 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:04.227   921  2647 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:42:05.227   921  2647 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:05.227   921  2647 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:05.227   921  2647 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:05.227   921  2647 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:42:05.446     0     0 W healthd : battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=3000000 cc=10 chg=a
+12-02 04:42:05.696   324  2650 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10141 0}
+12-02 04:42:05.696   324  2651 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-02 04:42:05.696   324  2651 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7e510de9e1d0
+12-02 04:42:05.696   324  2651 I resolv  : doQuery: rcode=0, ancount=2, return value=95
+12-02 04:42:05.698   324  2652 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-02 04:42:05.698   324  2652 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7e50fde94c10
+12-02 04:42:05.698   324  2652 I resolv  : doQuery: rcode=0, ancount=2, return value=71
+12-02 04:42:05.699   324  2653 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10141 0}
+12-02 04:42:05.700   324  2655 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-02 04:42:05.700   324  2655 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7e50fde94c10
+12-02 04:42:05.700   324  2655 I resolv  : doQuery: rcode=0, ancount=2, return value=71
+12-02 04:42:05.701   324  2654 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-02 04:42:05.701   324  2654 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7e510de9e1d0
+12-02 04:42:05.701   324  2654 I resolv  : doQuery: rcode=0, ancount=2, return value=95
+12-02 04:42:05.702  2287  2649 D TrafficStats: tagSocket(117) with statsTag=0xffffffff, statsUid=-1
+12-02 04:42:05.702  2287  2648 D TrafficStats: tagSocket(115) with statsTag=0xffffffff, statsUid=-1
+12-02 04:42:05.863  2287  2309 D EGL_emulation: app_time_stats: avg=2875.28ms min=16.05ms max=7963.05ms count=3
+12-02 04:42:06.228   921  2647 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:06.228   921  2647 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:06.228   921  2647 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:06.228   921  2647 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:42:06.865  2287  2309 D EGL_emulation: app_time_stats: avg=97.96ms min=13.46ms max=356.79ms count=10
+12-02 04:42:07.228   921  2647 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:07.228   921  2647 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:07.228   921  2647 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:07.228   921  2647 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:42:07.258   795   795 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-02 04:42:07.690  2287  2649 D TrafficStats: tagSocket(114) with statsTag=0xffffffff, statsUid=-1
+12-02 04:42:07.743   324  2656 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10141 0}
+12-02 04:42:07.743   324  2657 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-02 04:42:07.743   324  2658 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-02 04:42:07.743   324  2658 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7e50fde94c10
+12-02 04:42:07.743   324  2658 I resolv  : doQuery: rcode=0, ancount=2, return value=71
+12-02 04:42:07.743   324  2657 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7e510de9e1d0
+12-02 04:42:07.743   324  2657 I resolv  : doQuery: rcode=0, ancount=2, return value=95
+12-02 04:42:07.744  2287  2648 D TrafficStats: tagSocket(115) with statsTag=0xffffffff, statsUid=-1
+12-02 04:42:08.205   502  2340 W ActivityTaskManager: callingPackage for (uid=2000, pid=2661) has no WPC
+12-02 04:42:08.208   795  1317 D KeyguardService: setOccluded(false)
+12-02 04:42:08.208   795  1317 D KeyguardViewMediator: setOccluded(false)
+12-02 04:42:08.209   795   795 D KeyguardViewMediator: handleSetOccluded(false)
+12-02 04:42:08.209   502  2340 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+12-02 04:42:08.210   795   830 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.stradaos.launcher.debug/com.stradaos.launcher.Main}
+12-02 04:42:08.221  2287  2309 D EGL_emulation: app_time_stats: avg=90.32ms min=26.41ms max=453.49ms count=15
+12-02 04:42:08.221   921  2647 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:119
+12-02 04:42:08.222   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda13@c71bd05
+12-02 04:42:08.222   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda12@ae3315a
+12-02 04:42:08.247   795   876 D EGL_emulation: app_time_stats: avg=289.67ms min=14.04ms max=3756.92ms count=14
+12-02 04:42:08.251   921  2664 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:70
+12-02 04:42:09.228   921  2664 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:09.228   921  2664 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:09.228   921  2664 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:09.228   921  2664 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:42:09.278  2287  2309 D EGL_emulation: app_time_stats: avg=116.35ms min=3.77ms max=608.38ms count=9
+12-02 04:42:09.649   324   352 I netd    : tetherGetStats() -> {[]} <0.46ms>
+12-02 04:42:09.650   324   352 I netd    : bandwidthSetGlobalAlert(2097152) <0.09ms>
+12-02 04:42:10.228   921  2664 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:10.228   921  2664 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:10.228   921  2664 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:10.228   921  2664 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:42:10.233  2287  2287 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+12-02 04:42:10.233  2287  2287 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+12-02 04:42:10.240  2287  2667 D CCodec  : allocate(c2.goldfish.h264.decoder)
+12-02 04:42:10.241  2287  2667 I CCodec  : setting up 'default' as default (vendor) store
+12-02 04:42:10.241   340  2625 I GoldfishComponentStore: in init
+12-02 04:42:10.241   340  2625 I GoldfishComponentStore: loading dll of path libcodec2_goldfish_avcdec.so
+12-02 04:42:10.241   340  2625 I GoldfishComponentStore: Create()
+12-02 04:42:10.242   340  2625 I GoldfishComponentStore: created interface
+12-02 04:42:10.242   340  2625 I GoldfishComponentStore: created component
+12-02 04:42:10.243  2287  2667 I CCodec  : Created component [c2.goldfish.h264.decoder]
+12-02 04:42:10.243  2287  2667 D CCodecConfig: read media type: video/avc
+12-02 04:42:10.244  2287  2667 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-02 04:42:10.244  2287  2667 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-02 04:42:10.244  2287  2667 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-02 04:42:10.244  2287  2667 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-02 04:42:10.245  2287  2667 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-02 04:42:10.245  2287  2667 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-02 04:42:10.245  2287  2667 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-02 04:42:10.245  2287  2667 D ReflectedParamUpdater: ignored struct field coded.color-format.locations
+12-02 04:42:10.246  2287  2667 D CCodecConfig: ignoring local param raw.size (0xd2001800) as it is already supported
+12-02 04:42:10.246  2287  2667 D CCodecConfig: ignoring local param default.color (0x5200180b) as it is already supported
+12-02 04:42:10.246  2287  2667 D ReflectedParamUpdater: ignored struct field raw.hdr-static-info.mastering
+12-02 04:42:10.246  2287  2667 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+12-02 04:42:10.247  2287  2667 D CCodecConfig: c2 config diff is Dict {
+12-02 04:42:10.247  2287  2667 D CCodecConfig:   c2::u32 coded.pl.level = 20496
+12-02 04:42:10.247  2287  2667 D CCodecConfig:   c2::u32 coded.pl.profile = 20481
+12-02 04:42:10.247  2287  2667 D CCodecConfig:   c2::u32 coded.vui.color.matrix = 0
+12-02 04:42:10.247  2287  2667 D CCodecConfig:   c2::u32 coded.vui.color.primaries = 0
+12-02 04:42:10.247  2287  2667 D CCodecConfig:   c2::u32 coded.vui.color.range = 2
+12-02 04:42:10.247  2287  2667 D CCodecConfig:   c2::u32 coded.vui.color.transfer = 0
+12-02 04:42:10.247  2287  2667 D CCodecConfig:   c2::u32 default.color.matrix = 0
+12-02 04:42:10.247  2287  2667 D CCodecConfig:   c2::u32 default.color.primaries = 0
+12-02 04:42:10.247  2287  2667 D CCodecConfig:   c2::u32 default.color.range = 0
+12-02 04:42:10.247  2287  2667 D CCodecConfig:   c2::u32 default.color.transfer = 0
+12-02 04:42:10.247  2287  2667 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 6291456
+12-02 04:42:10.247  2287  2667 D CCodecConfig:   c2::u32 input.delay.value = 0
+12-02 04:42:10.247  2287  2667 D CCodecConfig:   string input.media-type.value = "video/avc"
+12-02 04:42:10.247  2287  2667 D CCodecConfig:   c2::u32 output.delay.value = 8
+12-02 04:42:10.247  2287  2667 D CCodecConfig:   string output.media-type.value = "video/raw"
+12-02 04:42:10.247  2287  2667 D CCodecConfig:   c2::u32 raw.color.matrix = 0
+12-02 04:42:10.247  2287  2667 D CCodecConfig:   c2::u32 raw.color.primaries = 0
+12-02 04:42:10.247  2287  2667 D CCodecConfig:   c2::u32 raw.color.range = 2
+12-02 04:42:10.247  2287  2667 D CCodecConfig:   c2::u32 raw.color.transfer = 0
+12-02 04:42:10.247  2287  2667 D CCodecConfig:   c2::u32 raw.max-size.height = 240
+12-02 04:42:10.247  2287  2667 D CCodecConfig:   c2::u32 raw.max-size.width = 320
+12-02 04:42:10.247  2287  2667 D CCodecConfig:   c2::u32 raw.pixel-format.value = 35
+12-02 04:42:10.247  2287  2667 D CCodecConfig:   c2::i32 raw.rotation.flip = 0
+12-02 04:42:10.247  2287  2667 D CCodecConfig:   c2::i32 raw.rotation.value = 0
+12-02 04:42:10.247  2287  2667 D CCodecConfig:   c2::u32 raw.sar.height = 1
+12-02 04:42:10.247  2287  2667 D CCodecConfig:   c2::u32 raw.sar.width = 1
+12-02 04:42:10.247  2287  2667 D CCodecConfig:   c2::u32 raw.size.height = 240
+12-02 04:42:10.247  2287  2667 D CCodecConfig:   c2::u32 raw.size.width = 320
+12-02 04:42:10.247  2287  2667 D CCodecConfig:   c2:
+12-02 04:42:10.247  2287  2667 W ColorUtils: expected specified color aspects (2:0:0:0)
+12-02 04:42:10.248  2287  2666 D MediaCodec: flushMediametrics
+12-02 04:42:10.248  2287  2666 D SurfaceUtils: connecting to surface 0x797e540ec4c0, reason connectToSurface
+12-02 04:42:10.248  2287  2666 I MediaCodec: [c2.goldfish.h264.decoder] setting surface generation to 2341891
+12-02 04:42:10.248  2287  2666 D SurfaceUtils: disconnecting from surface 0x797e540ec4c0, reason connectToSurface(reconnect)
+12-02 04:42:10.248  2287  2666 D SurfaceUtils: connecting to surface 0x797e540ec4c0, reason connectToSurface(reconnect)
+12-02 04:42:10.248  2287  2667 D CCodec  : [c2.goldfish.h264.decoder] buffers are bound to CCodec for this session
+12-02 04:42:10.248  2287  2667 D CCodecConfig: no c2 equivalents for csd-1
+12-02 04:42:10.248  2287  2667 D CCodecConfig: no c2 equivalents for native-window
+12-02 04:42:10.248  2287  2667 D CCodecConfig: no c2 equivalents for flags
+12-02 04:42:10.249  2287  2667 D CCodecConfig: config failed => CORRUPTED
+12-02 04:42:10.249  2287  2667 D CCodecConfig: c2 config diff is   c2::u32 raw.size.height = 768
+12-02 04:42:10.249  2287  2667 D CCodecConfig:   c2::u32 raw.size.width = 352
+12-02 04:42:10.249  2287  2667 W Codec2Client: query -- param skipped: index = 1107298332.
+12-02 04:42:10.249  2287  2667 D CCodec  : client requested max input size 270336, which is smaller than what component recommended (6291456); overriding with component recommendation.
+12-02 04:42:10.249  2287  2667 W CCodec  : This behavior is subject to change. It is recommended that app developers double check whether the requested max input size is in reasonable range.
+12-02 04:42:10.249  2287  2667 D CCodec  : encoding statistics level = 0
+12-02 04:42:10.249  2287  2667 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+12-02 04:42:10.249  2287  2667 D CCodec  :   int32_t height = 768
+12-02 04:42:10.249  2287  2667 D CCodec  :   int32_t level = 65536
+12-02 04:42:10.249  2287  2667 D CCodec  :   int32_t max-input-size = 6291456
+12-02 04:42:10.249  2287  2667 D CCodec  :   string mime = "video/avc"
+12-02 04:42:10.249  2287  2667 D CCodec  :   int32_t profile = 65536
+12-02 04:42:10.249  2287  2667 D CCodec  :   int32_t width = 352
+12-02 04:42:10.249  2287  2667 D CCodec  :   Rect crop(0, 0, 351, 767)
+12-02 04:42:10.249  2287  2667 D CCodec  : }
+12-02 04:42:10.249  2287  2667 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+12-02 04:42:10.249  2287  2667 D CCodec  :   int32_t android._color-format = 2135033992
+12-02 04:42:10.249  2287  2667 D CCodec  :   int32_t android._video-scaling = 1
+12-02 04:42:10.249  2287  2667 D CCodec  :   int32_t rotation-degrees = 0
+12-02 04:42:10.249  2287  2667 D CCodec  :   int32_t color-standard = 1
+12-02 04:42:10.249  2287  2667 D CCodec  :   int32_t color-range = 2
+12-02 04:42:10.249  2287  2667 D CCodec  :   int32_t color-transfer = 3
+12-02 04:42:10.249  2287  2667 D CCodec  :   int32_t sar-height = 1
+12-02 04:42:10.249  2287  2667 D CCodec  :   int32_t sar-width = 1
+12-02 04:42:10.249  2287  2667 D CCodec  :   Rect crop(0, 0, 351, 767)
+12-02 04:42:10.249  2287  2667 D CCodec  :   int32_t width = 352
+12-02 04:42:10.249  2287  2667 D CCodec  :   int32_t height = 768
+12-02 04:42:10.249  2287  2667 D CCodec  :   int32_t max-height = 240
+12-02 04:42:10.249  2287  2667 D CCodec  :   int32_t max-width = 320
+12-02 04:42:10.249  2287  2667 D CCodec  :   string mime = "video/raw"
+12-02 04:42:10.249  2287  2667 D CCodec  :   int32_t android._dataspace = 260
+12-02 04:42:10.249  2287  2667 D CCodec  :   int32_t color-format = 2130708361
+12-02 04:42:10.249  2287  2667 D CCodec  : }
+12-02 04:42:10.249  2287  2667 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+12-02 04:42:10.249  2287  2667 D CCodecConfig: c2 config diff is   c2::u32 raw.max-size.height = 768
+12-02 04:42:10.249  2287  2667 D CCodecConfig:   c2::u32 raw.max-size.width = 352
+12-02 04:42:10.250   340  2668 D C2GoldfishAvcDec: calling onInit
+12-02 04:42:10.250  2287  2667 W Codec2Client: query -- param skipped: index = 1342179345.
+12-02 04:42:10.250  2287  2667 W Codec2Client: query -- param skipped: index = 2415921170.
+12-02 04:42:10.250  2287  2667 W Codec2Client: query -- param skipped: index = 1610614798.
+12-02 04:42:10.250  2287  2667 W Codec2Client: query -- param skipped: index = 2684356609.
+12-02 04:42:10.251  2287  2667 D CCodecBufferChannel: [c2.goldfish.h264.decoder#418] Created input block pool with allocatorID 16 => poolID 19 - OK (0)
+12-02 04:42:10.251  2287  2667 D CCodecBufferChannel: [c2.goldfish.h264.decoder#418] Query output surface allocator returned 0 params => BAD_INDEX (6)
+12-02 04:42:10.251  2287  2667 I CCodecBufferChannel: [c2.goldfish.h264.decoder#418] Created output block pool with allocatorID 18 => poolID 19 - OK
+12-02 04:42:10.251  2287  2667 D CCodecBufferChannel: [c2.goldfish.h264.decoder#418] Configured output block pool ids 19 => OK
+12-02 04:42:10.251  2287  2667 D Codec2-OutputBufferQueue: remote graphic buffer migration 0/0
+12-02 04:42:10.251  2287  2667 D Codec2Client: setOutputSurface -- failed to set consumer usage (6/BAD_INDEX)
+12-02 04:42:10.251  2287  2667 D Codec2Client: setOutputSurface -- generation=2341891 consumer usage=0x900
+12-02 04:42:10.252   340   367 D C2BqBuffer: local generation change 2341891 , bqId: 9822590205956 migrated buffers # 0
+12-02 04:42:10.252  2287  2667 D Codec2Client: Surface configure completed
+12-02 04:42:10.253   455  2167 W ResourceManagerService: Ignoring request to add new resource entry with value <= 0
+12-02 04:42:10.254  2287  2452 D BufferPoolAccessor2.0: bufferpool2 0x797ef4140608 : 0(0 size) total buffers - 0(0 size) used buffers - 0/6 (recycle/alloc) - 6/237 (fetch/transfer)
+12-02 04:42:10.254  2287  2452 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x797ef4140608 cached: 0/0M, 0/0% in use; allocs: 6, 0% recycled; transfers: 237, 97% unfetched
+12-02 04:42:10.254   340  2668 D SimpleC2Component: Using output block pool with poolID 19 => got 19 - 0
+12-02 04:42:10.270  2287  2452 D CCodecBufferChannel: [c2.goldfish.h264.decoder#418] Ignoring stale input buffer done callback: last flush index = 0, frameIndex = 0
+12-02 04:42:10.283  2287  2309 D EGL_emulation: app_time_stats: avg=75.51ms min=13.43ms max=477.38ms count=13
+12-02 04:42:10.338  2287  2667 D CCodecConfig: c2 config diff is   c2::u32 raw.crop.height = 768
+12-02 04:42:10.338  2287  2667 D CCodecConfig:   c2::u32 raw.crop.left = 0
+12-02 04:42:10.338  2287  2667 D CCodecConfig:   c2::u32 raw.crop.top = 0
+12-02 04:42:10.338  2287  2667 D CCodecConfig:   c2::u32 raw.crop.width = 352
+12-02 04:42:11.228   921  2664 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:11.228   921  2664 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:11.228   921  2664 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:11.228   921  2664 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:42:11.294  2287  2309 D EGL_emulation: app_time_stats: avg=36.10ms min=14.83ms max=108.78ms count=28
+12-02 04:42:12.228   921  2664 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:12.228   921  2664 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:12.228   921  2664 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:12.228   921  2664 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:327
+12-02 04:42:12.322  2287  2309 D EGL_emulation: app_time_stats: avg=32.02ms min=14.15ms max=37.81ms count=32
+12-02 04:42:13.228   921  2664 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:13.228   921  2664 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:13.228   921  2664 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:13.228   921  2664 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
+12-02 04:42:13.270   795   795 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-02 04:42:13.339  2287  2309 D EGL_emulation: app_time_stats: avg=32.79ms min=18.04ms max=51.85ms count=31
+12-02 04:42:13.776   795   795 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-02 04:42:14.228   921  2664 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:14.229   921  2664 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:14.229   921  2664 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:14.229   921  2664 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
+12-02 04:42:14.357  2287  2309 D EGL_emulation: app_time_stats: avg=33.90ms min=30.44ms max=50.08ms count=30
+12-02 04:42:15.229   921  2664 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:15.229   921  2664 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:15.229   921  2664 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:15.229   921  2664 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
+12-02 04:42:15.251  2287  2451 D BufferPoolAccessor2.0: bufferpool2 0x797ef4167b08 : 6(37748736 size) total buffers - 4(25165824 size) used buffers - 0/6 (recycle/alloc) - 6/150 (fetch/transfer)
+12-02 04:42:15.251  2287  2451 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-02 04:42:15.372  2287  2309 D EGL_emulation: app_time_stats: avg=33.78ms min=28.59ms max=53.35ms count=30
+12-02 04:42:16.229   921  2664 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:16.229   921  2664 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:16.229   921  2664 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:16.229   921  2664 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
+12-02 04:42:16.254  2287  2451 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 0
+12-02 04:42:16.273   795   795 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-02 04:42:16.292  2671  2671 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-02 04:42:16.292  2671  2671 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-02 04:42:16.300   132   132 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-02 04:42:16.300  2671  2673 I Gralloc4: mapper 4.x is not supported
+12-02 04:42:16.500     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-02 04:42:16.374  2287  2309 D EGL_emulation: app_time_stats: avg=33.37ms min=31.62ms max=35.40ms count=30
+12-02 04:42:16.382   502  1793 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+12-02 04:42:16.382   502  1793 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }: 0
+12-02 04:42:16.382   502   532 D OomAdjuster: Not killing cached processes
+12-02 04:42:16.388   502   522 I ActivityManager: Broadcast completed: result=0
+12-02 04:42:16.389  1459  1950 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+12-02 04:42:16.388  1459  1459 W com.android.providers.media.module: type=1400 audit(0.0:63): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-38" ino=65538 scontext=u:r:mediaprovider_app:s0:c136,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.android.providers.media.module
+12-02 04:42:16.388  1459  1459 W com.android.providers.media.module: type=1400 audit(0.0:64): avc:  denied  { getattr } for  comm=4173796E635461736B202331 path="/data/local/tmp" dev="dm-38" ino=65538 scontext=u:r:mediaprovider_app:s0:c136,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.android.providers.media.module
+12-02 04:42:16.592     0     0 W audit   : audit_lost=17 audit_rate_limit=5 audit_backlog_limit=64
+12-02 04:42:16.388  1459  1459 W com.android.providers.media.module: type=1400 audit(0.0:65): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-38" ino=65538 scontext=u:r:mediaprovider_app:s0:c136,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.android.providers.media.module
+12-02 04:42:16.605     0     0 E audit   : rate limit exceeded
+12-02 04:42:16.410  1459  1950 W ModernMediaScanner: Failed to visit /data/local/tmp/s.png: java.nio.file.AccessDeniedException: /data/local/tmp/s.png
+12-02 04:42:16.388  1459  1459 W com.android.providers.media.module: type=1400 audit(0.0:66): avc:  denied  { getattr } for  comm=4173796E635461736B202331 path="/data/local/tmp" dev="dm-38" ino=65538 scontext=u:r:mediaprovider_app:s0:c136,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.android.providers.media.module
+12-02 04:42:16.410  1459  1950 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 20ms, 0 inserts 0 updates 0 deletes
+12-02 04:42:16.411  1459  1950 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+12-02 04:42:16.388  1459  1459 W com.android.providers.media.module: type=1400 audit(0.0:67): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-38" ino=65538 scontext=u:r:mediaprovider_app:s0:c136,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.android.providers.media.module
+12-02 04:42:16.450   502  1793 W ActivityTaskManager: callingPackage for (uid=2000, pid=2681) has no WPC
+12-02 04:42:16.456   795   929 D KeyguardService: setOccluded(false)
+12-02 04:42:16.456   795   929 D KeyguardViewMediator: setOccluded(false)
+12-02 04:42:16.456   502  1793 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+12-02 04:42:16.457   795   795 D KeyguardViewMediator: handleSetOccluded(false)
+12-02 04:42:16.458   795   830 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.stradaos.launcher.debug/com.stradaos.launcher.Main}
+12-02 04:42:16.460   921  2664 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:119
+12-02 04:42:16.460   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda13@c71bd05
+12-02 04:42:16.460   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda12@ae3315a
+12-02 04:42:16.486   921  2684 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:70
+12-02 04:42:16.488   795   876 D EGL_emulation: app_time_stats: avg=588.52ms min=9.88ms max=7948.62ms count=14
+12-02 04:42:17.229   921  2684 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:17.229   921  2684 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:17.229   921  2684 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:17.229   921  2684 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:42:17.390  2287  2309 D EGL_emulation: app_time_stats: avg=32.73ms min=16.78ms max=49.87ms count=31
+12-02 04:42:17.972  2287  2666 D CCodecBufferChannel: [c2.goldfish.h264.decoder#418] MediaCodec discarded an unknown buffer
+12-02 04:42:17.973   340   367 D C2BqBuffer: configuring null producer: igbp_information(0)
+12-02 04:42:17.973  2287  2666 D CCodecBufferChannel: [c2.goldfish.h264.decoder#418] MediaCodec discarded an unknown buffer
+12-02 04:42:17.974  2287  2666 D CCodecBufferChannel: [c2.goldfish.h264.decoder#418] MediaCodec discarded an unknown buffer
+12-02 04:42:17.974  2287  2666 D CCodecBufferChannel: [c2.goldfish.h264.decoder#418] MediaCodec discarded an unknown buffer
+12-02 04:42:17.974  2287  2666 D SurfaceUtils: disconnecting from surface 0x797e540ec4c0, reason disconnectFromSurface
+12-02 04:42:17.974   340   367 D C2BqBuffer: configuring null producer: igbp_information(0)
+12-02 04:42:17.975  2287  2666 D MediaCodec: flushMediametrics
+12-02 04:42:17.975  2287  2666 D MediaCodec: flushMediametrics
+12-02 04:42:17.975  2287  2666 W MediaCodec: no metrics handle found
+12-02 04:42:17.976  2287  2685 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-02 04:42:17.976   340   367 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-02 04:42:17.976   340   367 I GoldfishComponentStore: in ~ComponentModule
+12-02 04:42:17.977   340   367 I GoldfishComponentStore: unloading dll
+12-02 04:42:18.229   921  2684 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:18.230   921  2684 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:18.230   921  2684 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:18.230   921  2684 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:42:18.488  2287  2309 D EGL_emulation: app_time_stats: avg=57.73ms min=31.49ms max=482.33ms count=19
+12-02 04:42:19.230   921  2684 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:19.230   921  2684 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:19.230   921  2684 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:19.230   921  2684 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:42:19.279   795   795 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-02 04:42:19.480   502  1165 W ActivityTaskManager: callingPackage for (uid=2000, pid=2689) has no WPC
+12-02 04:42:19.482   795   929 D KeyguardService: setOccluded(false)
+12-02 04:42:19.482   795   929 D KeyguardViewMediator: setOccluded(false)
+12-02 04:42:19.482   795   795 D KeyguardViewMediator: handleSetOccluded(false)
+12-02 04:42:19.482   795   830 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.stradaos.launcher.debug/com.stradaos.launcher.Main}
+12-02 04:42:19.482   502  1165 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+12-02 04:42:19.488   921  2684 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:119
+12-02 04:42:19.489   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda13@c71bd05
+12-02 04:42:19.489   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda12@ae3315a
+12-02 04:42:19.508   921  2692 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:70
+12-02 04:42:19.509   795   876 D EGL_emulation: app_time_stats: avg=215.55ms min=15.22ms max=2735.02ms count=14
+12-02 04:42:19.528  2287  2309 D EGL_emulation: app_time_stats: avg=519.88ms min=40.31ms max=999.45ms count=2
+12-02 04:42:20.230   921  2692 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:20.230   921  2692 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:20.230   921  2692 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:20.230   921  2692 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:42:20.543  2287  2309 D EGL_emulation: app_time_stats: avg=338.42ms min=14.19ms max=978.41ms count=3
+12-02 04:42:21.230   921  2692 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:21.230   921  2692 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:21.230   921  2692 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:21.230   921  2692 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:42:22.230   921  2692 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:22.230   921  2692 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:22.230   921  2692 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:22.230   921  2692 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:42:22.983  2287  2451 D BufferPoolAccessor2.0: bufferpool2 0x797ef4167b08 : 0(0 size) total buffers - 0(0 size) used buffers - 0/6 (recycle/alloc) - 6/230 (fetch/transfer)
+12-02 04:42:22.983  2287  2451 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-02 04:42:23.230   921  2692 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:23.230   921  2692 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:23.230   921  2692 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:23.230   921  2692 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:327
+12-02 04:42:23.246  2287  2309 D EGL_emulation: app_time_stats: avg=899.11ms min=8.42ms max=1968.56ms count=3
+12-02 04:42:23.776   795   795 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-02 04:42:23.786   795   876 D EGL_emulation: app_time_stats: avg=305.35ms min=14.93ms max=3979.62ms count=14
+12-02 04:42:24.230   921  2692 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:24.230   921  2692 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:24.230   921  2692 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:24.230   921  2692 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
+12-02 04:42:25.230   921  2692 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:25.231   921  2692 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:25.231   921  2692 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:25.231   921  2692 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
+12-02 04:42:26.231   921  2692 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:26.231   921  2692 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:26.231   921  2692 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:26.231   921  2692 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
+12-02 04:42:27.231   921  2692 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:27.231   921  2692 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:27.231   921  2692 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:27.231   921  2692 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
+12-02 04:42:27.505   502   517 W ActivityTaskManager: callingPackage for (uid=2000, pid=2696) has no WPC
+12-02 04:42:27.507   795   929 D KeyguardService: setOccluded(false)
+12-02 04:42:27.507   795   929 D KeyguardViewMediator: setOccluded(false)
+12-02 04:42:27.507   502   517 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+12-02 04:42:27.507   795   795 D KeyguardViewMediator: handleSetOccluded(false)
+12-02 04:42:27.508   795   830 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.stradaos.launcher.debug/com.stradaos.launcher.Main}
+12-02 04:42:27.508   921  2692 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:119
+12-02 04:42:27.510   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda13@c71bd05
+12-02 04:42:27.510   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda12@ae3315a
+12-02 04:42:27.523   795   876 D EGL_emulation: app_time_stats: avg=3736.89ms min=3736.89ms max=3736.89ms count=1
+12-02 04:42:27.529   921  2699 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:70
+12-02 04:42:27.537   502   525 D OomAdjuster: Not killing cached processes
+12-02 04:42:28.231   921  2699 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:28.231   921  2699 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:28.231   921  2699 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:28.231   921  2699 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:42:29.032  2287  2294 I .launcher.debug: JIT allocated 65KB for compiled code of void com.stradaos.launcher.Main$23.run()
+12-02 04:42:29.032  2287  2294 I .launcher.debug: Compiler allocated 4718KB to compile void com.stradaos.launcher.Main$23.run()
+12-02 04:42:29.045  2287  2309 D EGL_emulation: app_time_stats: avg=5799.10ms min=5799.10ms max=5799.10ms count=1
+12-02 04:42:29.231   921  2699 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:29.231   921  2699 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:29.231   921  2699 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:29.231   921  2699 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:42:30.231   921  2699 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:30.231   921  2699 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:30.231   921  2699 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:30.231   921  2699 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:42:30.554  2287  2309 D EGL_emulation: app_time_stats: avg=754.03ms min=521.56ms max=986.51ms count=2
+12-02 04:42:31.231   921  2699 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:31.231   921  2699 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:31.231   921  2699 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:31.231   921  2699 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:327
+12-02 04:42:31.533   502  2340 W ActivityTaskManager: callingPackage for (uid=2000, pid=2702) has no WPC
+12-02 04:42:31.535   502  2340 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+12-02 04:42:31.535   795  1779 D KeyguardService: setOccluded(false)
+12-02 04:42:31.535   795  1779 D KeyguardViewMediator: setOccluded(false)
+12-02 04:42:31.536   795   795 D KeyguardViewMediator: handleSetOccluded(false)
+12-02 04:42:31.536   795   830 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.stradaos.launcher.debug/com.stradaos.launcher.Main}
+12-02 04:42:31.538   921  2699 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:119
+12-02 04:42:31.538   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda13@c71bd05
+12-02 04:42:31.538   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda12@ae3315a
+12-02 04:42:31.560   921  2705 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:70
+12-02 04:42:31.567  2287  2309 D EGL_emulation: app_time_stats: avg=126.62ms min=34.34ms max=678.74ms count=8
+12-02 04:42:31.568   795   876 D EGL_emulation: app_time_stats: avg=288.81ms min=14.28ms max=3746.27ms count=14
+12-02 04:42:32.231   921  2705 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:32.231   921  2705 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:32.231   921  2705 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:32.231   921  2705 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:42:32.574  2287  2309 D EGL_emulation: app_time_stats: avg=45.73ms min=12.23ms max=54.89ms count=22
+12-02 04:42:33.232   921  2705 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:33.232   921  2705 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:33.232   921  2705 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:33.232   921  2705 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:42:33.368  2287  2287 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+12-02 04:42:33.368  2287  2287 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+12-02 04:42:33.372  2287  2708 D CCodec  : allocate(c2.goldfish.h264.decoder)
+12-02 04:42:33.372  2287  2708 I CCodec  : setting up 'default' as default (vendor) store
+12-02 04:42:33.372   340   367 I GoldfishComponentStore: in init
+12-02 04:42:33.372   340   367 I GoldfishComponentStore: loading dll of path libcodec2_goldfish_avcdec.so
+12-02 04:42:33.373   340   367 I GoldfishComponentStore: Create()
+12-02 04:42:33.373   340   367 I GoldfishComponentStore: created interface
+12-02 04:42:33.373   340   367 I GoldfishComponentStore: created component
+12-02 04:42:33.373  2287  2708 I CCodec  : Created component [c2.goldfish.h264.decoder]
+12-02 04:42:33.373  2287  2708 D CCodecConfig: read media type: video/avc
+12-02 04:42:33.374  2287  2708 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-02 04:42:33.374  2287  2708 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-02 04:42:33.374  2287  2708 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-02 04:42:33.374  2287  2708 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-02 04:42:33.374  2287  2708 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-02 04:42:33.374  2287  2708 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-02 04:42:33.374  2287  2708 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-02 04:42:33.375  2287  2708 D ReflectedParamUpdater: ignored struct field coded.color-format.locations
+12-02 04:42:33.375  2287  2708 D CCodecConfig: ignoring local param raw.size (0xd2001800) as it is already supported
+12-02 04:42:33.375  2287  2708 D CCodecConfig: ignoring local param default.color (0x5200180b) as it is already supported
+12-02 04:42:33.375  2287  2708 D ReflectedParamUpdater: ignored struct field raw.hdr-static-info.mastering
+12-02 04:42:33.375  2287  2708 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+12-02 04:42:33.375  2287  2708 D CCodecConfig: c2 config diff is Dict {
+12-02 04:42:33.375  2287  2708 D CCodecConfig:   c2::u32 coded.pl.level = 20496
+12-02 04:42:33.375  2287  2708 D CCodecConfig:   c2::u32 coded.pl.profile = 20481
+12-02 04:42:33.375  2287  2708 D CCodecConfig:   c2::u32 coded.vui.color.matrix = 0
+12-02 04:42:33.375  2287  2708 D CCodecConfig:   c2::u32 coded.vui.color.primaries = 0
+12-02 04:42:33.375  2287  2708 D CCodecConfig:   c2::u32 coded.vui.color.range = 2
+12-02 04:42:33.375  2287  2708 D CCodecConfig:   c2::u32 coded.vui.color.transfer = 0
+12-02 04:42:33.375  2287  2708 D CCodecConfig:   c2::u32 default.color.matrix = 0
+12-02 04:42:33.375  2287  2708 D CCodecConfig:   c2::u32 default.color.primaries = 0
+12-02 04:42:33.375  2287  2708 D CCodecConfig:   c2::u32 default.color.range = 0
+12-02 04:42:33.375  2287  2708 D CCodecConfig:   c2::u32 default.color.transfer = 0
+12-02 04:42:33.375  2287  2708 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 6291456
+12-02 04:42:33.375  2287  2708 D CCodecConfig:   c2::u32 input.delay.value = 0
+12-02 04:42:33.375  2287  2708 D CCodecConfig:   string input.media-type.value = "video/avc"
+12-02 04:42:33.375  2287  2708 D CCodecConfig:   c2::u32 output.delay.value = 8
+12-02 04:42:33.375  2287  2708 D CCodecConfig:   string output.media-type.value = "video/raw"
+12-02 04:42:33.375  2287  2708 D CCodecConfig:   c2::u32 raw.color.matrix = 0
+12-02 04:42:33.375  2287  2708 D CCodecConfig:   c2::u32 raw.color.primaries = 0
+12-02 04:42:33.375  2287  2708 D CCodecConfig:   c2::u32 raw.color.range = 2
+12-02 04:42:33.375  2287  2708 D CCodecConfig:   c2::u32 raw.color.transfer = 0
+12-02 04:42:33.375  2287  2708 D CCodecConfig:   c2::u32 raw.max-size.height = 240
+12-02 04:42:33.375  2287  2708 D CCodecConfig:   c2::u32 raw.max-size.width = 320
+12-02 04:42:33.375  2287  2708 D CCodecConfig:   c2::u32 raw.pixel-format.value = 35
+12-02 04:42:33.375  2287  2708 D CCodecConfig:   c2::i32 raw.rotation.flip = 0
+12-02 04:42:33.375  2287  2708 D CCodecConfig:   c2::i32 raw.rotation.value = 0
+12-02 04:42:33.375  2287  2708 D CCodecConfig:   c2::u32 raw.sar.height = 1
+12-02 04:42:33.375  2287  2708 D CCodecConfig:   c2::u32 raw.sar.width = 1
+12-02 04:42:33.375  2287  2708 D CCodecConfig:   c2::u32 raw.size.height = 240
+12-02 04:42:33.375  2287  2708 D CCodecConfig:   c2::u32 raw.size.width = 320
+12-02 04:42:33.375  2287  2708 D CCodecConfig:   c2:
+12-02 04:42:33.376  2287  2708 W ColorUtils: expected specified color aspects (2:0:0:0)
+12-02 04:42:33.377  2287  2707 D MediaCodec: flushMediametrics
+12-02 04:42:33.377  2287  2707 D SurfaceUtils: connecting to surface 0x797e54107f90, reason connectToSurface
+12-02 04:42:33.377  2287  2707 I MediaCodec: [c2.goldfish.h264.decoder] setting surface generation to 2341892
+12-02 04:42:33.377  2287  2707 D SurfaceUtils: disconnecting from surface 0x797e54107f90, reason connectToSurface(reconnect)
+12-02 04:42:33.377  2287  2707 D SurfaceUtils: connecting to surface 0x797e54107f90, reason connectToSurface(reconnect)
+12-02 04:42:33.378  2287  2708 D CCodec  : [c2.goldfish.h264.decoder] buffers are bound to CCodec for this session
+12-02 04:42:33.378  2287  2708 D CCodecConfig: no c2 equivalents for csd-1
+12-02 04:42:33.378  2287  2708 D CCodecConfig: no c2 equivalents for native-window
+12-02 04:42:33.378  2287  2708 D CCodecConfig: no c2 equivalents for flags
+12-02 04:42:33.378  2287  2708 D CCodecConfig: config failed => CORRUPTED
+12-02 04:42:33.378  2287  2708 D CCodecConfig: c2 config diff is   c2::u32 raw.size.height = 768
+12-02 04:42:33.378  2287  2708 D CCodecConfig:   c2::u32 raw.size.width = 352
+12-02 04:42:33.378  2287  2708 W Codec2Client: query -- param skipped: index = 1107298332.
+12-02 04:42:33.378  2287  2708 D CCodec  : client requested max input size 270336, which is smaller than what component recommended (6291456); overriding with component recommendation.
+12-02 04:42:33.378  2287  2708 W CCodec  : This behavior is subject to change. It is recommended that app developers double check whether the requested max input size is in reasonable range.
+12-02 04:42:33.378  2287  2708 D CCodec  : encoding statistics level = 0
+12-02 04:42:33.378  2287  2708 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+12-02 04:42:33.378  2287  2708 D CCodec  :   int32_t height = 768
+12-02 04:42:33.378  2287  2708 D CCodec  :   int32_t level = 65536
+12-02 04:42:33.378  2287  2708 D CCodec  :   int32_t max-input-size = 6291456
+12-02 04:42:33.378  2287  2708 D CCodec  :   string mime = "video/avc"
+12-02 04:42:33.378  2287  2708 D CCodec  :   int32_t profile = 65536
+12-02 04:42:33.378  2287  2708 D CCodec  :   int32_t width = 352
+12-02 04:42:33.378  2287  2708 D CCodec  :   Rect crop(0, 0, 351, 767)
+12-02 04:42:33.378  2287  2708 D CCodec  : }
+12-02 04:42:33.378  2287  2708 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+12-02 04:42:33.378  2287  2708 D CCodec  :   int32_t android._color-format = 2135033992
+12-02 04:42:33.378  2287  2708 D CCodec  :   int32_t android._video-scaling = 1
+12-02 04:42:33.378  2287  2708 D CCodec  :   int32_t rotation-degrees = 0
+12-02 04:42:33.378  2287  2708 D CCodec  :   int32_t color-standard = 1
+12-02 04:42:33.378  2287  2708 D CCodec  :   int32_t color-range = 2
+12-02 04:42:33.378  2287  2708 D CCodec  :   int32_t color-transfer = 3
+12-02 04:42:33.378  2287  2708 D CCodec  :   int32_t sar-height = 1
+12-02 04:42:33.378  2287  2708 D CCodec  :   int32_t sar-width = 1
+12-02 04:42:33.378  2287  2708 D CCodec  :   Rect crop(0, 0, 351, 767)
+12-02 04:42:33.378  2287  2708 D CCodec  :   int32_t width = 352
+12-02 04:42:33.378  2287  2708 D CCodec  :   int32_t height = 768
+12-02 04:42:33.378  2287  2708 D CCodec  :   int32_t max-height = 240
+12-02 04:42:33.378  2287  2708 D CCodec  :   int32_t max-width = 320
+12-02 04:42:33.378  2287  2708 D CCodec  :   string mime = "video/raw"
+12-02 04:42:33.378  2287  2708 D CCodec  :   int32_t android._dataspace = 260
+12-02 04:42:33.378  2287  2708 D CCodec  :   int32_t color-format = 2130708361
+12-02 04:42:33.378  2287  2708 D CCodec  : }
+12-02 04:42:33.379  2287  2708 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+12-02 04:42:33.379  2287  2708 D CCodecConfig: c2 config diff is   c2::u32 raw.max-size.height = 768
+12-02 04:42:33.379  2287  2708 D CCodecConfig:   c2::u32 raw.max-size.width = 352
+12-02 04:42:33.380   340  2709 D C2GoldfishAvcDec: calling onInit
+12-02 04:42:33.380  2287  2708 W Codec2Client: query -- param skipped: index = 1342179345.
+12-02 04:42:33.380  2287  2708 W Codec2Client: query -- param skipped: index = 2415921170.
+12-02 04:42:33.380  2287  2708 W Codec2Client: query -- param skipped: index = 1610614798.
+12-02 04:42:33.380  2287  2708 W Codec2Client: query -- param skipped: index = 2684356609.
+12-02 04:42:33.380  2287  2708 D CCodecBufferChannel: [c2.goldfish.h264.decoder#98] Created input block pool with allocatorID 16 => poolID 20 - OK (0)
+12-02 04:42:33.380  2287  2708 D CCodecBufferChannel: [c2.goldfish.h264.decoder#98] Query output surface allocator returned 0 params => BAD_INDEX (6)
+12-02 04:42:33.380  2287  2708 I CCodecBufferChannel: [c2.goldfish.h264.decoder#98] Created output block pool with allocatorID 18 => poolID 20 - OK
+12-02 04:42:33.380  2287  2708 D CCodecBufferChannel: [c2.goldfish.h264.decoder#98] Configured output block pool ids 20 => OK
+12-02 04:42:33.380  2287  2708 D Codec2-OutputBufferQueue: remote graphic buffer migration 0/0
+12-02 04:42:33.381  2287  2708 D Codec2Client: setOutputSurface -- failed to set consumer usage (6/BAD_INDEX)
+12-02 04:42:33.381  2287  2708 D Codec2Client: setOutputSurface -- generation=2341892 consumer usage=0x900
+12-02 04:42:33.382   340   367 D C2BqBuffer: local generation change 2341892 , bqId: 9822590205957 migrated buffers # 0
+12-02 04:42:33.382  2287  2708 D Codec2Client: Surface configure completed
+12-02 04:42:33.382   455  2167 W ResourceManagerService: Ignoring request to add new resource entry with value <= 0
+12-02 04:42:33.383  2287  2452 D BufferPoolAccessor2.0: bufferpool2 0x797ef4167b08 : 0(0 size) total buffers - 0(0 size) used buffers - 0/6 (recycle/alloc) - 6/230 (fetch/transfer)
+12-02 04:42:33.383  2287  2452 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x797ef4167b08 cached: 0/0M, 0/0% in use; allocs: 6, 0% recycled; transfers: 230, 97% unfetched
+12-02 04:42:33.383   340  2709 D SimpleC2Component: Using output block pool with poolID 20 => got 20 - 0
+12-02 04:42:33.495  2287  2708 D CCodecConfig: c2 config diff is   c2::u32 raw.crop.height = 768
+12-02 04:42:33.495  2287  2708 D CCodecConfig:   c2::u32 raw.crop.left = 0
+12-02 04:42:33.495  2287  2708 D CCodecConfig:   c2::u32 raw.crop.top = 0
+12-02 04:42:33.495  2287  2708 D CCodecConfig:   c2::u32 raw.crop.width = 352
+12-02 04:42:33.499  2287  2452 D CCodecBuffers: [c2.goldfish.h264.decoder#98:1D-Input.Impl[N]] codec released a buffer owned by client (index 0)
+12-02 04:42:33.554  2287  2452 D CCodecBuffers: [c2.goldfish.h264.decoder#98:1D-Input.Impl[N]] codec released a buffer owned by client (index 2)
+12-02 04:42:33.580  2287  2309 D EGL_emulation: app_time_stats: avg=39.56ms min=9.13ms max=313.11ms count=24
+12-02 04:42:33.776   795   795 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-02 04:42:34.232   921  2705 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:34.232   921  2705 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:34.232   921  2705 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:34.232   921  2705 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:42:34.607  2287  2309 D EGL_emulation: app_time_stats: avg=33.10ms min=11.38ms max=50.48ms count=31
+12-02 04:42:35.232   921  2705 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:35.232   921  2705 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:35.232   921  2705 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:35.232   921  2705 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:327
+12-02 04:42:35.266  2287  2452 D CCodecBuffers: [c2.goldfish.h264.decoder#98:1D-Input.Impl[N]] codec released a buffer owned by client (index 1)
+12-02 04:42:35.622  2287  2309 D EGL_emulation: app_time_stats: avg=32.71ms min=18.58ms max=44.59ms count=31
+12-02 04:42:36.232   921  2705 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:36.232   921  2705 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:36.232   921  2705 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:36.232   921  2705 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
+12-02 04:42:36.622  2287  2309 D EGL_emulation: app_time_stats: avg=33.32ms min=24.74ms max=41.97ms count=30
+12-02 04:42:37.232   921  2705 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:37.232   921  2705 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:37.232   921  2705 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:37.232   921  2705 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
+12-02 04:42:37.639  2287  2309 D EGL_emulation: app_time_stats: avg=32.80ms min=17.00ms max=50.80ms count=31
+12-02 04:42:38.233   921  2705 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:38.233   921  2705 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:38.233   921  2705 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:38.233   921  2705 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
+12-02 04:42:38.381  2287  2451 D BufferPoolAccessor2.0: bufferpool2 0x797ef4176b88 : 6(37748736 size) total buffers - 4(25165824 size) used buffers - 0/6 (recycle/alloc) - 6/150 (fetch/transfer)
+12-02 04:42:38.381  2287  2451 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-02 04:42:38.657  2287  2309 D EGL_emulation: app_time_stats: avg=33.91ms min=19.46ms max=50.85ms count=30
+12-02 04:42:39.233   921  2705 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:39.233   921  2705 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:39.233   921  2705 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:39.233   921  2705 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
+12-02 04:42:39.381  2287  2451 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 0
+12-02 04:42:39.618  2712  2712 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-02 04:42:39.618  2712  2712 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-02 04:42:39.629   132   132 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-02 04:42:39.629  2712  2714 I Gralloc4: mapper 4.x is not supported
+12-02 04:42:39.829     0     0 I servicemanager: Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-02 04:42:39.674  2287  2309 D EGL_emulation: app_time_stats: avg=32.79ms min=16.87ms max=50.90ms count=31
+12-02 04:42:39.718   502  2340 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+12-02 04:42:39.719   502  2340 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }: 0
+12-02 04:42:39.719   502   532 D OomAdjuster: Not killing cached processes
+12-02 04:42:39.723   502   522 I ActivityManager: Broadcast completed: result=0
+12-02 04:42:39.725  1459  1950 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+12-02 04:42:39.927     0     0 W audit   : audit_lost=20 audit_rate_limit=5 audit_backlog_limit=64
+12-02 04:42:39.928     0     0 E audit   : rate limit exceeded
+12-02 04:42:39.724  1459  1459 W com.android.providers.media.module: type=1400 audit(0.0:71): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-38" ino=65538 scontext=u:r:mediaprovider_app:s0:c136,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.android.providers.media.module
+12-02 04:42:39.735  1459  1950 W ModernMediaScanner: Failed to visit /data/local/tmp/s.png: java.nio.file.AccessDeniedException: /data/local/tmp/s.png
+12-02 04:42:39.724  1459  1459 W com.android.providers.media.module: type=1400 audit(0.0:72): avc:  denied  { getattr } for  comm=4173796E635461736B202331 path="/data/local/tmp" dev="dm-38" ino=65538 scontext=u:r:mediaprovider_app:s0:c136,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.android.providers.media.module
+12-02 04:42:39.737  1459  1950 I MediaProvider: Scanned internal due to REASON_DEMAND, found 0 items in 11ms, 0 inserts 0 updates 0 deletes
+12-02 04:42:39.737  1459  1950 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService }
+12-02 04:42:39.724  1459  1459 W com.android.providers.media.module: type=1400 audit(0.0:73): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-38" ino=65538 scontext=u:r:mediaprovider_app:s0:c136,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.android.providers.media.module
+12-02 04:42:39.724  1459  1459 W com.android.providers.media.module: type=1400 audit(0.0:74): avc:  denied  { getattr } for  comm=4173796E635461736B202331 path="/data/local/tmp" dev="dm-38" ino=65538 scontext=u:r:mediaprovider_app:s0:c136,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.android.providers.media.module
+12-02 04:42:39.724  1459  1459 W com.android.providers.media.module: type=1400 audit(0.0:75): avc:  denied  { search } for  comm=4173796E635461736B202331 name="tmp" dev="dm-38" ino=65538 scontext=u:r:mediaprovider_app:s0:c136,c256,c512,c768 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0 app=com.android.providers.media.module
+12-02 04:42:39.773   502  2340 W ActivityTaskManager: callingPackage for (uid=2000, pid=2722) has no WPC
+12-02 04:42:39.775   795   861 D KeyguardService: setOccluded(false)
+12-02 04:42:39.775   795   861 D KeyguardViewMediator: setOccluded(false)
+12-02 04:42:39.775   795   795 D KeyguardViewMediator: handleSetOccluded(false)
+12-02 04:42:39.775   502  2340 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+12-02 04:42:39.778   921  2705 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:119
+12-02 04:42:39.778   795   830 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.stradaos.launcher.debug/com.stradaos.launcher.Main}
+12-02 04:42:39.778   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda13@c71bd05
+12-02 04:42:39.778   502   522 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda12@ae3315a
+12-02 04:42:39.794   795   876 D EGL_emulation: app_time_stats: avg=587.07ms min=3.71ms max=7937.90ms count=14
+12-02 04:42:39.800   921  2725 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:70
+12-02 04:42:39.960   324   352 I netd    : tetherGetStats() -> {[]} <0.38ms>
+12-02 04:42:39.962   324   352 I netd    : bandwidthSetGlobalAlert(2097152) <0.10ms>
+12-02 04:42:40.233   921  2725 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:40.233   921  2725 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:40.233   921  2725 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:40.233   921  2725 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:42:40.705  2287  2309 D EGL_emulation: app_time_stats: avg=33.24ms min=20.71ms max=45.96ms count=31
+12-02 04:42:41.233   921  2725 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:41.233   921  2725 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:41.233   921  2725 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:41.233   921  2725 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:42:41.286  2287  2707 D CCodecBufferChannel: [c2.goldfish.h264.decoder#98] MediaCodec discarded an unknown buffer
+12-02 04:42:41.286  2287  2707 D CCodecBufferChannel: [c2.goldfish.h264.decoder#98] MediaCodec discarded an unknown buffer
+12-02 04:42:41.286  2287  2707 D CCodecBufferChannel: [c2.goldfish.h264.decoder#98] MediaCodec discarded an unknown buffer
+12-02 04:42:41.287   340   367 D C2BqBuffer: configuring null producer: igbp_information(0)
+12-02 04:42:41.288  2287  2707 D CCodecBufferChannel: [c2.goldfish.h264.decoder#98] MediaCodec discarded an unknown buffer
+12-02 04:42:41.288  2287  2707 D SurfaceUtils: disconnecting from surface 0x797e54107f90, reason disconnectFromSurface
+12-02 04:42:41.289   340   367 D C2BqBuffer: configuring null producer: igbp_information(0)
+12-02 04:42:41.290  2287  2707 D MediaCodec: flushMediametrics
+12-02 04:42:41.290  2287  2708 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-02 04:42:41.290   340   367 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-02 04:42:41.291   340   367 I GoldfishComponentStore: in ~ComponentModule
+12-02 04:42:41.291   340   367 I GoldfishComponentStore: unloading dll
+12-02 04:42:41.293  2287  2707 D MediaCodec: flushMediametrics
+12-02 04:42:41.293  2287  2707 W MediaCodec: no metrics handle found
+12-02 04:42:41.833  2287  2309 D EGL_emulation: app_time_stats: avg=59.33ms min=26.51ms max=519.96ms count=19
+12-02 04:42:42.233   921  2725 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:42.233   921  2725 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:42.233   921  2725 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:42.233   921  2725 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:42:42.853  2287  2309 D EGL_emulation: app_time_stats: avg=509.77ms min=32.43ms max=987.10ms count=2
+12-02 04:42:43.233   921  2725 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:43.233   921  2725 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:43.233   921  2725 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:43.233   921  2725 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-02 04:42:43.776   795   795 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-02 04:42:44.233   921  2725 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:44.233   921  2725 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:44.233   921  2725 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:44.233   921  2725 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:327
+12-02 04:42:44.266  2287  2309 D EGL_emulation: app_time_stats: avg=706.37ms min=416.39ms max=996.36ms count=2
+12-02 04:42:44.780   502   525 E BLASTSyncEngine: WM sent Transaction to organized, but never received commit callback. Application ANR likely to follow.
+12-02 04:42:45.233   921  2725 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:45.233   921  2725 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:45.233   921  2725 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:45.233   921  2725 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
+12-02 04:42:45.266  2287  2309 D EGL_emulation: app_time_stats: avg=45.07ms min=10.16ms max=54.49ms count=22
+12-02 04:42:46.234   921  2725 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:46.234   921  2725 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-02 04:42:46.234   921  2725 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-02 04:42:46.234   921  2725 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:333
+12-02 04:42:46.286  2287  2309 D EGL_emulation: app_time_stats: avg=46.35ms min=13.47ms max=53.00ms count=22
+12-02 04:42:46.293  2287  2451 D BufferPoolAccessor2.0: bufferpool2 0x797ef4176b88 : 0(0 size) total buffers - 0(0 size) used buffers - 0/6 (recycle/alloc) - 6/236 (fetch/transfer)
+12-02 04:42:46.293  2287  2451 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-02 04:42:46.314   795   795 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-02 04:42:47.000     0     0 I logd    : logdr: UID=2000 GID=2000 PID=2728 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns

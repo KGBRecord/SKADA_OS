@@ -1,0 +1,24 @@
+== 11,300
+I/StradaVistas( 2580): com.android.internal.policy.impl.PhoneWindow$DecorView [0,0 1024x600] a=1.0 layer=0 tx=0.0 bg=ColorDrawable
+I/StradaVistas( 2580):   android.widget.LinearLayout [0,0 1024x600] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):     android.widget.FrameLayout [0,0 1024x600] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):       Main$1 [0,0 1024x600] a=1.0 layer=0 tx=0.0 bg=BitmapDrawable
+I/StradaVistas( 2580):         android.widget.FrameLayout [0,0 1024x600] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):           android.widget.FrameLayout [4,46 312x482] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):             android.widget.FrameLayout [4,46 312x482] a=1.0 layer=0 tx=0.0 bg=Card
+== 11,100
+I/StradaVistas( 2580): com.android.internal.policy.impl.PhoneWindow$DecorView [0,0 1024x600] a=1.0 layer=0 tx=0.0 bg=ColorDrawable
+I/StradaVistas( 2580):   android.widget.LinearLayout [0,0 1024x600] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):     android.widget.FrameLayout [0,0 1024x600] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):       Main$1 [0,0 1024x600] a=1.0 layer=0 tx=0.0 bg=BitmapDrawable
+I/StradaVistas( 2580):         android.widget.FrameLayout [0,0 1024x600] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):           android.widget.FrameLayout [4,46 312x482] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):             android.widget.FrameLayout [4,46 312x482] a=1.0 layer=0 tx=0.0 bg=Card
+== 300,40
+I/StradaVistas( 2580): com.android.internal.policy.impl.PhoneWindow$DecorView [0,0 1024x600] a=1.0 layer=0 tx=0.0 bg=ColorDrawable
+I/StradaVistas( 2580):   android.widget.LinearLayout [0,0 1024x600] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):     android.widget.FrameLayout [0,0 1024x600] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):       Main$1 [0,0 1024x600] a=1.0 layer=0 tx=0.0 bg=BitmapDrawable
+I/StradaVistas( 2580):         android.widget.FrameLayout [0,0 1024x600] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):           android.widget.LinearLayout [12,8 412x38] a=1.0 layer=0 tx=0.0
+I/StradaVistas( 2580):             android.widget.LinearLayout [159,8 153x38] a=1.0 layer=0 tx=0.0 bg=GradientDrawable
