@@ -2,8 +2,8 @@
 # Bloque 29 (2.43): #62 vista 3D (inclinada) y #85 nombre de la calle debajo de la flecha, con el mapa sin conexión
 # (colombia.map) y por internet (Photon), en todos los temas. Uso: bloque29.sh API APK CARPETA
 API=$1; APK=$2; OUT=$3; mkdir -p $OUT
-PKG=com.stradaos.launcher.debug
-ACT=$PKG/com.stradaos.launcher.Main
+PKG=cloud.kgb_record.skada.debug
+ACT=$PKG/cloud.kgb_record.skada.Main
 adb wait-for-device
 for i in $(seq 1 100); do [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = "1" ] && break; sleep 3; done
 sleep 15
@@ -90,7 +90,7 @@ go mapa-3d:1 2; go rumbo:1 6; mover 10; sleep 6; shot e01-calle-photon
 mover 10; sleep 8; shot e02-calle-photon-2
 go mapa-diag 4; shot e03-diag
 adb shell input keyevent 4; sleep 2
-adb logcat -d -s StradaMapa 2>/dev/null > $OUT/calles.txt
+adb logcat -d -s SkadaMapa 2>/dev/null > $OUT/calles.txt
 adb logcat -d 2>/dev/null | grep -E "FATAL EXCEPTION|AndroidRuntime|CIERRE" -A12 > $OUT/logcat-fallos.txt
-adb shell cat /sdcard/StradaDiag/fallos.txt > $OUT/fallos-app.txt 2>/dev/null
+adb shell cat /sdcard/SkadaDiag/fallos.txt > $OUT/fallos-app.txt 2>/dev/null
 echo "listo"

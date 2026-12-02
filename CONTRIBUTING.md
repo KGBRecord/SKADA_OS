@@ -1,14 +1,14 @@
 # Cómo contribuir
 
-¡Gracias por querer mejorar StradaOS! 🚗
+¡Gracias por querer mejorar SKADA OS! 🚗
 
 ## Reportar problemas
 Usa la plantilla de [issues](../../issues/new/choose). Lo más útil:
-- La versión de StradaOS y el **Android real** de la pantalla (en *Ajustes → Acerca de*).
+- La versión de SKADA OS y el **Android real** de la pantalla (en *Ajustes → Acerca de*).
 - Fotos de la pantalla.
 - El diagnóstico (*Ajustes → Sistema → Exportar diagnóstico*).
 
-## Traducir StradaOS · Translating StradaOS
+## Traducir SKADA OS · Translating SKADA OS
 
 **Español.** No hace falta saber programar para traducir la app:
 
@@ -46,7 +46,7 @@ Requisitos: JDK 17 y el SDK de Android.
 ## Estructura
 
 ```
-app/src/main/java/com/stradaos/launcher/
+app/src/main/java/cloud/kgb_record/skada/
   Main.java          pantalla de inicio, ajustes, diálogos
   LiveMapView.java   mapa en vivo (teselas OSM, caché, modo oscuro)
   NowPlaying.java    pista en reproducción (Android 4.x + avisos de reproductores y Bluetooth)

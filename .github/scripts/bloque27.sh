@@ -3,8 +3,8 @@
 # #86 modo del mapa aparte y la atribución del mapa sin conexión en Sport Cockpit.
 # Uso: bloque27.sh API APK CARPETA
 API=$1; APK=$2; OUT=$3; mkdir -p $OUT
-PKG=com.stradaos.launcher.debug
-ACT=$PKG/com.stradaos.launcher.Main
+PKG=cloud.kgb_record.skada.debug
+ACT=$PKG/cloud.kgb_record.skada.Main
 adb wait-for-device
 for i in $(seq 1 100); do [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = "1" ] && break; sleep 3; done
 sleep 15
@@ -111,7 +111,7 @@ go al-encender 3; shot f02-abre-la-app
 sleep 7; shot f03-vuelve-al-inicio
 go pref:boot_app= 3; go pref:boot_play= 3
 kill $GEO 2>/dev/null
-adb logcat -d -s StradaBt 2>/dev/null | grep "Al encender" > $OUT/al-encender.txt
+adb logcat -d -s SkadaBt 2>/dev/null | grep "Al encender" > $OUT/al-encender.txt
 adb logcat -d 2>/dev/null | grep -E "FATAL EXCEPTION|AndroidRuntime|CIERRE" -A12 > $OUT/logcat-fallos.txt
-adb shell cat /sdcard/StradaDiag/fallos.txt > $OUT/fallos-app.txt 2>/dev/null
+adb shell cat /sdcard/SkadaDiag/fallos.txt > $OUT/fallos-app.txt 2>/dev/null
 echo "listo"
