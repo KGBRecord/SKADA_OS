@@ -2031,3 +2031,17 @@ Debajo del carro, como en Waze. Con el mapa sin conexión sale del archivo .map;
 Mapa en 3D (inclinado) y nombre de la calle	3D-Karte (geneigt) und Straßenname
 nombre de la calle desde el mapa sin conexión	Straßenname aus der Offline-Karte
 nombre de la calle por internet (Photon)	Straßenname online (Photon)
+Teléfono	Telefon
+Vídeo	Video
+Elige tu app de vídeo	Wähle deine Video-App
+Máx	Max
+Mín	Min
+Humedad	Feuchte
+Viento	Wind
+Todas las apps	Alle Apps
+Brillo	Helligkeit
+Se aplica al launcher	Gilt für den Launcher
+El inicio Dusk tiene un lugar fijo para las tarjetas	Der Dusk-Start hat feste Plätze für die Karten
+El inicio Dusk no tiene tarjeta del vehículo	Der Dusk-Start hat keine Fahrzeugkarte
+El inicio Dusk no tiene velocímetro propio	Der Dusk-Start hat keinen eigenen Tacho
+El inicio Dusk no tiene botón de navegación	Der Dusk-Start hat keine Navigationstaste

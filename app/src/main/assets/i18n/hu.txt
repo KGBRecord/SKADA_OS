@@ -2016,3 +2016,17 @@ Debajo del carro, como en Waze. Con el mapa sin conexión sale del archivo .map;
 Mapa en 3D (inclinado) y nombre de la calle	3D (döntött) térkép és utcanév
 nombre de la calle desde el mapa sin conexión	utcanév az offline térképből
 nombre de la calle por internet (Photon)	utcanév interneten (Photon)
+Teléfono	Telefon
+Vídeo	Videó
+Elige tu app de vídeo	Válaszd ki a videóalkalmazást
+Máx	Max
+Mín	Min
+Humedad	Páratartalom
+Viento	Szél
+Todas las apps	Összes alkalmazás
+Brillo	Fényerő
+Se aplica al launcher	A launcherre vonatkozik
+El inicio Dusk tiene un lugar fijo para las tarjetas	A Dusk kezdőképernyőn a kártyák helye rögzített
+El inicio Dusk no tiene tarjeta del vehículo	A Dusk kezdőképernyőn nincs járműkártya
+El inicio Dusk no tiene velocímetro propio	A Dusk kezdőképernyőnek nincs saját sebességmérője
+El inicio Dusk no tiene botón de navegación	A Dusk kezdőképernyőn nincs navigációs gomb

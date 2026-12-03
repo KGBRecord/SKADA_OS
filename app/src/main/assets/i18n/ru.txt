@@ -2006,3 +2006,17 @@ Debajo del carro, como en Waze. Con el mapa sin conexión sale del archivo .map;
 Mapa en 3D (inclinado) y nombre de la calle	3D-карта (наклонная) и название улицы
 nombre de la calle desde el mapa sin conexión	название улицы из офлайн-карты
 nombre de la calle por internet (Photon)	название улицы через интернет (Photon)
+Teléfono	Телефон
+Vídeo	Видео
+Elige tu app de vídeo	Выберите приложение для видео
+Máx	Макс
+Mín	Мин
+Humedad	Влажность
+Viento	Ветер
+Todas las apps	Все приложения
+Brillo	Яркость
+Se aplica al launcher	Применяется к лаунчеру
+El inicio Dusk tiene un lugar fijo para las tarjetas	На главном экране Dusk у карточек фиксированные места
+El inicio Dusk no tiene tarjeta del vehículo	На главном экране Dusk нет карточки автомобиля
+El inicio Dusk no tiene velocímetro propio	На главном экране Dusk нет собственного спидометра
+El inicio Dusk no tiene botón de navegación	На главном экране Dusk нет кнопки навигации

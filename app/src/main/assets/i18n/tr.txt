@@ -2033,3 +2033,17 @@ Debajo del carro, como en Waze. Con el mapa sin conexión sale del archivo .map;
 Mapa en 3D (inclinado) y nombre de la calle	3D (eğik) harita ve sokak adı
 nombre de la calle desde el mapa sin conexión	çevrimdışı haritadan sokak adı
 nombre de la calle por internet (Photon)	internetten sokak adı (Photon)
+Teléfono	Telefon
+Vídeo	Video
+Elige tu app de vídeo	Video uygulamanı seç
+Máx	En yüksek
+Mín	En düşük
+Humedad	Nem
+Viento	Rüzgâr
+Todas las apps	Tüm uygulamalar
+Brillo	Parlaklık
+Se aplica al launcher	Başlatıcıya uygulanır
+El inicio Dusk tiene un lugar fijo para las tarjetas	Dusk ana ekranında kartların sabit yeri var
+El inicio Dusk no tiene tarjeta del vehículo	Dusk ana ekranında araç kartı yok
+El inicio Dusk no tiene velocímetro propio	Dusk ana ekranının kendi hız göstergesi yok
+El inicio Dusk no tiene botón de navegación	Dusk ana ekranında gezinme düğmesi yok
