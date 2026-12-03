@@ -152,6 +152,7 @@ public class Main extends Activity {
     private FrameLayout settingsView;
     private int settingsCat = -1;
     private TextView drawerClockTv;
+    private boolean duskLow;
     private TextView timeTv, dateTv, greetTv, speedTv, gpsTv, aaBtnTv, aaSubTv, trackTv, artistTv, carTv, chipTv;
     private NowPlaying nowPlaying;
     private Boolean playingState;
@@ -1445,6 +1446,12 @@ public class Main extends Activity {
         shortVertical = vertical && H / (W / 720f) < 900;
         if (shortVertical && !noDock) compactDock = true;
         float dw = 1024 + (sideDock ? RAIL + 8 : 0), dh = sideDock ? 460 : 600;
+        // Dusk en pantalla baja y ancha (1024x480, 1280x480): el lienzo baja de 600 a 480 como mínimo, así la escala no cae
+        // a 0,72 y los botones y el texto no quedan chicos; con un lienzo más bajo las tarjetas se reparten el alto.
+        if (duskHome && !vertical && !sideDock) {
+            float need = H / (W / dw);
+            if (need < 600) dh = Math.max(480f, need);
+        }
         s = Math.min(W / dw, H / dh);
         if (vertical) buildVerticalMetrics(W, H);
         else {
@@ -3529,10 +3536,10 @@ public class Main extends Activity {
                 LinearLayout c = new LinearLayout(this);
                 c.setOrientation(LinearLayout.VERTICAL);
                 c.setGravity(Gravity.CENTER_HORIZONTAL);
-                c.addView(tv(hourLabel(hr.hour), 10, MUTED, false));
+                c.addView(tvC(hourLabel(hr.hour), 10, MUTED, false));
                 ImageView ic = icon(Weather.icon(hr.code, hr.day), 16);
                 c.addView(ic, new LinearLayout.LayoutParams((int) (16 * s), (int) (16 * s)));
-                c.addView(tv(deg(hr.temp), 12, TEXT, true));
+                c.addView(tvC(deg(hr.temp), 12, TEXT, true));
                 LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams((int) (52 * s), -2);
                 panelWxHours.addView(c, lp);
             }
@@ -3596,9 +3603,9 @@ public class Main extends Activity {
                 LinearLayout c = new LinearLayout(this);
                 c.setOrientation(LinearLayout.VERTICAL);
                 c.setGravity(Gravity.CENTER_HORIZONTAL);
-                c.addView(tv(i == 0 ? I18n.t("Ahora") : hourLabel(hr.hour), 11, MUTED, false));
+                c.addView(tvC(i == 0 ? I18n.t("Ahora") : hourLabel(hr.hour), 11, MUTED, false));
                 c.addView(icon(Weather.icon(hr.code, hr.day), 22), new LinearLayout.LayoutParams((int) (22 * s), (int) (22 * s)));
-                c.addView(tv(deg(hr.temp), 14, TEXT, true));
+                c.addView(tvC(deg(hr.temp), 14, TEXT, true));
                 c.addView(rainView(hr.rain, 10, Gravity.CENTER_HORIZONTAL));
                 hrow.addView(c, new LinearLayout.LayoutParams((int) (64 * s), -2));
             }
@@ -3748,7 +3755,13 @@ public class Main extends Activity {
         if ("mph".equals(u)) return true;
         if ("kmh".equals(u)) return false;
         String c = java.util.Locale.getDefault().getCountry();
-        return "US".equals(c) || "GB".equals(c) || "LR".equals(c) || "MM".equals(c);
+        if (!("US".equals(c) || "GB".equals(c) || "LR".equals(c) || "MM".equals(c))) return false;
+        // el idioma del equipo no dice dónde está el carro: un inglés de EE. UU. en Vietnam sigue en km/h; hace falta también la zona horaria
+        String z = java.util.TimeZone.getDefault().getID();
+        if ("US".equals(c)) return z.startsWith("America/") || z.startsWith("US/") || z.startsWith("Pacific/Honolulu") || z.startsWith("Pacific/Guam");
+        if ("GB".equals(c)) return z.equals("Europe/London") || z.equals("GB");
+        if ("LR".equals(c)) return z.equals("Africa/Monrovia");
+        return z.equals("Asia/Yangon") || z.equals("Asia/Rangoon");
     }
 
     /** 0 = bien (o buscando señal), 1 = SKADA OS sin permiso de ubicación, 2 = ubicación del equipo apagada. */
@@ -5676,8 +5689,10 @@ public class Main extends Activity {
         greetTv = tv("", 13, MUTED, false);
 
         final float W0 = vertical ? 720 : 1024 + ex, H0 = boardH;
-        final float M = 20, G = 14, topH = 54, dockH = vertical ? 88 : 84;
-        final float dockY = H0 - 14 - dockH, y0 = topH + 4, bottom = dockY - G;
+        final boolean lowDesk = !vertical && H0 < 590;   // 480-590 de alto: barra de arriba y de abajo más bajas, menos aire entre tarjetas
+        final float M = lowDesk ? 16 : 20, G = lowDesk ? 10 : 14, topH = lowDesk ? 46 : 54, dockH = vertical ? 88 : lowDesk ? 70 : 84;
+        final float dockY = H0 - (lowDesk ? 10 : 14) - dockH, y0 = topH + 4, bottom = dockY - G;
+        duskLow = lowDesk;
         final float ch = bottom - y0;
 
         // ── barra de arriba ──
@@ -5751,11 +5766,11 @@ public class Main extends Activity {
         // ── tarjeta de música ──
         FrameLayout mc = duskCard(mx, my, mw, mh);
         final float pad = 22, tr = vertical ? 64 : 68;
-        float cs = Math.min(vertical ? Math.max(150f, mw * 0.38f) : 164f, mh - pad - tr - 26 - pad);
+        float cs = Math.min(vertical ? Math.max(150f, mw * (mh > 330 ? 0.52f : 0.38f)) : Math.min(Math.max(164f, mh * 0.5f), mw * 0.4f), mh - pad - tr - 22 - pad);
         cs = Math.max(88, cs);
         final boolean shortCard = mh < 300;   // tarjeta baja (cuadrada): carátula, textos y fuentes en el alto de la carátula
         final float blockH = shortCard ? Math.max(cs, 126f) : Math.max(cs, 160f);   // alto del bloque carátula + textos + fuentes
-        float ys = shortCard ? 16 : Math.max(pad, (mh - (blockH + 22 + tr)) / 2);
+        float ys = shortCard ? 16 : vertical ? pad : Math.max(pad, (mh - (blockH + 22 + tr)) / 2);
         playerArt = new PlayerArt(this, s, asset("ic/music_note.png"));
         playerArt.setTile(INNER);
         place(mc, playerArt, pad, ys, cs, cs);
@@ -5780,8 +5795,8 @@ public class Main extends Activity {
             lp.rightMargin = (int) (10 * s);
             chips.addView(c, lp);
         }
-        place(mc, chips, tx, ys + blockH - 56, tw, 56);
-        float ty = ys + blockH + (shortCard ? 10 : 22), gap = 12, sw = (mw - 2 * pad - 2 * gap) / 4;
+        place(mc, chips, tx, shortCard ? ys + blockH - 56 : Math.min(ys + blockH - 56, ys + 110), tw, 56);   // bajo el subtítulo, no pegadas al borde de abajo de una carátula grande
+        float ty = shortCard ? ys + blockH + 10 : vertical ? Math.max(ys + blockH + 22, mh - pad - tr) : ys + blockH + 22, gap = 12, sw = (mw - 2 * pad - 2 * gap) / 4;
         View prev = circleIcon("skip_previous", sw, 30, BTN), play = circleIcon("play_arrow", 2 * sw, 36, RED), next = circleIcon("skip_next", sw, 30, BTN);
         prev.setBackground(round(BTN, 22)); play.setBackground(round(RED, 22)); next.setBackground(round(BTN, 22));
         place(mc, prev, pad, ty, sw, tr);
@@ -5800,9 +5815,11 @@ public class Main extends Activity {
         float em = Math.min(vertical ? Math.max(54f, dw * 0.26f) : 78f, dh * 0.36f);
         final boolean tallCard = vertical && dh > 400;
         duskTall = tallCard;
-        final float stepsH = tallCard ? 120f : 84f;
+        final boolean lowCard = duskLow && dh < 235;
+        final float stepsH = tallCard ? 120f : lowCard ? 76f : 84f;
         final boolean extraLine = false;   // en la tarjeta baja (cuadrada) no cabe: Máx, Mín, humedad y viento se ven al tocar la tarjeta
         if (vertical) em = Math.max(40f, Math.min(em, (dh - stepsH - 8 - 12 - 4 - 48) / 1.15f));
+        else if (lowCard) em = Math.max(40f, Math.min(em, (dh - stepsH - 8 - 12 - 6) / 1.15f));
         timeTv = tv("", 1, TEXT, false);
         timeTv.setTextSize(TypedValue.COMPLEX_UNIT_PX, em * s);
         timeTv.setTypeface(Dusk.font(2) != null ? Dusk.font(2) : Typeface.create("sans-serif-light", Typeface.NORMAL));
@@ -5824,19 +5841,29 @@ public class Main extends Activity {
             place(dc, duskWxDesc, 20 + 80, wy + 2, dw - 120, 20);
             place(dc, duskWxCity, 20 + 80, wy + 22, dw - 120, 18);
         }
-        duskWxExtra = tv("", vertical && dh > 400 ? 18 : 15, SOFT, false);
+        duskWxExtra = tv("", vertical && dh > 400 ? 20 : 15, SOFT, false);
         duskWxExtra.setSingleLine(false);
         duskWxExtra.setMaxLines(4);
-        duskWxExtra.setLineSpacing(0, 1.35f);
+        duskWxExtra.setLineSpacing(0, vertical && dh > 400 ? 1.4f : 1.35f);
+        duskWxExtra.setGravity(Gravity.TOP);
         if (extraLine) {
             duskWxExtra.setSingleLine(true);
             duskWxExtra.setLineSpacing(0, 1f);
             duskWxExtra.setTextSize(TypedValue.COMPLEX_UNIT_PX, 13 * s * FONT);
             place(dc, duskWxExtra, 20, 12 + em * 1.15f + 4 + 46, dw - 40, 24);
-        } else if (tallCard) place(dc, duskWxExtra, 20, 12 + em * 1.15f + 4 + 62, dw - 40, dh - (12 + em * 1.15f + 4 + 62) - stepsH - 12);
+        } else if (tallCard) place(dc, duskWxExtra, 20, 12 + em * 1.15f + 4 + 62, dw - 40, 112);
         duskSteps = new LinearLayout(this);
         duskSteps.setGravity(Gravity.CENTER_VERTICAL);
-        place(dc, duskSteps, 12, dh - stepsH - 8, dw - 24, stepsH);
+        float stepsY = dh - stepsH - 8;
+        if (tallCard) {   // alto: el bloque Máx/Mín/humedad/viento (3 líneas) y debajo las horas, con el hueco repartido a ambos lados
+            float exEnd = 12 + em * 1.15f + 4 + 62 + 112;
+            stepsY = Math.max(exEnd, exEnd + ((dh - 8) - exEnd - stepsH) / 2f);
+        }
+        if (vertical && !tallCard) {   // sin la franja de Máx/Mín: la fila de horas se centra entre el clima y el borde, sin un hueco encima
+            float wEnd = 12 + em * 1.15f + 4 + 44;
+            stepsY = Math.max(wEnd + 6, wEnd + ((dh - 8) - wEnd - stepsH) / 2f);
+        }
+        place(dc, duskSteps, 12, stepsY, dw - 24, stepsH);
         dc.setOnClickListener(new View.OnClickListener() { public void onClick(View v) { showWeatherDetail(); } });
         if (!prefs.getBoolean("weather_on", true)) { duskSteps.setVisibility(View.GONE); duskWxTemp.setVisibility(View.GONE); duskWxDesc.setVisibility(View.GONE); duskWxCity.setVisibility(View.GONE); }
 
@@ -5855,7 +5882,10 @@ public class Main extends Activity {
         final int vmax = Math.max(1, am.getStreamMaxVolume(AudioManager.STREAM_MUSIC));
         for (int k = 0; k < 2; k++) {
             final boolean isVol = k == 0;
-            float ry = sy + k * rowH;
+            final boolean named0 = vertical;
+            float cH = named0 ? 24 + Math.min(46f, rowH - 24) : rowH;
+            float g3 = named0 ? Math.max(6f, (qh - sy - 2 * cH - 8) / 3f) : 0;   // tres huecos iguales: antes de Volumen, entre las dos filas y debajo de Brillo
+            float ry = named0 ? sy + g3 + k * (cH + g3) : sy + k * rowH;
             View gi = isVol ? new Dusk.Glyph(this, Dusk.Glyph.VOLUME, TEXT) : icon("wb_sunny", 24);
             final boolean named = vertical;
             final TextView val = tv("", named ? 20 : 18, TEXT, named);
@@ -5976,12 +6006,12 @@ public class Main extends Activity {
             LinearLayout c = new LinearLayout(this);
             c.setOrientation(LinearLayout.VERTICAL);
             c.setGravity(Gravity.CENTER_HORIZONTAL);
-            c.addView(tv(deg(hr.temp), vertical ? (duskTall ? 21 : 16) : 19, TEXT, false));
+            c.addView(tvC(deg(hr.temp), vertical ? (duskTall ? 21 : 16) : 19, TEXT, false));
             Faro.Icon fi = new Faro.Icon(this, Faro.weatherIcon(hr.code, hr.day), hr.code == 0 && hr.day ? 0xFFF1AD71 : TEXT);
             LinearLayout.LayoutParams ip = new LinearLayout.LayoutParams((int) ((duskTall ? 34 : 26) * s), (int) ((duskTall ? 34 : 26) * s));
-            ip.topMargin = (int) (4 * s); ip.bottomMargin = (int) (4 * s);
+            ip.topMargin = (int) ((duskLow && !vertical ? 1 : 4) * s); ip.bottomMargin = (int) ((duskLow && !vertical ? 1 : 4) * s);
             c.addView(fi, ip);
-            c.addView(tv(hourLabel(hr.hour), duskTall ? 16 : 14, SOFT, false));
+            c.addView(tvC(hourLabel(hr.hour), duskTall ? 16 : 14, SOFT, false));
             duskSteps.addView(c, new LinearLayout.LayoutParams(0, -2, 1f));
         }
     }
@@ -9695,6 +9725,13 @@ public class Main extends Activity {
         v.setEllipsize(TextUtils.TruncateAt.END);
         Typeface wf = Dusk.font(medium ? 1 : 0);
         v.setTypeface(wf != null ? wf : Typeface.create(medium ? "sans-serif-medium" : "sans-serif", Typeface.NORMAL));
+        return v;
+    }
+
+    /** Texto centrado: dentro de una columna vertical el TextView ocupa todo el ancho y, sin esto, el texto queda a la izquierda del ícono. */
+    private TextView tvC(String t, float size, int color, boolean medium) {
+        TextView v = tv(t, size, color, medium);
+        v.setGravity(Gravity.CENTER_HORIZONTAL);
         return v;
     }
 
