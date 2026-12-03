@@ -2047,3 +2047,4 @@ El inicio Dusk tiene un lugar fijo para las tarjetas	Dusk ana ekranında kartlar
 El inicio Dusk no tiene tarjeta del vehículo	Dusk ana ekranında araç kartı yok
 El inicio Dusk no tiene velocímetro propio	Dusk ana ekranının kendi hız göstergesi yok
 El inicio Dusk no tiene botón de navegación	Dusk ana ekranında gezinme düğmesi yok
+Volumen	Ses

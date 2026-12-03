@@ -2045,3 +2045,4 @@ El inicio Dusk tiene un lugar fijo para las tarjetas	الشاشة الرئيسي
 El inicio Dusk no tiene tarjeta del vehículo	الشاشة الرئيسية Dusk بلا بطاقة للمركبة
 El inicio Dusk no tiene velocímetro propio	الشاشة الرئيسية Dusk بلا عدّاد سرعة خاص
 El inicio Dusk no tiene botón de navegación	الشاشة الرئيسية Dusk بلا زر ملاحة
+Volumen	مستوى الصوت

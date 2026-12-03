@@ -2045,3 +2045,4 @@ El inicio Dusk tiene un lugar fijo para las tarjetas	Der Dusk-Start hat feste Pl
 El inicio Dusk no tiene tarjeta del vehículo	Der Dusk-Start hat keine Fahrzeugkarte
 El inicio Dusk no tiene velocímetro propio	Der Dusk-Start hat keinen eigenen Tacho
 El inicio Dusk no tiene botón de navegación	Der Dusk-Start hat keine Navigationstaste
+Volumen	Lautstärke

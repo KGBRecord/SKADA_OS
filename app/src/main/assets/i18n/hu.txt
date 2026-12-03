@@ -2030,3 +2030,4 @@ El inicio Dusk tiene un lugar fijo para las tarjetas	A Dusk kezdőképernyőn a 
 El inicio Dusk no tiene tarjeta del vehículo	A Dusk kezdőképernyőn nincs járműkártya
 El inicio Dusk no tiene velocímetro propio	A Dusk kezdőképernyőnek nincs saját sebességmérője
 El inicio Dusk no tiene botón de navegación	A Dusk kezdőképernyőn nincs navigációs gomb
+Volumen	Hangerő

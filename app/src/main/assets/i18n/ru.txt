@@ -2020,3 +2020,4 @@ El inicio Dusk tiene un lugar fijo para las tarjetas	На главном экр�
 El inicio Dusk no tiene tarjeta del vehículo	На главном экране Dusk нет карточки автомобиля
 El inicio Dusk no tiene velocímetro propio	На главном экране Dusk нет собственного спидометра
 El inicio Dusk no tiene botón de navegación	На главном экране Dusk нет кнопки навигации
+Volumen	Громкость

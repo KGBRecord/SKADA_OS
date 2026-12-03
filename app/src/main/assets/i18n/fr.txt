@@ -2045,3 +2045,4 @@ El inicio Dusk tiene un lugar fijo para las tarjetas	L'accueil Dusk a une place 
 El inicio Dusk no tiene tarjeta del vehículo	L'accueil Dusk n'a pas de carte véhicule
 El inicio Dusk no tiene velocímetro propio	L'accueil Dusk n'a pas de compteur propre
 El inicio Dusk no tiene botón de navegación	L'accueil Dusk n'a pas de bouton de navigation
+Volumen	Volume
