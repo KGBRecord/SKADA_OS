@@ -273,7 +273,7 @@ public class LiveMapView extends View {
         deleteOld(new File(c.getCacheDir(), "tiles"));
         deleteOld(new File(c.getCacheDir(), "tiles_v2"));
         bright = c.getSharedPreferences("launcher", 0).getInt("map_bright", 1);
-        grid.setColor(Main.MAP_LIGHT ? 0xFFD5D9E0 : 0xFF22252C);
+        grid.setColor(Main.MAP_LIGHT ? 0xFFD5D9E0 : 0xFF262B38);
         grid.setStrokeWidth(Math.max(1, s));
         text.setColor(Main.MAP_LIGHT ? 0x99000000 : 0x99FFFFFF);
         text.setTextSize(10 * s);
@@ -1037,7 +1037,7 @@ public class LiveMapView extends View {
         float w = getWidth(), h = getHeight();
         boolean bd = syncBackdrop();
         if (bd) c.drawRect(0, 0, w, h, back);
-        else c.drawColor(Main.MAP_LIGHT ? 0xFFE8EBF0 : 0xFF15171C);
+        else c.drawColor(Main.MAP_LIGHT ? 0xFFE8EBF0 : 0xFF171B26);
         long now = SystemClock.uptimeMillis();
         if (lastDrawAt > 0 && now - lastDrawAt < 250) {   // cuadro seguido del anterior: cuenta para la fluidez
             int k = viewTilt ? 1 : 0;
@@ -1406,7 +1406,7 @@ public class LiveMapView extends View {
 
     /** Degradado arriba: del color del fondo del mapa (con la opacidad a) a transparente, en el 30 % de arriba. */
     private void drawHorizon(Canvas c, float l, float top, float r, float h, float a) {
-        int col = Main.MAP_LIGHT ? 0xFFE8EBF0 : 0xFF15171C;
+        int col = Main.MAP_LIGHT ? 0xFFE8EBF0 : 0xFF171B26;
         int hh = Math.round(h * 0.30f);
         if (col != horizonColor || hh != horizonH || horizon.getShader() == null) {
             horizonColor = col; horizonH = hh;

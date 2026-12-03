@@ -2031,3 +2031,17 @@ Debajo del carro, como en Waze. Con el mapa sin conexión sale del archivo .map;
 Mapa en 3D (inclinado) y nombre de la calle	Peta 3D (condong) dan nama jalan
 nombre de la calle desde el mapa sin conexión	nama jalan daripada peta luar talian
 nombre de la calle por internet (Photon)	nama jalan melalui internet (Photon)
+Teléfono	Telefon
+Vídeo	Video
+Elige tu app de vídeo	Pilih aplikasi video anda
+Máx	Maks
+Mín	Min
+Humedad	Kelembapan
+Viento	Angin
+Todas las apps	Semua aplikasi
+Brillo	Kecerahan
+Se aplica al launcher	Digunakan untuk pelancar
+El inicio Dusk tiene un lugar fijo para las tarjetas	Skrin utama Dusk mempunyai tempat tetap untuk kad
+El inicio Dusk no tiene tarjeta del vehículo	Skrin utama Dusk tiada kad kenderaan
+El inicio Dusk no tiene velocímetro propio	Skrin utama Dusk tiada meter laju sendiri
+El inicio Dusk no tiene botón de navegación	Skrin utama Dusk tiada butang navigasi

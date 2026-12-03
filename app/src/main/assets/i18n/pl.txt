@@ -2010,3 +2010,17 @@ Debajo del carro, como en Waze. Con el mapa sin conexión sale del archivo .map;
 Mapa en 3D (inclinado) y nombre de la calle	Mapa 3D (pochylona) i nazwa ulicy
 nombre de la calle desde el mapa sin conexión	nazwa ulicy z mapy offline
 nombre de la calle por internet (Photon)	nazwa ulicy z internetu (Photon)
+Teléfono	Telefon
+Vídeo	Wideo
+Elige tu app de vídeo	Wybierz aplikację wideo
+Máx	Maks
+Mín	Min
+Humedad	Wilgotność
+Viento	Wiatr
+Todas las apps	Wszystkie aplikacje
+Brillo	Jasność
+Se aplica al launcher	Dotyczy launchera
+El inicio Dusk tiene un lugar fijo para las tarjetas	Ekran Dusk ma stałe miejsca dla kart
+El inicio Dusk no tiene tarjeta del vehículo	Ekran Dusk nie ma karty pojazdu
+El inicio Dusk no tiene velocímetro propio	Ekran Dusk nie ma własnego prędkościomierza
+El inicio Dusk no tiene botón de navegación	Ekran Dusk nie ma przycisku nawigacji

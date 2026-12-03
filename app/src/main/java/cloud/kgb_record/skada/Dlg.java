@@ -73,15 +73,16 @@ class Dlg extends AlertDialog {
         TextView v = new TextView(getContext());
         v.setText(t);
         v.setTextColor(color);
-        v.setTextSize(TypedValue.COMPLEX_UNIT_PX, size * S * Main.FONT);
-        v.setTypeface(Typeface.create("sans-serif", bold ? Typeface.BOLD : Typeface.NORMAL));
+        v.setTextSize(TypedValue.COMPLEX_UNIT_PX, Dusk.textSize(size) * S * Main.FONT);
+        Typeface wf = Dusk.font(bold ? 1 : 0);
+        v.setTypeface(wf != null ? wf : Typeface.create("sans-serif", bold ? Typeface.BOLD : Typeface.NORMAL));
         return v;
     }
 
     private GradientDrawable round(int color, float r) {
         GradientDrawable d = new GradientDrawable();
         d.setColor(color);
-        d.setCornerRadius(r * S);
+        d.setCornerRadius(Dusk.radius(r) * S);
         return d;
     }
 
@@ -279,7 +280,7 @@ class Dlg extends AlertDialog {
             final int i = stack ? 2 - k : k;   // apilados: el principal arriba
             if (txt[i] == null) continue;
             boolean main = i == 2;
-            TextView b = text(txt[i], 16, main ? Color.WHITE : Main.TEXT, true);
+            TextView b = text(txt[i], 16, main ? Dusk.onAccent(Main.RED) : Main.TEXT, true);
             b.setGravity(Gravity.CENTER);
             b.setSingleLine(true);
             b.setEllipsize(TextUtils.TruncateAt.END);

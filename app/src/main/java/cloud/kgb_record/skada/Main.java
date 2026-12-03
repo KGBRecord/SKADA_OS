@@ -61,17 +61,17 @@ import java.util.Locale;
 
 public class Main extends Activity {
 
-    static int RED = 0xFFFE3211;   // color de acento (configurable)
-    static int BG = 0xFF15171C;
-    static int CARD = 0xFF1E2128;
-    static int INNER = 0xFF262A33;
-    static int BTN = 0xFF2A2E37;
-    static int DOCK = 0xFF0D0E11;
-    static int TEXT = 0xFFF2F3F5;
-    static int MUTED = 0xFF8B9099;
-    static int SOFT = 0xFFC5C8CE;
-    static int CIRCLE = 0xFF23262E;
-    static int ICON = 0xFFFFFFFF;
+    static int RED = Dusk.ACCENT;   // color de acento (configurable)
+    static int BG = 0xFF0E1017;
+    static int CARD = 0xFF1D212C;
+    static int INNER = 0xFF292E3A;
+    static int BTN = 0xFF292E3A;
+    static int DOCK = 0xFF1D212C;
+    static int TEXT = 0xFFF4F1ED;
+    static int MUTED = 0xFF999FA9;
+    static int SOFT = 0xFFCACED4;
+    static int CIRCLE = 0xFF292E3A;
+    static int ICON = 0xFFF4F1ED;
     static boolean LIGHT;
     /** #86: modo del mapa (Ajustes → Mapa y clima → «Modo del mapa»); de fábrica igual que la interfaz. */
     static boolean MAP_LIGHT;
@@ -210,6 +210,14 @@ public class Main extends Activity {
             prefs.edit().putBoolean("setup_done", true).apply();
         migrateOrSetup();
         testHook(getIntent());
+        Dusk.loadFonts(this);
+        if (prefs.contains("launcher_bright")) {
+            try {
+                WindowManager.LayoutParams bwp = getWindow().getAttributes();
+                bwp.screenBrightness = Math.max(0.05f, prefs.getFloat("launcher_bright", 0.7f));
+                getWindow().setAttributes(bwp);
+            } catch (Throwable ignored) { }
+        }
         applyTheme();
         applyAccent();
         // escáner OBD-II: si está encendido y elegido, el monitor arranca con SKADA OS (alertas aunque no se mire)
@@ -1382,7 +1390,7 @@ public class Main extends Activity {
         sideDock = "side".equals(dm);
         compactDock = "compact".equals(dm);
         noDock = "none".equals(dm);   // 2.19 (MIGSGx #12): sin barra; el botón Apps va arriba junto al engranaje
-        dockCount = Math.max(4, Math.min(10, prefs.getInt("dock_count", 7)));
+        dockCount = Math.max(4, Math.min(10, prefs.getInt("dock_count", premiumActive() ? 7 : 5)));
         int fs = prefs.getInt("font_size", 1);
         FONT = fs == 0 ? 0.9f : fs == 2 ? 1.12f : fs == 3 ? 1.25f : 1f;
         playerLeft = "left".equals(prefs.getString("player_side", "right"));
@@ -1402,6 +1410,7 @@ public class Main extends Activity {
         dockLabels = prefs.getBoolean("dock_labels", true);
         // 2.24: tema premium «Aurora»: su propia distribución (la barra lateral y la compacta no aplican)
         premium = premiumActive();
+        duskHome = !premium;
         Prem.style = premium ? prefs.getString("premium_theme", Aurora.ID) : Aurora.ID;
         mapOnly = premium && Prem.mapOnlyOk() && prefs.getBoolean("prem_map_only", false);   // Cobalto y Faro son fijos: sin «Solo mapa»
         // Faro (2.25): qué tan visible es el mapa sobre el fondo. Auto (por defecto): suave en pantallas de alta
@@ -1409,7 +1418,8 @@ public class Main extends Activity {
         int fml = prefs.getInt("faro_mapa", -1);
         if (fml < 0) fml = simpleScreen() ? 1 : 0;
         Faro.mapLevel = Math.max(0, Math.min(2, fml));
-        if (premium) { sideDock = false; compactDock = false; }
+        if (premium || duskHome) { sideDock = false; compactDock = false; }
+        if (duskHome) noDock = false;
         // Lienzo virtual: 1024x600. Con la barra lateral los botones salen de abajo y el lienzo queda más bajo
         // (1128x460): en pantallas bajas y anchas como 1280x480 todo se ve ~30 % más grande.
         // Diseño (2.22, Jorge Morales): Automático = vertical si la pantalla es al menos 20 % más alta que ancha (como
@@ -1425,7 +1435,7 @@ public class Main extends Activity {
             me.apply();
         }
         String lmode = prefs.getString("layout_mode", "auto");
-        vertical = "vertical".equals(lmode) ? canVertical(W, H) : !"horizontal".equals(lmode) && H >= W * 1.05f;
+        vertical = "vertical".equals(lmode) ? canVertical(W, H) : !"horizontal".equals(lmode) && (H >= W * 1.05f || (duskHome && H >= W * 0.85f));
         if (vertical) sideDock = false;   // en vertical la barra va abajo (la lateral le quitaría ancho al mapa)
         if (premium) sideDock = false;
         // Vertical bajo (2.22, Jorge Morales: Tesla con barra de clima, ~768×880): menos de 900 de alto en el lienzo de
@@ -1462,23 +1472,34 @@ public class Main extends Activity {
             android.graphics.drawable.BitmapDrawable ab = new android.graphics.drawable.BitmapDrawable(getResources(), premBg);
             premBgHolder = sim > 0 && root.getChildCount() > 0 ? root.getChildAt(0) : root;
             premBgHolder.setBackground(ab);
-        } else { premBg = null; premBgHolder = null; }
+        } else {
+            premBg = null; premBgHolder = null;
+            if (sim <= 0) {   // Dusk: la escena de atardecer detrás de las tarjetas (pintada una vez y guardada)
+                android.graphics.drawable.BitmapDrawable sb = new android.graphics.drawable.BitmapDrawable(getResources(), Dusk.scene(Math.max(1, W), Math.max(1, H), LIGHT));
+                sb.setFilterBitmap(true);
+                root.setBackground(sb);
+            }
+        }
         board = new FrameLayout(this);
         FrameLayout.LayoutParams blp = new FrameLayout.LayoutParams((int) ((dw + ex) * s), (int) (dh * s));
         blp.gravity = Gravity.CENTER;
         root.addView(board, blp);
 
-        if (!sideDock && !noDock && !premium) {
+        if (!sideDock && !noDock && !premium && !duskHome) {
             // franja del dock a todo el ancho (aunque la pantalla no sea 1024x600)
+            // Dusk: una barra redondeada que flota, en vez de una franja pegada a los bordes
             View dockBg = new View(this);
-            dockBg.setBackgroundColor(DOCK);
+            dockBg.setBackground(round(DOCK, 26));
+            int dockGap = (int) (10 * s), dockSide = (int) (14 * s);   // 14: el mismo borde que las tarjetas
             FrameLayout.LayoutParams dlp = new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,
-                    (int) (H - ((H - dh * s) / 2 + dockTop * s)) + 1);
+                    (int) (H - ((H - dh * s) / 2 + dockTop * s)) - dockGap);
             dlp.gravity = Gravity.BOTTOM;
+            dlp.setMargins(dockSide, 0, dockSide, dockGap);
             root.addView(dockBg, 0, dlp);
         }
 
         carbMaintBox = null; carbRpm = null;
+        duskWifiBtn = null; duskBtBtn = null; duskWxTemp = null; duskWxExtra = null; duskVol = null; duskSteps = null;
         cardsClock = false; cdMaintBox = null; cdPlayerOuter = null; cdPlayerTab = null; cdPosTv = null; cdDurTv = null;
         cdVolTv = null; cdCityTv = null; cdTopWxTv = null; cdWxIc = null; cdMapShadow = null;
         if (cdAnim != null) { cdAnim.cancel(); cdAnim = null; }
@@ -1487,6 +1508,7 @@ public class Main extends Activity {
         if (ckAnim != null) { ckAnim.cancel(); ckAnim = null; }
         if (liveMap != null) liveMap.clearHoleFocus();
         if (premium) buildPremium();
+        else if (duskHome) buildDusk();
         else {
             buildTop();
             buildCarCard();
@@ -1793,6 +1815,11 @@ public class Main extends Activity {
     private void updateStatusIcons() {
         if (wifiIc != null) setStatusIcon(wifiIc, wifiState(), "wifi", "wifi_off", "wifi");
         if (btIc != null) setStatusIcon(btIc, btState(), "bluetooth", "bluetooth_disabled", "bluetooth_connected");
+        if (duskHome) {
+            if (wifiIc != null) wifiIc.setAlpha(wifiState() >= 1 ? 1f : 0.45f);
+            if (btIc != null) btIc.setAlpha(btState() >= 1 ? 1f : 0.45f);
+        }
+        updateDuskToggles();
     }
 
     private final Runnable statusRefresh = new Runnable() { public void run() { updateStatusIcons(); } };
@@ -3474,6 +3501,7 @@ public class Main extends Activity {
     }
 
     private void showPanelWeather() {
+        renderDuskWx();
         renderFaroWx();
         renderCardsWx();
         renderCockpitWx();
@@ -3617,13 +3645,13 @@ public class Main extends Activity {
         b.setBackground(round(color, 14));
         b.setPadding((int) (12 * s), 0, (int) (8 * s), 0);
         ImageView pic = icon(ic, 26);
-        if (filled) pic.clearColorFilter();
+        if (filled) pic.setColorFilter(Dusk.onAccent(RED));
         b.addView(pic, new LinearLayout.LayoutParams((int) (26 * s), (int) (26 * s)));
         LinearLayout col = new LinearLayout(this);
         col.setOrientation(LinearLayout.VERTICAL);
         col.setPadding((int) (10 * s), 0, 0, 0);
-        col.addView(tv(title, 15, filled ? Color.WHITE : TEXT, true));
-        TextView sub = tv("", 11, filled ? 0xD9FFFFFF : MUTED, false);
+        col.addView(tv(title, 15, filled ? Dusk.onAccent(RED) : TEXT, true));
+        TextView sub = tv("", 11, filled ? Dusk.onAccent(RED) : MUTED, false);
         sub.setPadding(0, (int) (3 * s), 0, 0);
         col.addView(sub);
         b.addView(col, new LinearLayout.LayoutParams(-1, -2));
@@ -4105,11 +4133,13 @@ public class Main extends Activity {
         {"carplay", "CarPlay", "phone_iphone"}, {"web", "Navegador web", "public"}, {"files", "Archivos", "folder"},
         {"nav_home", "Ir a Casa", "location_on"}, {"nav_work", "Ir a Trabajo", "directions_car"},
         {"obd", "Vehículo (OBD-II)", "car_repair"},
+        {"phone", "Teléfono", "phone_android"}, {"video", "Vídeo", "play_arrow"}, {"ls", "Ajustes", "tune"},
         {"settings", "Ajustes", "settings"}, {"apps", "Apps", "apps"},
     };
 
     /** Función de fábrica del botón i según la cantidad de botones: «Apps» siempre al final (2.19). Con 7, lo de siempre. */
     private String dockDefault(int i) {
+        if (duskHome && dockCount == DUSK_DOCK.length && i < DUSK_DOCK.length) return DUSK_DOCK[i];
         if (i == dockCount - 1) return "apps";
         if (i < 6) return DOCK_DEFAULT[i];
         String[] extra = {"music", "nav", "aa"};
@@ -5562,6 +5592,378 @@ public class Main extends Activity {
         cdInsetOpen = cdPlW > 0 ? cdPlW + gap : 0;
         cardH = mapH; rowY = mapY; insL = insR = 0;
         carX = audX = 16; audW = 248;
+    }
+
+
+    // ───────────────────────── inicio «Dusk» (el diseño de SKADA OS) ─────────────────────────
+    // Barra de arriba (marca, fecha, Wi-Fi y Bluetooth), tarjeta de música, tarjeta de hora y clima, tarjeta de
+    // controles rápidos (Wi-Fi, Bluetooth, volumen y brillo) y la barra de abajo con el logo KGB a la izquierda.
+    // Horizontal: música a la izquierda y las otras dos apiladas a la derecha. Vertical y cuadrado: música arriba y
+    // las otras dos lado a lado. Usa los mismos campos de siempre (timeTv, trackTv, playIc…) para que el reloj, la
+    // música y el clima se actualicen con el código de siempre. Sin mapa: el mapa vive en Android Auto y en la navegación.
+
+    private boolean duskHome;
+    private LinearLayout duskWifiBtn, duskBtBtn, duskSteps;
+    private TextView duskWxTemp, duskWxDesc, duskWxCity, duskWxExtra;
+    private Dusk.Slider duskVol;
+    private boolean duskTall;
+    static final String[] DUSK_DOCK = {"phone", "music", "video", "apps", "ls"};
+
+    private FrameLayout duskCard(float x, float y, float w, float hh) {
+        FrameLayout c = new FrameLayout(this);
+        c.setBackground(round(CARD, 22));
+        place(board, c, x, y, w, hh);
+        return c;
+    }
+
+    private LinearLayout duskPill(String ic, String label, float w, float hh, boolean on) {
+        LinearLayout b = new LinearLayout(this);
+        b.setGravity(Gravity.CENTER_VERTICAL);
+        b.setPadding((int) (14 * s), 0, (int) (10 * s), 0);
+        ImageView i = icon(ic, 22);
+        b.addView(i, new LinearLayout.LayoutParams((int) (22 * s), (int) (22 * s)));
+        TextView l = tv(label, 17, TEXT, true);
+        l.setPadding((int) (10 * s), 0, 0, 0);
+        b.addView(l);
+        return b;
+    }
+
+    private void duskToggleLook(LinearLayout b, boolean on, float r) {
+        if (b == null) return;
+        b.setBackground(round(on ? RED : BTN, r));
+        int ink = on ? Dusk.onAccent(RED) : TEXT;
+        ((ImageView) b.getChildAt(0)).setColorFilter(ink);
+        ((TextView) b.getChildAt(1)).setTextColor(ink);
+    }
+
+    private void updateDuskToggles() {
+        if (duskWifiBtn != null) duskToggleLook(duskWifiBtn, wifiState() >= 1, 18);
+        if (duskBtBtn != null) duskToggleLook(duskBtBtn, btState() >= 1, 18);
+    }
+
+    private View duskIcon(String id, float sz) {
+        if ("phone".equals(id)) return new Dusk.Glyph(this, Dusk.Glyph.PHONE, TEXT);
+        if ("video".equals(id)) return new Dusk.Glyph(this, Dusk.Glyph.VIDEO, TEXT);
+        if ("apps".equals(id)) return new Dusk.Glyph(this, Dusk.Glyph.APPS, TEXT);
+        return icon(dockFn(id)[2], sz);
+    }
+
+    private void openVideoApp() {
+        if (launchSaved("video_app")) return;
+        String p = firstInstalled(new String[]{"org.videolan.vlc", "com.mxtech.videoplayer.ad", "com.mxtech.videoplayer.pro",
+            "org.xbmc.kodi", "com.google.android.youtube", "com.android.gallery3d"});
+        if (p != null && launchPkg(p)) return;
+        toast("Elige tu app de vídeo");
+        pickFor("video_app", "Vídeo", null);
+    }
+
+    private void buildDusk() {
+        premHeadViews.clear();
+        faroGauge = null; faroBar = null; faroWxIc = null; faroMaintBox = null; faroPillTv = null; faroPillIc = null;
+        carbMaintBox = null; carbSetOpen = null; cdPosTv = null; cdDurTv = null; cdVolTv = null; cdCityTv = null;
+        cdTopWxTv = null; cdTopWxIc = null; cdTopWx = null; cdWxIc = null; cdWxDays = null;
+        liveMap = null; navHud = null; navTurnIc = null; navDistTv = null; navStepTv = null; navEtaTv = null;
+        navLaneBox = null; navLaneView = null; speedSignTv = null; camBadgeTv = null; mapTagBox = null; mapTagTv = null;
+        navSearchBtn = null; aaBtnTv = null; aaSubTv = null; cpSubTv = null; mapGauge = null; mapGaugeBox = null;
+        panelWx = null; carCard = null; weatherBox = null; topNavPill = null; topNavIc = null; topNavDistTv = null;
+        topSpeedTv = null; topOilTv = null; topIconName = null; carDataTv = null; chipTv = null;
+        oilValTv = null; oilBar = null; oilBarBg = null; oilLblTv = null; oilIc = null;
+        speedTv = tv("0", 12, TEXT, true);
+        gpsDot = new View(this);
+        gpsTv = tv("GPS", 11, MUTED, false);
+        carTv = tv(prefs.getString("car_name", "Mi vehículo"), 13, MUTED, true);
+        greetTv = tv("", 13, MUTED, false);
+
+        final float W0 = vertical ? 720 : 1024 + ex, H0 = boardH;
+        final float M = 20, G = 14, topH = 54, dockH = vertical ? 88 : 84;
+        final float dockY = H0 - 14 - dockH, y0 = topH + 4, bottom = dockY - G;
+        final float ch = bottom - y0;
+
+        // ── barra de arriba ──
+        TextView brand = tv("SKADA OS", 22, TEXT, true);
+        if (SDK >= 21) brand.setLetterSpacing(0.02f);
+        placeWrap(board, brand, M, 13);
+        // velocidad y mantenimiento arriba, como el inicio de siempre cuando no hay tarjeta del vehículo
+        topSpeedTv = null; topOilTv = null; topIconName = null;
+        LinearLayout lrow = new LinearLayout(this);
+        lrow.setGravity(Gravity.CENTER_VERTICAL);
+        if (carSpeed) {
+            topSpeedTv = tv("", 17, TEXT, true);
+            topSpeedTv.setPadding((int) (20 * s), 0, 0, 0);
+            lrow.addView(topSpeedTv);
+        }
+        if (oilHome) {
+            topOilTv = tv("", 14, TEXT, true);
+            topOilTv.setBackground(round(CIRCLE, 16));
+            topOilTv.setPadding((int) (11 * s), (int) (5 * s), (int) (13 * s), (int) (5 * s));
+            setTopIcon("water_drop");
+            topOilTv.setCompoundDrawablePadding((int) (6 * s));
+            LinearLayout.LayoutParams olp = new LinearLayout.LayoutParams(-2, -2);
+            olp.leftMargin = (int) (14 * s);
+            lrow.addView(topOilTv, olp);
+            topOilTv.setOnClickListener(new View.OnClickListener() { public void onClick(View v) { badgeMenu(); } });
+        }
+        if (carSpeed || oilHome) place(board, lrow, M + (vertical ? 128 : 142), 9, vertical ? 250 : 300, 36);
+        LinearLayout right = new LinearLayout(this);
+        right.setGravity(Gravity.RIGHT | Gravity.CENTER_VERTICAL);
+        dateTv = tv("", 17, SOFT, false);
+        dateTv.setPadding(0, 0, (int) (16 * s), 0);
+        right.addView(dateTv);
+        wifiIc = null; btIc = null;
+        if (prefs.getBoolean("status_icons", true)) {
+            wifiIc = statusIcon(right, "wifi", new Runnable() { public void run() { toggleWifi(); } },
+                new Runnable() { public void run() { openSettingsPage(Settings.ACTION_WIFI_SETTINGS, new Runnable() { public void run() { openSystemSettings(); } }); } });
+            btIc = statusIcon(right, "bluetooth", new Runnable() { public void run() { toggleBt(); } },
+                new Runnable() { public void run() {
+                    if (clwBt) openSlot(1);
+                    else openSettingsPage(Settings.ACTION_BLUETOOTH_SETTINGS, new Runnable() { public void run() { openSlot(1); } });
+                } });
+        }
+        place(board, right, W0 - M - 360 + (prefs.getBoolean("status_icons", true) ? 8 : 0), 11, 360, 36);
+
+        // ── medidas de las tres tarjetas ──
+        final float mx, my, mw, mh, dx, dy, dw, dh, qx, qy, qw, qh;
+        if (!vertical) {
+            if (showPlayer) {
+                mw = (W0 - 2 * M - G) * 0.535f; mx = M; my = y0; mh = ch;
+                dw = qw = W0 - 2 * M - G - mw; dx = qx = M + mw + G;
+                dh = qh = (ch - G) / 2; dy = y0; qy = y0 + dh + G;
+            } else {   // sin la tarjeta del reproductor: el clima y los controles se reparten el ancho
+                mw = 320; mx = M; my = y0; mh = 300;   // medidas de relleno: la tarjeta se quita más abajo
+                dw = qw = (W0 - 2 * M - G) / 2; dx = M; qx = M + dw + G;
+                dh = qh = ch; dy = qy = y0;
+            }
+        } else {
+            float rest = ch - G;
+            if (showPlayer) {
+                mh = Math.min(Math.max(290, rest * (shortVertical ? 0.40f : (H0 > 900 ? 0.52f : 0.44f))), rest - 190); mx = M; my = y0; mw = W0 - 2 * M;
+                dh = qh = rest - mh; dy = qy = y0 + mh + G;
+            } else {
+                mw = W0 - 2 * M; mx = M; my = y0; mh = 300;
+                dh = qh = ch; dy = qy = y0;
+            }
+            dw = qw = (W0 - 2 * M - G) / 2; dx = M; qx = M + dw + G;
+        }
+
+        // ── tarjeta de música ──
+        FrameLayout mc = duskCard(mx, my, mw, mh);
+        final float pad = 22, tr = vertical ? 64 : 68;
+        float cs = Math.min(vertical ? Math.max(150f, mw * 0.38f) : 164f, mh - pad - tr - 26 - pad);
+        cs = Math.max(88, cs);
+        final float blockH = Math.max(cs, 160f);   // alto del bloque carátula + textos + fuentes
+        float ys = Math.max(pad, (mh - (blockH + 22 + tr)) / 2);
+        playerArt = new PlayerArt(this, s, asset("ic/music_note.png"));
+        playerArt.setTile(INNER);
+        place(mc, playerArt, pad, ys, cs, cs);
+        float tx = pad + cs + 18, tw = mw - tx - pad;
+        trackTv = tv("Nada sonando", vertical ? 22 : 26, TEXT, true);
+        place(mc, trackTv, tx, ys + 2, tw, 34);
+        artistTv = tv("Radio, Bluetooth o USB", 17, SOFT, false);
+        place(mc, artistTv, tx, ys + 40, tw, 26);
+        sourceTv = tv("", 12, RED, true);
+        place(mc, sourceTv, tx, ys + 66, tw, 16);
+        timePosTv = tv("", 13, MUTED, false);
+        place(mc, timePosTv, tx, ys + 82, tw, 18);
+        LinearLayout chips = new LinearLayout(this);
+        String[][] cp = {{"usb", "USB", "m"}, {"radio", "Radio", "r"}};
+        for (int i = 0; i < cp.length; i++) {
+            final String kind = cp[i][2];
+            LinearLayout c = duskPill(cp[i][0], cp[i][1], 0, 0, false);
+            c.setBackground(round(BTN, 28));
+            c.setOnClickListener(new View.OnClickListener() { public void onClick(View v) {
+                if ("m".equals(kind)) openMusicApp(); else openSlot(0); } });
+            LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-2, (int) (56 * s));
+            lp.rightMargin = (int) (10 * s);
+            chips.addView(c, lp);
+        }
+        place(mc, chips, tx, ys + blockH - 56, tw, 56);
+        float ty = ys + blockH + 22, gap = 12, sw = (mw - 2 * pad - 2 * gap) / 4;
+        View prev = circleIcon("skip_previous", sw, 30, BTN), play = circleIcon("play_arrow", 2 * sw, 36, RED), next = circleIcon("skip_next", sw, 30, BTN);
+        prev.setBackground(round(BTN, 22)); play.setBackground(round(RED, 22)); next.setBackground(round(BTN, 22));
+        place(mc, prev, pad, ty, sw, tr);
+        place(mc, play, pad + sw + gap, ty, 2 * sw, tr);
+        place(mc, next, pad + 3 * sw + 2 * gap, ty, sw, tr);
+        playIc = (ImageView) ((FrameLayout) play).getChildAt(0);
+        playIc.setColorFilter(Dusk.onAccent(RED));
+        prev.setOnClickListener(mediaClick(KeyEvent.KEYCODE_MEDIA_PREVIOUS));
+        play.setOnClickListener(mediaClick(KeyEvent.KEYCODE_MEDIA_PLAY_PAUSE));
+        next.setOnClickListener(mediaClick(KeyEvent.KEYCODE_MEDIA_NEXT));
+        mc.setOnLongClickListener(new View.OnLongClickListener() { public boolean onLongClick(View v) { showPlayerDiag(); return true; } });
+        if (!showPlayer) board.removeView(mc);
+
+        // ── tarjeta de hora y clima ──
+        FrameLayout dc = duskCard(dx, dy, dw, dh);
+        float em = Math.min(vertical ? Math.max(54f, dw * 0.26f) : 78f, dh * 0.36f);
+        final boolean tallCard = vertical && dh > 400;
+        duskTall = tallCard;
+        final float stepsH = tallCard ? 120f : 84f;
+        if (vertical) em = Math.max(40f, Math.min(em, (dh - stepsH - 8 - 12 - 4 - 48) / 1.15f));
+        timeTv = tv("", 1, TEXT, false);
+        timeTv.setTextSize(TypedValue.COMPLEX_UNIT_PX, em * s);
+        timeTv.setTypeface(Dusk.font(2) != null ? Dusk.font(2) : Typeface.create("sans-serif-light", Typeface.NORMAL));
+        timeTv.setEllipsize(null);
+        place(dc, timeTv, 20, 12, vertical ? dw - 40 : dw * 0.52f, em * 1.15f);
+        duskWxTemp = tv("--°", vertical ? 34 : 44, TEXT, false);
+        duskWxTemp.setTypeface(Dusk.font(2) != null ? Dusk.font(2) : Typeface.create("sans-serif-light", Typeface.NORMAL));
+        duskWxDesc = tv("", 16, TEXT, true);
+        duskWxDesc.setSingleLine(false);
+        duskWxDesc.setMaxLines(2);
+        duskWxCity = tv("", 17, SOFT, false);
+        if (!vertical) {
+            place(dc, duskWxTemp, dw * 0.55f, 16, 84, 52);
+            place(dc, duskWxDesc, dw * 0.55f + 88, 18, dw * 0.45f - 100, 42);
+            place(dc, duskWxCity, dw * 0.55f + 88, 62, dw * 0.45f - 100, 20);
+        } else {
+            float wy = 12 + em * 1.15f + 4;
+            place(dc, duskWxTemp, 20, wy, 84, 44);
+            place(dc, duskWxDesc, 20 + 80, wy + 2, dw - 120, 20);
+            place(dc, duskWxCity, 20 + 80, wy + 22, dw - 120, 18);
+        }
+        duskWxExtra = tv("", vertical && dh > 400 ? 18 : 15, SOFT, false);
+        duskWxExtra.setSingleLine(false);
+        duskWxExtra.setMaxLines(4);
+        duskWxExtra.setLineSpacing(0, 1.35f);
+        if (vertical && dh > 240) place(dc, duskWxExtra, 20, 12 + em * 1.15f + 4 + 62, dw - 40, dh - (12 + em * 1.15f + 4 + 62) - stepsH - 12);
+        duskSteps = new LinearLayout(this);
+        duskSteps.setGravity(Gravity.CENTER_VERTICAL);
+        place(dc, duskSteps, 12, dh - stepsH - 8, dw - 24, stepsH);
+        dc.setOnClickListener(new View.OnClickListener() { public void onClick(View v) { showWeatherDetail(); } });
+        if (!prefs.getBoolean("weather_on", true)) { duskSteps.setVisibility(View.GONE); duskWxTemp.setVisibility(View.GONE); duskWxDesc.setVisibility(View.GONE); duskWxCity.setVisibility(View.GONE); }
+
+        // ── tarjeta de controles rápidos ──
+        FrameLayout qc = duskCard(qx, qy, qw, qh);
+        boolean oneCol = vertical && qh > 330;
+        float tw2 = oneCol ? qw - 40 : (qw - 40 - 12) / 2, th = qh < 215 ? 48 : qh > 400 ? 68 : 56;
+        duskWifiBtn = duskPill("wifi", "Wi-Fi", tw2, th, true);
+        duskBtBtn = duskPill("bluetooth", "Bluetooth", tw2, th, true);
+        place(qc, duskWifiBtn, 20, 16, tw2, th);
+        place(qc, duskBtBtn, oneCol ? 20 : 20 + tw2 + 12, oneCol ? 16 + th + 10 : 16, tw2, th);
+        duskWifiBtn.setOnClickListener(new View.OnClickListener() { public void onClick(View v) { toggleWifi(); } });
+        duskBtBtn.setOnClickListener(new View.OnClickListener() { public void onClick(View v) { toggleBt(); } });
+        float sy = 16 + th + (oneCol ? th + 10 : 0) + 12, rowH = Math.min(vertical || qh > 330 ? 150f : 52f, (qh - sy - 10) / 2);
+        final AudioManager am = (AudioManager) getSystemService(AUDIO_SERVICE);
+        final int vmax = Math.max(1, am.getStreamMaxVolume(AudioManager.STREAM_MUSIC));
+        for (int k = 0; k < 2; k++) {
+            final boolean isVol = k == 0;
+            float ry = sy + k * rowH;
+            View gi = isVol ? new Dusk.Glyph(this, Dusk.Glyph.VOLUME, TEXT) : icon("wb_sunny", 24);
+            place(qc, gi, 20, ry + (rowH - 26) / 2, 26, 26);
+            final TextView val = tv("", 18, TEXT, false);
+            val.setGravity(Gravity.RIGHT | Gravity.CENTER_VERTICAL);
+            place(qc, val, qw - 20 - 54, ry, 54, rowH);
+            Dusk.Slider sl = new Dusk.Slider(this, s, RED, LIGHT ? 0xFFA9A39A : 0xFF494D57, null);
+            float cur;
+            if (isVol) cur = am.getStreamVolume(AudioManager.STREAM_MUSIC) / (float) vmax;
+            else cur = prefs.getFloat("launcher_bright", 0.7f);
+            sl.setValue(cur);
+            val.setText(Math.round(cur * 100) + "%");
+            final Dusk.Slider slf = sl;
+            sl.setCallback(new Dusk.Slider.Change() { public void on(float v) {
+                val.setText(Math.round(v * 100) + "%");
+                try {
+                    if (isVol) am.setStreamVolume(AudioManager.STREAM_MUSIC, Math.round(v * vmax), 0);
+                    else {
+                        prefs.edit().putFloat("launcher_bright", v).apply();
+                        WindowManager.LayoutParams wp = getWindow().getAttributes();
+                        wp.screenBrightness = Math.max(0.05f, v);
+                        getWindow().setAttributes(wp);
+                    }
+                } catch (Throwable ignored) { }
+            }});
+            place(qc, sl, 54, ry, qw - 54 - 78, rowH);
+            if (isVol) duskVol = sl;
+        }
+
+        // ── barra de abajo: el logo KGB y cinco botones ──
+        FrameLayout dock = new FrameLayout(this);
+        dock.setBackground(round(DOCK, 24));
+        place(board, dock, M, dockY, W0 - 2 * M, dockH);
+        float lw = vertical ? 92 : 126, ip = 8;
+        FrameLayout logo = new FrameLayout(this);
+        GradientDrawable lg = new GradientDrawable();
+        lg.setCornerRadius(Dusk.radius(16) * s);
+        lg.setColor(LIGHT ? 0xFFE6EBF9 : 0xFF141C32);
+        lg.setStroke(Math.max(2, (int) (2 * s)), RED);
+        logo.setBackground(lg);
+        Dusk.Glyph mark = new Dusk.Glyph(this, Dusk.Glyph.LOGO, 0xFFDB0310);
+        FrameLayout.LayoutParams mlp = new FrameLayout.LayoutParams((int) (lw * 0.52f * s), (int) (dockH * 0.46f * s));
+        mlp.gravity = Gravity.CENTER;
+        logo.addView(mark, mlp);
+        place(dock, logo, ip, ip, lw, dockH - 2 * ip);
+        logo.setOnClickListener(new View.OnClickListener() { public void onClick(View v) { openDrawer(); } });
+        final int nDock = dockCount;
+        final boolean appStyle = "apps".equals(prefs.getString("dock_style", "circle"));
+        int isz0 = prefs.getInt("dock_icon_size", 1);
+        float ik = isz0 == 0 ? 0.82f : isz0 == 2 ? 1.2f : isz0 >= 3 ? 1.4f : 1f;
+        float x0 = ip + lw + 4, slot = (W0 - 2 * M - x0 - ip) / nDock;
+        for (int i = 0; i < nDock; i++) {
+            final int idx = i;
+            String tg = dockTarget(i);
+            LinearLayout b = new LinearLayout(this);
+            b.setOrientation(LinearLayout.VERTICAL);
+            b.setGravity(Gravity.CENTER);
+            float isz = Math.min((vertical ? 26 : 28) * ik, slot - 8);
+            View gi;
+            Drawable ad = tg.startsWith("app:") ? appIcon(tg.substring(4)) : appStyle ? fnAppIcon(tg.substring(3)) : null;
+            if (ad != null) {
+                ImageView iv = new ImageView(this);
+                iv.setImageDrawable(ad);
+                iv.setScaleType(ImageView.ScaleType.FIT_CENTER);
+                gi = iv;
+                isz = Math.min(isz * 1.35f, slot - 8);
+            } else gi = duskIcon(tg.startsWith("app:") ? "apps" : tg.substring(3), isz);
+            b.addView(gi, new LinearLayout.LayoutParams((int) (isz * s), (int) (isz * s)));
+            if (dockLabels) {
+                TextView l = tv(dockName(i), vertical || nDock > 6 ? 13 : 16, TEXT, false);
+                l.setGravity(Gravity.CENTER_HORIZONTAL);
+                l.setPadding(0, (int) (5 * s), 0, 0);
+                b.addView(l, new LinearLayout.LayoutParams(-1, -2));
+            }
+            place(dock, b, x0 + slot * i, 4, slot, dockH - 8);
+            b.setOnClickListener(new View.OnClickListener() { public void onClick(View v) { runDock(idx); } });
+            b.setOnLongClickListener(new View.OnLongClickListener() { public boolean onLongClick(View v) { dockMenu(idx, null); return true; } });
+        }
+        dockTop = dockY;
+        updateDuskToggles();
+        updateOilBadge();
+        renderDuskWx();
+    }
+
+    private void renderDuskWx() {
+        if (!duskHome || duskWxTemp == null) return;
+        Weather.Now n = weatherNow;
+        duskSteps.removeAllViews();
+        if (n == null) {
+            duskWxTemp.setText("--°");
+            duskWxDesc.setText(I18n.t(Double.isNaN(wLat) ? "Esperando la ubicación…" : "Cargando…"));
+            duskWxCity.setText("");
+            return;
+        }
+        duskWxTemp.setText(deg(n.temp));
+        duskWxDesc.setText(I18n.t(Weather.describe(n.code)));
+        duskWxCity.setText(n.city != null ? n.city : "");
+        if (duskWxExtra != null) {
+            Weather.Day td = n.today();
+            StringBuilder ex = new StringBuilder();
+            if (td != null) ex.append(I18n.t("Máx")).append(' ').append(deg(td.hi)).append("   ").append(I18n.t("Mín")).append(' ').append(deg(td.lo));
+            if (n.humidity >= 0) ex.append("\n").append(I18n.t("Humedad")).append(' ').append(n.humidity).append('%');
+            if (!Double.isNaN(n.wind)) ex.append("\n").append(I18n.t("Viento")).append(' ').append(Math.round(n.wind)).append(' ').append(n.windUnit);
+            duskWxExtra.setText(ex.toString());
+        }
+        int from = n.hours.size() > 4 ? 1 : 0;
+        for (int i = from; i < n.hours.size() && i < from + 4; i++) {
+            Weather.Hour hr = n.hours.get(i);
+            LinearLayout c = new LinearLayout(this);
+            c.setOrientation(LinearLayout.VERTICAL);
+            c.setGravity(Gravity.CENTER_HORIZONTAL);
+            c.addView(tv(deg(hr.temp), vertical ? (duskTall ? 21 : 16) : 19, TEXT, false));
+            Faro.Icon fi = new Faro.Icon(this, Faro.weatherIcon(hr.code, hr.day), hr.code == 0 && hr.day ? 0xFFF1AD71 : TEXT);
+            LinearLayout.LayoutParams ip = new LinearLayout.LayoutParams((int) ((duskTall ? 34 : 26) * s), (int) ((duskTall ? 34 : 26) * s));
+            ip.topMargin = (int) (4 * s); ip.bottomMargin = (int) (4 * s);
+            c.addView(fi, ip);
+            c.addView(tv(hourLabel(hr.hour), duskTall ? 16 : 14, SOFT, false));
+            duskSteps.addView(c, new LinearLayout.LayoutParams(0, -2, 1f));
+        }
     }
 
     private void buildCards() {
@@ -8364,6 +8766,9 @@ public class Main extends Activity {
         else if ("nav_home".equals(id)) navigateSavedSlot("nav_home", "Casa");
         else if ("nav_work".equals(id)) navigateSavedSlot("nav_work", "Trabajo");
         else if ("obd".equals(id)) openVehiclePanel();
+        else if ("phone".equals(id)) openSlot(1);
+        else if ("video".equals(id)) openVideoApp();
+        else if ("ls".equals(id)) openSettings();
         else openDrawer();
     }
 
@@ -8671,7 +9076,7 @@ public class Main extends Activity {
                 public void onClick(View v) {
                     addStopMode[0] = !addStopMode[0];
                     addStopPill.setBackground(round(addStopMode[0] ? RED : INNER, 10));
-                    addStopPill.setTextColor(addStopMode[0] ? Color.WHITE : SOFT);
+                    addStopPill.setTextColor(addStopMode[0] ? Dusk.onAccent(RED) : SOFT);
                     addStopPill.setText(I18n.t(addStopMode[0] ? "Modo parada activo: elige una parada" : "+ Añadir parada intermedia"));
                 }
             });
@@ -9264,18 +9669,19 @@ public class Main extends Activity {
         TextView v = new TextView(this);
         v.setText(I18n.t(t));
         v.setTextColor(color);
-        v.setTextSize(TypedValue.COMPLEX_UNIT_PX, size * s * FONT);
+        v.setTextSize(TypedValue.COMPLEX_UNIT_PX, Dusk.textSize(size) * s * FONT);
         v.setIncludeFontPadding(false);
         v.setSingleLine(true);
         v.setEllipsize(TextUtils.TruncateAt.END);
-        v.setTypeface(Typeface.create(medium ? "sans-serif-medium" : "sans-serif", Typeface.NORMAL));
+        Typeface wf = Dusk.font(medium ? 1 : 0);
+        v.setTypeface(wf != null ? wf : Typeface.create(medium ? "sans-serif-medium" : "sans-serif", Typeface.NORMAL));
         return v;
     }
 
     private GradientDrawable round(int color, float r) {
         GradientDrawable d = new GradientDrawable();
         d.setColor(color);
-        d.setCornerRadius(r * s);
+        d.setCornerRadius(Dusk.radius(r) * s);
         return d;
     }
 
@@ -9319,7 +9725,7 @@ public class Main extends Activity {
         FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams((int) (ic * s), (int) (ic * s));
         lp.gravity = Gravity.CENTER;
         ImageView iv = icon(name, ic);
-        if (color == RED) iv.clearColorFilter();
+        if (color == RED) iv.setColorFilter(Dusk.onAccent(RED));
         f.addView(iv, lp);
         return f;
     }
@@ -9351,17 +9757,17 @@ public class Main extends Activity {
         String fmt = prefs.getString("clock", "auto");
         boolean h24 = "24".equals(fmt) || ("auto".equals(fmt) && android.text.format.DateFormat.is24HourFormat(this));
         timeTv.setText(I18n.sdf(h24 ? "HH:mm" : "h:mm a").format(now));
-        if ((cardsClock || ckClock) && !h24) {
+        if ((cardsClock || ckClock || duskHome) && !h24) {
             // Premium Cards: la hora llena la tarjeta; «a. m.»/«PM» en pequeño para que quepa (Sport Cockpit: un poco)
             String tt = timeTv.getText().toString();
             int sp = tt.indexOf(' ');
             if (sp > 0) {
                 android.text.SpannableString ss = new android.text.SpannableString(tt);
-                ss.setSpan(new android.text.style.RelativeSizeSpan(cardsClock ? 0.34f : 0.75f), sp, tt.length(), 0);
+                ss.setSpan(new android.text.style.RelativeSizeSpan(cardsClock || duskHome ? 0.34f : 0.75f), sp, tt.length(), 0);
                 timeTv.setText(ss);
             }
         }
-        String d = I18n.sdf(ckClock || (vertical && !(premium && !mapOnly)) ? "EEE d MMM" : I18n.datePattern()).format(now);
+        String d = I18n.sdf(duskHome ? "EEE, d MMM" : ckClock || (vertical && !(premium && !mapOnly)) ? "EEE d MMM" : I18n.datePattern()).format(now);
         dateTv.setText(d.substring(0, 1).toUpperCase(I18n.loc) + d.substring(1));
         greetTv.setText(greetingText());
     }
@@ -10303,7 +10709,7 @@ public class Main extends Activity {
     // ───────────────────────── universal: asistente, color, foto, CarPlay ─────────────────────────
 
     static final String[] ACCENT_NAMES = {"SKADA OS", "Rojo", "Naranja", "Amarillo", "Verde", "Turquesa", "Azul", "Morado", "Rosa", "Plata"};
-    static final int[] ACCENT_COLORS = {0xFFFE3211, 0xFFE3262F, 0xFFFF7A1A, 0xFFF5B800, 0xFF2DBE6C, 0xFF14B8B0, 0xFF2F7CF6, 0xFF8E5CF7, 0xFFE8457C, 0xFF9AA3AF};
+    static final int[] ACCENT_COLORS = {Dusk.ACCENT, Dusk.ACCENT_DAY, 0xFFFE3211, 0xFFE3262F, 0xFFFF7A1A, 0xFFF5B800, 0xFF2DBE6C, 0xFF14B8B0, 0xFF2F7CF6, 0xFF8E5CF7, 0xFFE8457C, 0xFF9AA3AF};
     static final String[] CARPLAY_PKGS = {"com.zjinnova.zlink", "com.zjinnova.zlink5", "com.autokit", "cn.manstep.phonemirrorBox",
             "cn.manstep.phonemirrorBox.nomap", "com.suding.speedplay", "com.tlink.carplay", "com.syu.carlink", "com.carlinkit.autokit"};
 
@@ -10313,7 +10719,7 @@ public class Main extends Activity {
     }
 
     private void applyAccent() {
-        RED = prefs.getInt("accent", 0xFFFE3211);
+        RED = prefs.getInt("accent", LIGHT ? Dusk.ACCENT_DAY : Dusk.ACCENT);
         int r = (RED >> 16) & 255, g = (RED >> 8) & 255, b = RED & 255;
         int br = (BG >> 16) & 255, bgc = (BG >> 8) & 255, bb = BG & 255, pct = LIGHT ? 16 : 18;
         RED_DARK = 0xFF000000 | ((r * pct / 100 + br * (100 - pct) / 100) << 16) | ((g * pct / 100 + bgc * (100 - pct) / 100) << 8) | (b * pct / 100 + bb * (100 - pct) / 100);
@@ -10811,11 +11217,11 @@ public class Main extends Activity {
         LIGHT = !themeDark(mode);
         MAP_LIGHT = mapLight();
         if (LIGHT) {
-            BG = 0xFFE9ECF1; CARD = 0xFFFFFFFF; INNER = 0xFFF1F3F7; BTN = 0xFFE2E6EC; DOCK = 0xFFDDE1E8;
-            TEXT = 0xFF14161B; MUTED = 0xFF6B7280; SOFT = 0xFF3A404C; CIRCLE = 0xFFFFFFFF; ICON = 0xFF2B303A;
+            BG = 0xFFF1EAE3; CARD = 0xFFFDFBF9; INNER = 0xFFE9E3DB; BTN = 0xFFE9E3DB; DOCK = 0xFFFDFBF9;
+            TEXT = 0xFF161A25; MUTED = 0xFF3D424E; SOFT = 0xFF3D424E; CIRCLE = 0xFFE9E3DB; ICON = 0xFF161A25;
         } else {
-            BG = 0xFF15171C; CARD = 0xFF1E2128; INNER = 0xFF262A33; BTN = 0xFF2A2E37; DOCK = 0xFF0D0E11;
-            TEXT = 0xFFF2F3F5; MUTED = 0xFF8B9099; SOFT = 0xFFC5C8CE; CIRCLE = 0xFF23262E; ICON = 0xFFFFFFFF;
+            BG = 0xFF0E1017; CARD = 0xFF1D212C; INNER = 0xFF292E3A; BTN = 0xFF292E3A; DOCK = 0xFF1D212C;
+            TEXT = 0xFFF4F1ED; MUTED = 0xFF999FA9; SOFT = 0xFFCACED4; CIRCLE = 0xFF292E3A; ICON = 0xFFF4F1ED;
         }
     }
 
@@ -11247,7 +11653,7 @@ public class Main extends Activity {
     // 2.20: Ajustes reordenados (Andrés): cada opción en el apartado donde uno la busca
     static final String[] CAT_NAMES = {"Volver al inicio", "Tu vehículo", "Mantenimientos", "Pantalla de inicio", "Barra de apps", "Apariencia",
         "Conexión", "Mapa y clima", "Música", "Sistema", "Acerca de", "Personalización"};
-    static final String[] CAT_ICONS = {"arrow_back", "directions_car", "car_repair", "dehaze", "apps", "palette", "usb", "map", "music_note", "tune", "info", "star"};
+    static final String[] CAT_ICONS = {"arrow_back", "directions_car", "build", "dehaze", "apps", "palette", "usb", "map", "music_note", "tune", "info", "star"};
     static final int C_VEHICLE = 1, C_MAINT = 2, C_HOME = 3, C_DOCK = 4, C_LOOK = 5, C_CONN = 6, C_MAP = 7, C_MUSIC = 8, C_SYS = 9, C_ABOUT = 10,
         C_STYLE = 11;
     /** Orden en pantalla (los números de categoría no cambian: los usan los ganchos de prueba «ajustes:N»). */
@@ -11293,7 +11699,11 @@ public class Main extends Activity {
         settingsCat = cat;
         if (settingsView != null) root.removeView(settingsView);
         settingsView = new FrameLayout(this);
-        settingsView.setBackgroundColor(BG);
+        if (duskHome && root.getWidth() > 0) {
+            android.graphics.drawable.BitmapDrawable sbg = new android.graphics.drawable.BitmapDrawable(getResources(), Dusk.scene(root.getWidth(), root.getHeight(), LIGHT));
+            sbg.setFilterBitmap(true);
+            settingsView.setBackground(sbg);
+        } else settingsView.setBackgroundColor(BG);
         settingsView.setClickable(true);
         root.addView(settingsView, new FrameLayout.LayoutParams(-1, -1));
         // la pantalla de inicio no se dibuja detrás de los Ajustes: en algunas pantallas (Picanto, Android 4.2) se
@@ -11301,7 +11711,7 @@ public class Main extends Activity {
         if (board != null) board.setVisibility(View.INVISIBLE);
 
         FrameLayout panel = new FrameLayout(this);
-        FrameLayout.LayoutParams plp = new FrameLayout.LayoutParams((int) ((vertical ? 720 : 1024) * s), (int) ((vertical ? boardH : 600) * s));
+        FrameLayout.LayoutParams plp = new FrameLayout.LayoutParams((int) ((vertical ? 720 : 1024 + Math.max(0f, ex)) * s), (int) ((vertical ? boardH : 600) * s));
         plp.gravity = Gravity.CENTER;
         settingsView.addView(panel, plp);
 
@@ -11310,10 +11720,10 @@ public class Main extends Activity {
         // barra lateral
         LinearLayout side = new LinearLayout(this);
         side.setOrientation(LinearLayout.VERTICAL);
-        side.setPadding((int) (10 * s), (int) (12 * s), (int) (10 * s), (int) (12 * s));
+        side.setPadding((int) (10 * s), (int) (12 * s), (int) (10 * s), (int) (28 * s));
         android.widget.ScrollView sideSc = new android.widget.ScrollView(this);
         sideSc.setVerticalScrollBarEnabled(false);
-        sideSc.setBackground(round(CARD, 20));
+        sideSc.setBackground(round(CARD, 24));
         sideSc.addView(side, new FrameLayout.LayoutParams(-1, -2));
         place(panel, sideSc, 16, 16, 240, 568);
         LinearLayout brand = new LinearLayout(this);
@@ -11334,22 +11744,22 @@ public class Main extends Activity {
             if (grp != null) {
                 TextView gt = tv("", 10.5f, MUTED, true);
                 gt.setText("SKADA OS".equals(grp) ? "SKADA OS" : I18n.t(grp).toUpperCase(I18n.loc));
-                gt.setPadding((int) (12 * s), (int) (6 * s), 0, (int) (3 * s));
+                gt.setPadding((int) (12 * s), (int) (12 * s), 0, (int) (4 * s));
                 side.addView(gt);
             }
             LinearLayout it = new LinearLayout(this);
             it.setGravity(Gravity.CENTER_VERTICAL);
             it.setPadding((int) (12 * s), 0, (int) (8 * s), 0);
-            if (sel) it.setBackground(round(RED_DARK, 12));
+            if (sel) it.setBackground(round(RED, 18));
             ImageView ic = icon(CAT_ICONS[i], 20);
-            if (sel) ic.setColorFilter(RED);
+            if (sel) ic.setColorFilter(Dusk.onAccent(RED));
             else if (ICON == 0xFFFFFFFF) ic.setAlpha(0.7f);
             it.addView(ic, new LinearLayout.LayoutParams((int) (20 * s), (int) (20 * s)));
-            TextView lt = tv(CAT_NAMES[i], 14, sel ? RED : SOFT, sel);
+            TextView lt = tv(CAT_NAMES[i], 15, sel ? Dusk.onAccent(RED) : TEXT, sel);
             lt.setPadding((int) (12 * s), 0, 0, 0);
             it.addView(lt);
             // un poco más bajas desde la 2.42 para que quepan los títulos de los grupos
-            LinearLayout.LayoutParams ilp = new LinearLayout.LayoutParams(-1, (int) (35 * s));
+            LinearLayout.LayoutParams ilp = new LinearLayout.LayoutParams(-1, (int) (38 * s));
             ilp.bottomMargin = (int) (2 * s);
             side.addView(it, ilp);
             if (i == 0) {
@@ -11382,7 +11792,7 @@ public class Main extends Activity {
         };
         sc.setVerticalScrollBarEnabled(false);
         if (vertical) place(panel, sc, 16, 84, 688, boardH - 96);
-        else place(panel, sc, 272, 16, 736, 568);
+        else place(panel, sc, 272, 16, 736 + Math.max(0f, ex), 568);
         settingsScroll = sc; settingsScrollCat = cat; settingsScrollSub = subKey;
         LinearLayout body = new LinearLayout(this);
         body.setOrientation(LinearLayout.VERTICAL);
@@ -11390,7 +11800,7 @@ public class Main extends Activity {
         sc.addView(body, new FrameLayout.LayoutParams(-1, -2));
         if (cat == C_VEHICLE && settingsSub != null) obdHeader(body);
         else {
-        TextView title = tv(CAT_NAMES[cat], 24, TEXT, true);
+        TextView title = tv(CAT_NAMES[cat], 28, TEXT, true);
         title.setPadding((int) (4 * s), 0, 0, (int) (14 * s));
         body.addView(title);
         }
@@ -11422,13 +11832,13 @@ public class Main extends Activity {
             LinearLayout it = new LinearLayout(this);
             it.setGravity(Gravity.CENTER_VERTICAL);
             it.setPadding((int) (14 * s), 0, (int) (16 * s), 0);
-            it.setBackground(round(sel ? RED_DARK : CARD, 16));
+            it.setBackground(round(sel ? RED : CARD, 22));
             ImageView ic = icon(CAT_ICONS[i], 20);
-            if (sel) ic.setColorFilter(RED);
+            if (sel) ic.setColorFilter(Dusk.onAccent(RED));
             else if (ICON == 0xFFFFFFFF) ic.setAlpha(0.7f);
             it.addView(ic, new LinearLayout.LayoutParams((int) (20 * s), (int) (20 * s)));
             if (i > 0) {   // «Volver al inicio» es solo la flecha
-                TextView lt = tv(CAT_NAMES[i], 14, sel ? RED : SOFT, sel);
+                TextView lt = tv(CAT_NAMES[i], 15, sel ? Dusk.onAccent(RED) : TEXT, sel);
                 lt.setPadding((int) (10 * s), 0, 0, 0);
                 it.addView(lt);
             }
@@ -11452,6 +11862,8 @@ public class Main extends Activity {
             }
         };
         hs.setHorizontalScrollBarEnabled(false);
+        hs.setHorizontalFadingEdgeEnabled(true);
+        hs.setFadingEdgeLength((int) (36 * s));
         hs.addView(tabs, new FrameLayout.LayoutParams(-2, -1));
         place(panel, hs, 16, 18, 688, 52);
     }
@@ -11536,7 +11948,7 @@ public class Main extends Activity {
         for (int i = 0; i < opts.length; i++) {
             final int idx = i;
             boolean on = i == sel;
-            TextView o = tv(opts[i], 13, on ? Color.WHITE : SOFT, on);
+            TextView o = tv(opts[i], 13, on ? Dusk.onAccent(RED) : SOFT, on);
             o.setGravity(Gravity.CENTER);
             o.setText(o.getText() + " ");
             o.setEllipsize(null);
@@ -11650,15 +12062,15 @@ public class Main extends Activity {
     }
 
     private LinearLayout section(LinearLayout body, String name) {
-        TextView h2 = tv(I18n.t(name).toUpperCase(I18n.loc), 11, MUTED, true);
-        h2.setPadding((int) (6 * s), (int) (10 * s), 0, (int) (8 * s));
+        TextView h2 = tv(I18n.t(name).toUpperCase(I18n.loc), 12, MUTED, true);
+        h2.setPadding((int) (8 * s), (int) (14 * s), 0, (int) (8 * s));
         body.addView(h2);
         LinearLayout card = new LinearLayout(this);
         card.setOrientation(LinearLayout.VERTICAL);
-        card.setBackground(round(CARD, 16));
-        card.setPadding((int) (18 * s), (int) (4 * s), (int) (18 * s), (int) (4 * s));
+        card.setBackground(round(CARD, 18));
+        card.setPadding((int) (22 * s), (int) (6 * s), (int) (20 * s), (int) (6 * s));
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-1, -2);
-        lp.bottomMargin = (int) (10 * s);
+        lp.bottomMargin = (int) (12 * s);
         body.addView(card, lp);
         return card;
     }
@@ -11671,18 +12083,19 @@ public class Main extends Activity {
         }
         LinearLayout r = new LinearLayout(this);
         r.setGravity(Gravity.CENTER_VERTICAL);
-        r.setPadding(0, (int) (12 * s), 0, (int) (12 * s));
+        r.setPadding(0, (int) (15 * s), 0, (int) (15 * s));
+        r.setMinimumHeight((int) (72 * s));
         LinearLayout col = new LinearLayout(this);
         col.setOrientation(LinearLayout.VERTICAL);
         // separación con el control de la derecha: con letra XL el texto quedaba pegado a los botones (2.19)
         col.setPadding(0, 0, (int) (16 * s), 0);
-        TextView t = tv(title, 15, TEXT, true);
+        TextView t = tv(title, 17, TEXT, true);
         t.setSingleLine(false);
         col.addView(t);
         if (sub != null && sub.length() > 0) {
-            TextView st = tv(sub, 12, MUTED, false);
+            TextView st = tv(sub, 14, SOFT, false);
             st.setSingleLine(false);
-            st.setPadding(0, (int) (3 * s), 0, 0);
+            st.setPadding(0, (int) (4 * s), 0, 0);
             col.addView(st);
         }
         r.addView(col, new LinearLayout.LayoutParams(0, -2, 1f));
@@ -11693,15 +12106,15 @@ public class Main extends Activity {
     private void row(LinearLayout card, String title, String sub, String value, final Runnable onClick) {
         LinearLayout r = rowBase(card, title, sub);
         if (value != null) {
-            TextView v = tv(value, 14, MUTED, false);
+            TextView v = tv(value, 16, SOFT, false);
             v.setGravity(Gravity.RIGHT);
-            v.setPadding((int) (12 * s), 0, (int) (4 * s), 0);
+            v.setPadding((int) (12 * s), 0, (int) (12 * s), 0);
             r.addView(v, new LinearLayout.LayoutParams((int) (220 * s), -2));
         }
         if (onClick != null) {
-            ImageView ch = icon("chevron_right", 20);
-            ch.setAlpha(0.6f);
-            r.addView(ch, new LinearLayout.LayoutParams((int) (20 * s), (int) (20 * s)));
+            ImageView ch = icon("chevron_right", 24);
+            ch.setAlpha(0.7f);
+            r.addView(ch, new LinearLayout.LayoutParams((int) (24 * s), (int) (24 * s)));
             r.setOnClickListener(new View.OnClickListener() { public void onClick(View v) { onClick.run(); } });
         }
     }
@@ -11724,18 +12137,18 @@ public class Main extends Activity {
     private void segmented(LinearLayout card, String title, String sub, String[] opts, int sel, final IntCb cb) {
         LinearLayout r = rowBase(card, title, sub);
         LinearLayout g = new LinearLayout(this);
-        g.setBackground(round(BTN, 18));
-        int p = (int) (3 * s);
+        g.setBackground(round(BTN, 30));
+        int p = (int) (4 * s);
         g.setPadding(p, p, p, p);
         for (int i = 0; i < opts.length; i++) {
             final int idx = i;
-            TextView o = tv(opts[i], 13, i == sel ? Color.WHITE : SOFT, i == sel);
+            TextView o = tv(opts[i], 15, i == sel ? Dusk.onAccent(RED) : TEXT, i == sel);
             o.setGravity(Gravity.CENTER);
             // en Android 11+ la «o» final salía cortada («Clarc»): un espacio al final le da aire a la última letra
             o.setText(o.getText() + " ");
             o.setEllipsize(null);
-            o.setPadding((int) (15 * s), (int) (7 * s), (int) (12 * s), (int) (7 * s));
-            if (i == sel) o.setBackground(round(RED, 15));
+            o.setPadding((int) (18 * s), (int) (11 * s), (int) (15 * s), (int) (11 * s));
+            if (i == sel) o.setBackground(round(RED, 26));
             o.setOnClickListener(new View.OnClickListener() { public void onClick(View v) { cb.on(idx); } });
             g.addView(o);
         }
@@ -11745,17 +12158,17 @@ public class Main extends Activity {
     private void toggle(LinearLayout card, String title, String sub, final boolean on, final IntCb cb) {
         LinearLayout r = rowBase(card, title, sub);
         FrameLayout sw = new FrameLayout(this);
-        sw.setBackground(round(on ? RED : BTN, 14));
+        sw.setBackground(round(on ? RED : BTN, 30));
         View knob = new View(this);
         GradientDrawable k = new GradientDrawable();
         k.setShape(GradientDrawable.OVAL);
-        k.setColor(Color.WHITE);
+        k.setColor(on ? Dusk.onAccent(RED) : SOFT);
         knob.setBackground(k);
-        FrameLayout.LayoutParams klp = new FrameLayout.LayoutParams((int) (22 * s), (int) (22 * s));
+        FrameLayout.LayoutParams klp = new FrameLayout.LayoutParams((int) (28 * s), (int) (28 * s));
         klp.gravity = (on ? Gravity.RIGHT : Gravity.LEFT) | Gravity.CENTER_VERTICAL;
-        klp.leftMargin = klp.rightMargin = (int) (3 * s);
+        klp.leftMargin = klp.rightMargin = (int) (5 * s);
         sw.addView(knob, klp);
-        r.addView(sw, new LinearLayout.LayoutParams((int) (50 * s), (int) (28 * s)));
+        r.addView(sw, new LinearLayout.LayoutParams((int) (62 * s), (int) (38 * s)));
         r.setOnClickListener(new View.OnClickListener() { public void onClick(View v) { cb.on(on ? 0 : 1); } });
     }
 
@@ -11769,6 +12182,13 @@ public class Main extends Activity {
     /** Por qué la opción no cambia nada con el tema puesto (en español, con el nombre del tema), o null si aplica. */
     private String themeOff(String opt) {
         String id = themeId();
+        if (id == null && duskHome) {
+            if ("player_side".equals(opt)) return "El inicio Dusk tiene un lugar fijo para las tarjetas";
+            if ("show_car".equals(opt)) return "El inicio Dusk no tiene tarjeta del vehículo";
+            if ("speedo".equals(opt) || "map_gauge".equals(opt)) return "El inicio Dusk no tiene velocímetro propio";
+            if ("nav_btn".equals(opt)) return "El inicio Dusk no tiene botón de navegación";
+            return null;
+        }
         if (id == null) return null;
         boolean au = Aurora.ID.equals(id), cob = Cobalto.ID.equals(id), fa = Faro.ID.equals(id), cb = Carbono.ID.equals(id),
             cd = Cards.ID.equals(id), ck = Cockpit.ID.equals(id);
@@ -12076,10 +12496,30 @@ public class Main extends Activity {
                     showSettings(settingsCat);
                 }});
         }
+        // «Brillo» del diseño: una barra con el porcentaje (cambia el brillo de esta ventana, no el del sistema)
+        LinearLayout bc = section(body, "Pantalla");
+        LinearLayout br = rowBase(bc, "Brillo", "Se aplica al launcher");
+        final TextView brVal = tv("", 18, TEXT, false);
+        brVal.setGravity(Gravity.RIGHT | Gravity.CENTER_VERTICAL);
+        Dusk.Slider bsl = new Dusk.Slider(this, s, RED, LIGHT ? 0xFFA9A39A : 0xFF494D57, null);
+        float bcur = prefs.getFloat("launcher_bright", 0.7f);
+        bsl.setValue(bcur);
+        brVal.setText(Math.round(bcur * 100) + "%");
+        bsl.setCallback(new Dusk.Slider.Change() { public void on(float v) {
+            brVal.setText(Math.round(v * 100) + "%");
+            prefs.edit().putFloat("launcher_bright", v).apply();
+            try {
+                WindowManager.LayoutParams wp = getWindow().getAttributes();
+                wp.screenBrightness = Math.max(0.05f, v);
+                getWindow().setAttributes(wp);
+            } catch (Throwable ignored) { }
+        }});
+        br.addView(bsl, new LinearLayout.LayoutParams((int) (220 * s), (int) (44 * s)));
+        br.addView(brVal, new LinearLayout.LayoutParams((int) (64 * s), -2));
         LinearLayout a = section(body, "Color de acento");
         LinearLayout r = rowBase(a, "Color", "Botones, anillo del reproductor, ruta y etiquetas");
         LinearLayout dots = new LinearLayout(this);
-        int cur = prefs.getInt("accent", 0xFFFE3211);
+        int cur = prefs.getInt("accent", LIGHT ? Dusk.ACCENT_DAY : Dusk.ACCENT);
         for (int i = 0; i < ACCENT_COLORS.length; i++) {
             final int col = ACCENT_COLORS[i];
             View d = new View(this);
@@ -14498,12 +14938,22 @@ public class Main extends Activity {
         if (drawer != null) return;
         loadApps();
         drawer = new FrameLayout(this);
-        drawer.setBackgroundColor((BG & 0x00FFFFFF) | 0xF5000000);
+        if (duskHome && root.getWidth() > 0) {
+            android.graphics.drawable.BitmapDrawable db = new android.graphics.drawable.BitmapDrawable(getResources(), Dusk.scene(root.getWidth(), root.getHeight(), LIGHT));
+            db.setFilterBitmap(true);
+            drawer.setBackground(db);
+        } else drawer.setBackgroundColor((BG & 0x00FFFFFF) | 0xF5000000);
         drawer.setClickable(true);
 
-        TextView title = tv("Aplicaciones  ·  Android " + android.os.Build.VERSION.RELEASE + " (API " + android.os.Build.VERSION.SDK_INT + ")", 18, TEXT, true);
+        FrameLayout back = circleIcon("arrow_back", 48, 24, BTN);
+        FrameLayout.LayoutParams blp0 = new FrameLayout.LayoutParams((int) (48 * s), (int) (48 * s));
+        blp0.leftMargin = (int) (20 * s);
+        blp0.topMargin = (int) (14 * s);
+        drawer.addView(back, blp0);
+        back.setOnClickListener(new View.OnClickListener() { public void onClick(View v) { closeDrawer(); } });
+        TextView title = tv("Todas las apps", 28, TEXT, true);
         FrameLayout.LayoutParams tlp = new FrameLayout.LayoutParams(-2, -2);
-        tlp.leftMargin = (int) (28 * s);
+        tlp.leftMargin = (int) (82 * s);
         tlp.topMargin = (int) (20 * s);
         drawer.addView(title, tlp);
 
@@ -14518,10 +14968,10 @@ public class Main extends Activity {
         bar.setOrientation(LinearLayout.HORIZONTAL);
         bar.setGravity(Gravity.CENTER_VERTICAL);
         final int oi = Math.max(0, java.util.Arrays.asList(APP_ORDERS).indexOf(prefs.getString("apps_order", "az")));
-        TextView ord = tv(I18n.t("Orden") + ": " + I18n.t(APP_ORDER_NAMES[oi]), 15, SOFT, false);
+        TextView ord = tv(I18n.t("Orden") + ": " + I18n.t(APP_ORDER_NAMES[oi]), 16, TEXT, true);
         ord.setGravity(Gravity.CENTER);
-        ord.setBackground(round(BTN, 18));
-        ord.setPadding((int) (16 * s), (int) (8 * s), (int) (16 * s), (int) (8 * s));
+        ord.setBackground(round(BTN, 22));
+        ord.setPadding((int) (18 * s), (int) (11 * s), (int) (18 * s), (int) (11 * s));
         LinearLayout.LayoutParams olp = new LinearLayout.LayoutParams(-2, -2);
         olp.rightMargin = (int) (10 * s);
         bar.addView(ord, olp);
@@ -14546,8 +14996,8 @@ public class Main extends Activity {
         if (nHidden > 0) {
             TextView hid = tv(I18n.t("Ocultas: " + nHidden), 15, SOFT, false);
             hid.setGravity(Gravity.CENTER);
-            hid.setBackground(round(BTN, 18));
-            hid.setPadding((int) (16 * s), (int) (8 * s), (int) (16 * s), (int) (8 * s));
+            hid.setBackground(round(BTN, 22));
+            hid.setPadding((int) (18 * s), (int) (11 * s), (int) (18 * s), (int) (11 * s));
             LinearLayout.LayoutParams hlp = new LinearLayout.LayoutParams(-2, -2);
             hlp.rightMargin = (int) (10 * s);
             bar.addView(hid, hlp);
@@ -14555,15 +15005,15 @@ public class Main extends Activity {
                 public void onClick(View v) { manageHidden(new Runnable() { public void run() { closeDrawer(); openDrawer(); } }); }
             });
         }
-        TextView close = tv("Cerrar  ✕", 15, SOFT, false);
+        TextView close = tv("Cerrar  ✕", 16, TEXT, true);
         close.setGravity(Gravity.CENTER);
-        close.setBackground(round(BTN, 18));
-        close.setPadding((int) (16 * s), (int) (8 * s), (int) (16 * s), (int) (8 * s));
+        close.setBackground(round(BTN, 22));
+        close.setPadding((int) (18 * s), (int) (11 * s), (int) (18 * s), (int) (11 * s));
         bar.addView(close, new LinearLayout.LayoutParams(-2, -2));
         FrameLayout.LayoutParams clp = new FrameLayout.LayoutParams(-2, -2);
         clp.gravity = Gravity.TOP | Gravity.RIGHT;
-        clp.rightMargin = (int) (24 * s);
-        clp.topMargin = (int) (16 * s);
+        clp.rightMargin = (int) (20 * s);
+        clp.topMargin = (int) (14 * s);
         drawer.addView(bar, clp);
         close.setOnClickListener(new View.OnClickListener() {
             public void onClick(View v) { closeDrawer(); }
@@ -14571,8 +15021,14 @@ public class Main extends Activity {
 
         final PackageManager pm = getPackageManager();
         GridView grid = new GridView(this);
-        grid.setNumColumns(vertical ? 4 : 6);
-        grid.setVerticalSpacing((int) (18 * s));
+        // las celdas llenan el alto: filas = apps / columnas, con un mínimo y un máximo para que no se estiren de más
+        final int cols = vertical ? 3 : 6, rowsN = Math.max(1, (shown.size() + cols - 1) / cols);
+        final int gridH = (int) (root.getHeight() - 76 * s - 14 * s), vsp = (int) (12 * s);
+        final int tileH = Math.max((int) (96 * s), Math.min((int) (230 * s), (gridH - (rowsN - 1) * vsp) / rowsN));
+        grid.setNumColumns(cols);
+        grid.setVerticalSpacing(vsp);
+        grid.setHorizontalSpacing((int) (12 * s));
+        grid.setVerticalScrollBarEnabled(false);
         grid.setSelector(new ColorDrawable(Color.TRANSPARENT));
         grid.setAdapter(new BaseAdapter() {
             public int getCount() { return shown.size(); }
@@ -14588,12 +15044,17 @@ public class Main extends Activity {
                     cell = new LinearLayout(Main.this);
                     cell.setOrientation(LinearLayout.VERTICAL);
                     cell.setGravity(Gravity.CENTER_HORIZONTAL);
-                    cell.setPadding(0, (int) (6 * s), 0, (int) (6 * s));
+                    cell.setGravity(Gravity.CENTER);
+                    cell.setBackground(round(CARD, 22));
+                    cell.setMinimumHeight(tileH);
+                    cell.setPadding((int) (4 * s), (int) (10 * s), (int) (4 * s), (int) (10 * s));
                     im = new ImageView(Main.this);
-                    cell.addView(im, new LinearLayout.LayoutParams((int) (56 * s), (int) (56 * s)));
-                    lb = tv("", 13, SOFT, false);
+                    cell.addView(im, new LinearLayout.LayoutParams((int) (72 * s), (int) (72 * s)));
+                    lb = tv("", 17, TEXT, true);
+                    lb.setSingleLine(false);
+                    lb.setMaxLines(2);
                     lb.setGravity(Gravity.CENTER);
-                    lb.setPadding((int) (4 * s), (int) (8 * s), (int) (4 * s), 0);
+                    lb.setPadding((int) (6 * s), (int) (9 * s), (int) (6 * s), 0);
                     cell.addView(lb, new LinearLayout.LayoutParams(-1, -2));
                     s = keep;
                 } else {
@@ -14669,8 +15130,9 @@ public class Main extends Activity {
         });
         FrameLayout.LayoutParams glp = new FrameLayout.LayoutParams(-1, -1);
         glp.topMargin = (int) (76 * s);
-        glp.leftMargin = (int) (16 * s);
-        glp.rightMargin = (int) (16 * s);
+        glp.leftMargin = (int) (20 * s);
+        glp.rightMargin = (int) (20 * s);
+        glp.bottomMargin = (int) (14 * s);
         drawer.addView(grid, glp);
 
         root.addView(drawer, new FrameLayout.LayoutParams(-1, -1));
@@ -14861,7 +15323,7 @@ public class Main extends Activity {
         String[] opts = {"El mismo en los dos temas", "Uno para cada tema"};
         for (int i = 0; i < 2; i++) {
             final boolean one = i == 0, sel = one == same[0];
-            TextView o = tv(opts[i], 14, sel ? Color.WHITE : SOFT, sel);
+            TextView o = tv(opts[i], 14, sel ? Dusk.onAccent(RED) : SOFT, sel);
             o.setGravity(Gravity.CENTER);
             o.setPadding((int) (10 * s), (int) (9 * s), (int) (10 * s), (int) (9 * s));
             if (sel) o.setBackground(round(RED, 15));
@@ -14889,7 +15351,7 @@ public class Main extends Activity {
             col.setOrientation(LinearLayout.VERTICAL);
             col.setGravity(Gravity.CENTER_HORIZONTAL);
             col.setPadding(0, (int) (14 * s), 0, (int) (12 * s));
-            col.setBackground(round(light ? 0xFFE9ECF1 : 0xFF15171C, 16));   // el fondo de los temas claro y oscuro
+            col.setBackground(round(light ? 0xFFF1EAE3 : 0xFF0E1017, 16));   // el fondo de los temas claro y oscuro
             ImageView iv = new ImageView(this);
             iv.setScaleType(ImageView.ScaleType.FIT_CENTER);
             if (img[t] != null) iv.setImageBitmap(img[t]);

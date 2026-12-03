@@ -2035,3 +2035,17 @@ Debajo del carro, como en Waze. Con el mapa sin conexión sale del archivo .map;
 Mapa en 3D (inclinado) y nombre de la calle	3D (tilted) map and street name
 nombre de la calle desde el mapa sin conexión	street name from the offline map
 nombre de la calle por internet (Photon)	street name online (Photon)
+Teléfono	Phone
+Vídeo	Video
+Elige tu app de vídeo	Choose your video app
+Máx	Max
+Mín	Min
+Humedad	Humidity
+Viento	Wind
+Todas las apps	All apps
+Brillo	Brightness
+Se aplica al launcher	Applies to the launcher
+El inicio Dusk tiene un lugar fijo para las tarjetas	The Dusk home has a fixed place for the cards
+El inicio Dusk no tiene tarjeta del vehículo	The Dusk home has no vehicle card
+El inicio Dusk no tiene velocímetro propio	The Dusk home has no speedometer of its own
+El inicio Dusk no tiene botón de navegación	The Dusk home has no navigation button
