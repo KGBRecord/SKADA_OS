@@ -2045,3 +2045,4 @@ El inicio Dusk tiene un lugar fijo para las tarjetas	Skrin utama Dusk mempunyai 
 El inicio Dusk no tiene tarjeta del vehículo	Skrin utama Dusk tiada kad kenderaan
 El inicio Dusk no tiene velocímetro propio	Skrin utama Dusk tiada meter laju sendiri
 El inicio Dusk no tiene botón de navegación	Skrin utama Dusk tiada butang navigasi
+Volumen	Kelantangan

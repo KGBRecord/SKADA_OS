@@ -2049,3 +2049,4 @@ El inicio Dusk tiene un lugar fijo para las tarjetas	The Dusk home has a fixed p
 El inicio Dusk no tiene tarjeta del vehículo	The Dusk home has no vehicle card
 El inicio Dusk no tiene velocímetro propio	The Dusk home has no speedometer of its own
 El inicio Dusk no tiene botón de navegación	The Dusk home has no navigation button
+Volumen	Volume

@@ -151,6 +151,7 @@ public class Main extends Activity {
     private TextView panelWxTemp, panelWxDesc, panelWxHiLo;
     private FrameLayout settingsView;
     private int settingsCat = -1;
+    private TextView drawerClockTv;
     private TextView timeTv, dateTv, greetTv, speedTv, gpsTv, aaBtnTv, aaSubTv, trackTv, artistTv, carTv, chipTv;
     private NowPlaying nowPlaying;
     private Boolean playingState;
@@ -5611,7 +5612,7 @@ public class Main extends Activity {
 
     private FrameLayout duskCard(float x, float y, float w, float hh) {
         FrameLayout c = new FrameLayout(this);
-        c.setBackground(round(CARD, 22));
+        c.setBackground(roundR(CARD, 22));
         place(board, c, x, y, w, hh);
         return c;
     }
@@ -5736,7 +5737,9 @@ public class Main extends Activity {
         } else {
             float rest = ch - G;
             if (showPlayer) {
-                mh = Math.min(Math.max(290, rest * (shortVertical ? 0.40f : (H0 > 900 ? 0.52f : 0.44f))), rest - 190); mx = M; my = y0; mw = W0 - 2 * M;
+                mh = shortVertical ? Math.min(Math.min(Math.max(250f, rest * 0.40f), rest - 190), Math.max(236f, rest * 0.405f))   // cuadrada: la música ocupa lo del diseño (~247), el clima y los controles el resto
+                    : Math.min(Math.max(290, rest * (H0 > 900 ? 0.52f : 0.44f)), rest - 190);
+                mx = M; my = y0; mw = W0 - 2 * M;
                 dh = qh = rest - mh; dy = qy = y0 + mh + G;
             } else {
                 mw = W0 - 2 * M; mx = M; my = y0; mh = 300;
@@ -5750,8 +5753,9 @@ public class Main extends Activity {
         final float pad = 22, tr = vertical ? 64 : 68;
         float cs = Math.min(vertical ? Math.max(150f, mw * 0.38f) : 164f, mh - pad - tr - 26 - pad);
         cs = Math.max(88, cs);
-        final float blockH = Math.max(cs, 160f);   // alto del bloque carátula + textos + fuentes
-        float ys = Math.max(pad, (mh - (blockH + 22 + tr)) / 2);
+        final boolean shortCard = mh < 300;   // tarjeta baja (cuadrada): carátula, textos y fuentes en el alto de la carátula
+        final float blockH = shortCard ? Math.max(cs, 126f) : Math.max(cs, 160f);   // alto del bloque carátula + textos + fuentes
+        float ys = shortCard ? 16 : Math.max(pad, (mh - (blockH + 22 + tr)) / 2);
         playerArt = new PlayerArt(this, s, asset("ic/music_note.png"));
         playerArt.setTile(INNER);
         place(mc, playerArt, pad, ys, cs, cs);
@@ -5769,7 +5773,7 @@ public class Main extends Activity {
         for (int i = 0; i < cp.length; i++) {
             final String kind = cp[i][2];
             LinearLayout c = duskPill(cp[i][0], cp[i][1], 0, 0, false);
-            c.setBackground(round(BTN, 28));
+            c.setBackground(roundR(BTN, 28));
             c.setOnClickListener(new View.OnClickListener() { public void onClick(View v) {
                 if ("m".equals(kind)) openMusicApp(); else openSlot(0); } });
             LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-2, (int) (56 * s));
@@ -5777,7 +5781,7 @@ public class Main extends Activity {
             chips.addView(c, lp);
         }
         place(mc, chips, tx, ys + blockH - 56, tw, 56);
-        float ty = ys + blockH + 22, gap = 12, sw = (mw - 2 * pad - 2 * gap) / 4;
+        float ty = ys + blockH + (shortCard ? 10 : 22), gap = 12, sw = (mw - 2 * pad - 2 * gap) / 4;
         View prev = circleIcon("skip_previous", sw, 30, BTN), play = circleIcon("play_arrow", 2 * sw, 36, RED), next = circleIcon("skip_next", sw, 30, BTN);
         prev.setBackground(round(BTN, 22)); play.setBackground(round(RED, 22)); next.setBackground(round(BTN, 22));
         place(mc, prev, pad, ty, sw, tr);
@@ -5797,6 +5801,7 @@ public class Main extends Activity {
         final boolean tallCard = vertical && dh > 400;
         duskTall = tallCard;
         final float stepsH = tallCard ? 120f : 84f;
+        final boolean extraLine = false;   // en la tarjeta baja (cuadrada) no cabe: Máx, Mín, humedad y viento se ven al tocar la tarjeta
         if (vertical) em = Math.max(40f, Math.min(em, (dh - stepsH - 8 - 12 - 4 - 48) / 1.15f));
         timeTv = tv("", 1, TEXT, false);
         timeTv.setTextSize(TypedValue.COMPLEX_UNIT_PX, em * s);
@@ -5823,7 +5828,12 @@ public class Main extends Activity {
         duskWxExtra.setSingleLine(false);
         duskWxExtra.setMaxLines(4);
         duskWxExtra.setLineSpacing(0, 1.35f);
-        if (vertical && dh > 240) place(dc, duskWxExtra, 20, 12 + em * 1.15f + 4 + 62, dw - 40, dh - (12 + em * 1.15f + 4 + 62) - stepsH - 12);
+        if (extraLine) {
+            duskWxExtra.setSingleLine(true);
+            duskWxExtra.setLineSpacing(0, 1f);
+            duskWxExtra.setTextSize(TypedValue.COMPLEX_UNIT_PX, 13 * s * FONT);
+            place(dc, duskWxExtra, 20, 12 + em * 1.15f + 4 + 46, dw - 40, 24);
+        } else if (tallCard) place(dc, duskWxExtra, 20, 12 + em * 1.15f + 4 + 62, dw - 40, dh - (12 + em * 1.15f + 4 + 62) - stepsH - 12);
         duskSteps = new LinearLayout(this);
         duskSteps.setGravity(Gravity.CENTER_VERTICAL);
         place(dc, duskSteps, 12, dh - stepsH - 8, dw - 24, stepsH);
@@ -5847,10 +5857,18 @@ public class Main extends Activity {
             final boolean isVol = k == 0;
             float ry = sy + k * rowH;
             View gi = isVol ? new Dusk.Glyph(this, Dusk.Glyph.VOLUME, TEXT) : icon("wb_sunny", 24);
-            place(qc, gi, 20, ry + (rowH - 26) / 2, 26, 26);
-            final TextView val = tv("", 18, TEXT, false);
+            final boolean named = vertical;
+            final TextView val = tv("", named ? 20 : 18, TEXT, named);
             val.setGravity(Gravity.RIGHT | Gravity.CENTER_VERTICAL);
-            place(qc, val, qw - 20 - 54, ry, 54, rowH);
+            if (named) {
+                place(qc, gi, 20, ry + 1, 22, 22);
+                TextView nm = tv(isVol ? "Volumen" : "Brillo", 15, SOFT, false);
+                place(qc, nm, 50, ry + 1, qw - 50 - 84, 22);
+                place(qc, val, qw - 20 - 64, ry - 1, 64, 26);
+            } else {
+                place(qc, gi, 20, ry + (rowH - 26) / 2, 26, 26);
+                place(qc, val, qw - 20 - 54, ry, 54, rowH);
+            }
             Dusk.Slider sl = new Dusk.Slider(this, s, RED, LIGHT ? 0xFFA9A39A : 0xFF494D57, null);
             float cur;
             if (isVol) cur = am.getStreamVolume(AudioManager.STREAM_MUSIC) / (float) vmax;
@@ -5870,13 +5888,14 @@ public class Main extends Activity {
                     }
                 } catch (Throwable ignored) { }
             }});
-            place(qc, sl, 54, ry, qw - 54 - 78, rowH);
+            if (named) place(qc, sl, 14, ry + 24, qw - 28, Math.min(46f, rowH - 24));
+            else place(qc, sl, 54, ry, qw - 54 - 78, rowH);
             if (isVol) duskVol = sl;
         }
 
         // ── barra de abajo: el logo KGB y cinco botones ──
         FrameLayout dock = new FrameLayout(this);
-        dock.setBackground(round(DOCK, 24));
+        dock.setBackground(roundR(DOCK, 24));
         place(board, dock, M, dockY, W0 - 2 * M, dockH);
         float lw = vertical ? 92 : 126, ip = 8;
         FrameLayout logo = new FrameLayout(this);
@@ -5945,9 +5964,10 @@ public class Main extends Activity {
         if (duskWxExtra != null) {
             Weather.Day td = n.today();
             StringBuilder ex = new StringBuilder();
-            if (td != null) ex.append(I18n.t("Máx")).append(' ').append(deg(td.hi)).append("   ").append(I18n.t("Mín")).append(' ').append(deg(td.lo));
-            if (n.humidity >= 0) ex.append("\n").append(I18n.t("Humedad")).append(' ').append(n.humidity).append('%');
-            if (!Double.isNaN(n.wind)) ex.append("\n").append(I18n.t("Viento")).append(' ').append(Math.round(n.wind)).append(' ').append(n.windUnit);
+            String sep = duskTall || !vertical ? "\n" : "  ·  ";
+            if (td != null) ex.append(I18n.t("Máx")).append(' ').append(deg(td.hi)).append(duskTall || !vertical ? "   " : "  ·  ").append(I18n.t("Mín")).append(' ').append(deg(td.lo));
+            if (n.humidity >= 0) ex.append(sep).append(I18n.t("Humedad")).append(' ').append(n.humidity).append('%');
+            if (!Double.isNaN(n.wind)) ex.append(sep).append(I18n.t("Viento")).append(' ').append(Math.round(n.wind)).append(' ').append(n.windUnit);
             duskWxExtra.setText(ex.toString());
         }
         int from = n.hours.size() > 4 ? 1 : 0;
@@ -9685,6 +9705,13 @@ public class Main extends Activity {
         return d;
     }
 
+    /** Superficie del diseño Dusk: relleno plano y un borde de 1 px (el «rule» del diseño); en otros temas, igual que round(). */
+    private GradientDrawable roundR(int color, float r) {
+        GradientDrawable d = round(color, r);
+        if (duskHome) d.setStroke(Math.max(1, (int) s), LIGHT ? 0xFFD8D3CD : 0xFF383D4A);
+        return d;
+    }
+
     private void place(ViewGroup parent, View v, float x, float y, float w, float hh) {
         FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams((int) (w * s), (int) (hh * s));
         lp.gravity = Gravity.TOP | Gravity.LEFT;
@@ -9750,7 +9777,15 @@ public class Main extends Activity {
 
     // ───────────────────────── reloj, GPS, audio ─────────────────────────
 
+    private void updateDrawerClock() {
+        if (drawerClockTv == null || drawer == null) return;
+        String fmt = prefs.getString("clock", "auto");
+        boolean h24 = "24".equals(fmt) || ("auto".equals(fmt) && android.text.format.DateFormat.is24HourFormat(this));
+        drawerClockTv.setText(I18n.sdf(h24 ? "HH:mm" : "h:mm a").format(new Date()));
+    }
+
     private void updateClock() {
+        updateDrawerClock();
         updateIdleClock();
         if (timeTv == null) return;
         Date now = new Date();
@@ -11723,7 +11758,7 @@ public class Main extends Activity {
         side.setPadding((int) (10 * s), (int) (12 * s), (int) (10 * s), (int) (28 * s));
         android.widget.ScrollView sideSc = new android.widget.ScrollView(this);
         sideSc.setVerticalScrollBarEnabled(false);
-        sideSc.setBackground(round(CARD, 24));
+        sideSc.setBackground(roundR(CARD, 24));
         sideSc.addView(side, new FrameLayout.LayoutParams(-1, -2));
         place(panel, sideSc, 16, 16, 240, 568);
         LinearLayout brand = new LinearLayout(this);
@@ -11832,7 +11867,7 @@ public class Main extends Activity {
             LinearLayout it = new LinearLayout(this);
             it.setGravity(Gravity.CENTER_VERTICAL);
             it.setPadding((int) (14 * s), 0, (int) (16 * s), 0);
-            it.setBackground(round(sel ? RED : CARD, 22));
+            it.setBackground(sel ? round(RED, 22) : roundR(CARD, 22));
             ImageView ic = icon(CAT_ICONS[i], 20);
             if (sel) ic.setColorFilter(Dusk.onAccent(RED));
             else if (ICON == 0xFFFFFFFF) ic.setAlpha(0.7f);
@@ -12067,7 +12102,7 @@ public class Main extends Activity {
         body.addView(h2);
         LinearLayout card = new LinearLayout(this);
         card.setOrientation(LinearLayout.VERTICAL);
-        card.setBackground(round(CARD, 18));
+        card.setBackground(roundR(CARD, 18));
         card.setPadding((int) (22 * s), (int) (6 * s), (int) (20 * s), (int) (6 * s));
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-1, -2);
         lp.bottomMargin = (int) (12 * s);
@@ -14945,16 +14980,47 @@ public class Main extends Activity {
         } else drawer.setBackgroundColor((BG & 0x00FFFFFF) | 0xF5000000);
         drawer.setClickable(true);
 
+        // Dusk: la barra de arriba del diseño (logo KGB, nombre, hora y Wi-Fi) y, debajo, la fila de la lista
+        final float barH = duskHome ? 54 : 0;
+        drawerClockTv = null;
+        if (duskHome) {
+            LinearLayout brandRow = new LinearLayout(this);
+            brandRow.setGravity(Gravity.CENTER_VERTICAL);
+            Dusk.Glyph kmark = new Dusk.Glyph(this, Dusk.Glyph.LOGO, 0xFFDB0310);
+            brandRow.addView(kmark, new LinearLayout.LayoutParams((int) (28 * s), (int) (26 * s)));
+            TextView bn = tv("SKADA OS", 22, TEXT, true);
+            if (SDK >= 21) bn.setLetterSpacing(0.02f);
+            bn.setPadding((int) (10 * s), 0, 0, 0);
+            brandRow.addView(bn);
+            FrameLayout.LayoutParams brlp = new FrameLayout.LayoutParams(-2, (int) (36 * s));
+            brlp.leftMargin = (int) (20 * s);
+            brlp.topMargin = (int) (9 * s);
+            drawer.addView(brandRow, brlp);
+            LinearLayout sr = new LinearLayout(this);
+            sr.setGravity(Gravity.RIGHT | Gravity.CENTER_VERTICAL);
+            drawerClockTv = tv("", 20, TEXT, true);
+            drawerClockTv.setPadding(0, 0, (int) (16 * s), 0);
+            sr.addView(drawerClockTv);
+            ImageView wf = icon("wifi", 22);
+            sr.addView(wf, new LinearLayout.LayoutParams((int) (24 * s), (int) (24 * s)));
+            FrameLayout.LayoutParams srlp = new FrameLayout.LayoutParams(-2, (int) (36 * s));
+            srlp.gravity = Gravity.TOP | Gravity.RIGHT;
+            srlp.rightMargin = (int) (20 * s);
+            srlp.topMargin = (int) (9 * s);
+            drawer.addView(sr, srlp);
+            updateDrawerClock();
+        }
+
         FrameLayout back = circleIcon("arrow_back", 48, 24, BTN);
         FrameLayout.LayoutParams blp0 = new FrameLayout.LayoutParams((int) (48 * s), (int) (48 * s));
         blp0.leftMargin = (int) (20 * s);
-        blp0.topMargin = (int) (14 * s);
+        blp0.topMargin = (int) ((14 + barH) * s);
         drawer.addView(back, blp0);
         back.setOnClickListener(new View.OnClickListener() { public void onClick(View v) { closeDrawer(); } });
         TextView title = tv("Todas las apps", 28, TEXT, true);
         FrameLayout.LayoutParams tlp = new FrameLayout.LayoutParams(-2, -2);
         tlp.leftMargin = (int) (82 * s);
-        tlp.topMargin = (int) (20 * s);
+        tlp.topMargin = (int) ((20 + barH) * s);
         drawer.addView(title, tlp);
 
         // Apps ocultas (issue #6): no se muestran aquí, pero siguen instaladas y se pueden elegir para los botones.
@@ -14970,7 +15036,7 @@ public class Main extends Activity {
         final int oi = Math.max(0, java.util.Arrays.asList(APP_ORDERS).indexOf(prefs.getString("apps_order", "az")));
         TextView ord = tv(I18n.t("Orden") + ": " + I18n.t(APP_ORDER_NAMES[oi]), 16, TEXT, true);
         ord.setGravity(Gravity.CENTER);
-        ord.setBackground(round(BTN, 22));
+        ord.setBackground(roundR(BTN, 22));
         ord.setPadding((int) (18 * s), (int) (11 * s), (int) (18 * s), (int) (11 * s));
         LinearLayout.LayoutParams olp = new LinearLayout.LayoutParams(-2, -2);
         olp.rightMargin = (int) (10 * s);
@@ -14996,7 +15062,7 @@ public class Main extends Activity {
         if (nHidden > 0) {
             TextView hid = tv(I18n.t("Ocultas: " + nHidden), 15, SOFT, false);
             hid.setGravity(Gravity.CENTER);
-            hid.setBackground(round(BTN, 22));
+            hid.setBackground(roundR(BTN, 22));
             hid.setPadding((int) (18 * s), (int) (11 * s), (int) (18 * s), (int) (11 * s));
             LinearLayout.LayoutParams hlp = new LinearLayout.LayoutParams(-2, -2);
             hlp.rightMargin = (int) (10 * s);
@@ -15007,13 +15073,13 @@ public class Main extends Activity {
         }
         TextView close = tv("Cerrar  ✕", 16, TEXT, true);
         close.setGravity(Gravity.CENTER);
-        close.setBackground(round(BTN, 22));
+        close.setBackground(roundR(BTN, 22));
         close.setPadding((int) (18 * s), (int) (11 * s), (int) (18 * s), (int) (11 * s));
         bar.addView(close, new LinearLayout.LayoutParams(-2, -2));
         FrameLayout.LayoutParams clp = new FrameLayout.LayoutParams(-2, -2);
         clp.gravity = Gravity.TOP | Gravity.RIGHT;
         clp.rightMargin = (int) (20 * s);
-        clp.topMargin = (int) (14 * s);
+        clp.topMargin = (int) ((14 + barH) * s);
         drawer.addView(bar, clp);
         close.setOnClickListener(new View.OnClickListener() {
             public void onClick(View v) { closeDrawer(); }
@@ -15022,8 +15088,9 @@ public class Main extends Activity {
         final PackageManager pm = getPackageManager();
         GridView grid = new GridView(this);
         // las celdas llenan el alto: filas = apps / columnas, con un mínimo y un máximo para que no se estiren de más
-        final int cols = vertical ? 3 : 6, rowsN = Math.max(1, (shown.size() + cols - 1) / cols);
-        final int gridH = (int) (root.getHeight() - 76 * s - 14 * s), vsp = (int) (12 * s);
+        final boolean sqScreen = vertical && Math.abs(root.getWidth() - root.getHeight()) < 0.2f * root.getWidth();
+        final int cols = vertical ? (sqScreen ? 4 : 3) : 6, rowsN = Math.max(1, (shown.size() + cols - 1) / cols);
+        final int gridH = (int) (root.getHeight() - (76 + barH) * s - 14 * s), vsp = (int) (12 * s);
         final int tileH = Math.max((int) (96 * s), Math.min((int) (230 * s), (gridH - (rowsN - 1) * vsp) / rowsN));
         grid.setNumColumns(cols);
         grid.setVerticalSpacing(vsp);
@@ -15045,7 +15112,7 @@ public class Main extends Activity {
                     cell.setOrientation(LinearLayout.VERTICAL);
                     cell.setGravity(Gravity.CENTER_HORIZONTAL);
                     cell.setGravity(Gravity.CENTER);
-                    cell.setBackground(round(CARD, 22));
+                    cell.setBackground(roundR(CARD, 22));
                     cell.setMinimumHeight(tileH);
                     cell.setPadding((int) (4 * s), (int) (10 * s), (int) (4 * s), (int) (10 * s));
                     im = new ImageView(Main.this);
@@ -15129,7 +15196,7 @@ public class Main extends Activity {
             }
         });
         FrameLayout.LayoutParams glp = new FrameLayout.LayoutParams(-1, -1);
-        glp.topMargin = (int) (76 * s);
+        glp.topMargin = (int) ((76 + barH) * s);
         glp.leftMargin = (int) (20 * s);
         glp.rightMargin = (int) (20 * s);
         glp.bottomMargin = (int) (14 * s);
@@ -15259,6 +15326,7 @@ public class Main extends Activity {
         if (drawer != null) {
             root.removeView(drawer);
             drawer = null;
+            drawerClockTv = null;
         }
     }
 

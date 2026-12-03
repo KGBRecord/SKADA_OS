@@ -2045,3 +2045,4 @@ El inicio Dusk tiene un lugar fijo para las tarjetas	Dusk 主屏的卡片位置�
 El inicio Dusk no tiene tarjeta del vehículo	Dusk 主屏没有车辆卡片
 El inicio Dusk no tiene velocímetro propio	Dusk 主屏没有自己的速度表
 El inicio Dusk no tiene botón de navegación	Dusk 主屏没有导航按钮
+Volumen	音量

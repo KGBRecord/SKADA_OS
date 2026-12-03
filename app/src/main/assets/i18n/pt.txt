@@ -2048,3 +2048,4 @@ El inicio Dusk tiene un lugar fijo para las tarjetas	O início Dusk tem um lugar
 El inicio Dusk no tiene tarjeta del vehículo	O início Dusk não tem cartão do veículo
 El inicio Dusk no tiene velocímetro propio	O início Dusk não tem velocímetro próprio
 El inicio Dusk no tiene botón de navegación	O início Dusk não tem botão de navegação
+Volumen	Volume
