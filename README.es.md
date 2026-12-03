@@ -3,16 +3,11 @@
 
   IMÁGENES POR PONER: busca "TODO-IMG". Guarda los archivos en .github/readme/ (no en docs/, que es historia del upstream)
   y cambia cada marcador por el archivo real. Mantén README.md en paralelo.
-    TODO-IMG banner      1280x640   banner de SKADA OS (el de fastlane/ sigue siendo el de StradaOS)
-    TODO-IMG home-night  1600x900   Inicio, noche
-    TODO-IMG home-day    1600x900   Inicio, día
-    TODO-IMG apps        1600x900   Todas las apps
-    TODO-IMG settings    1600x900   Ajustes
     TODO-IMG boot        gif/webm   Animación de arranque con la marca roja de KGB Record
 -->
 
 <p align="center">
-  <!-- TODO-IMG banner: <img src=".github/readme/banner.png" alt="SKADA OS" width="720"> -->
+  <img src=".github/readme/banner.png" alt="SKADA OS" width="720">
 </p>
 
 <h1 align="center">SKADA OS</h1>
@@ -36,25 +31,23 @@
 
 | Punto | Ahora |
 |---|---|
-| Etapa | **Pre-alfa.** Fork de [StradaOS](https://github.com/lordnordic-debug/StradaOS) 2.43.0, con otro nombre. El aspecto nuevo aún no está en la app. |
+| Etapa | **Pre-alfa.** Fork de [StradaOS](https://github.com/lordnordic-debug/StradaOS) 2.43.0, con otro nombre. El aspecto Dusk ya está en la app; solo se ha probado en un emulador. |
 | Versiones | Ninguna. Una compilación de prueba: el pre-release [`prueba`](https://github.com/KGBRecord/SKADA_OS/releases/tag/prueba). |
-| Probado en | Nada todavía. Los mantenedores no han usado ni una pantalla de coche ni un emulador. |
+| Probado en | Un emulador de Android 11 a 1024x600, 600x1024, 800x800 y 1920x720. Ninguna pantalla de coche ni un equipo con Android 4.1. |
 | CI | Apagada por ahora. |
 | Sitio web | Ninguno. `site/` es solo código fuente. |
 
 ## Vista previa
 
-<!-- TODO-IMG: cambia este bloque por las capturas reales -->
-
 | Inicio, noche | Inicio, día |
 |---|---|
-| _captura pendiente_ | _captura pendiente_ |
+| ![Inicio, noche](.github/readme/home-night.png) | ![Inicio, día](.github/readme/home-day.png) |
 
 | Todas las apps | Ajustes |
 |---|---|
-| _captura pendiente_ | _captura pendiente_ |
+| ![Todas las apps](.github/readme/apps.png) | ![Ajustes](.github/readme/settings.png) |
 
-El diseño objetivo es plano y mate, redondeado, sin cristal. Existe como maqueta HTML y no se ha pasado al código Android. Ver [Hoja de ruta](#hoja-de-ruta).
+Las capturas son de un emulador de Android 11 a 1600x900, no de un coche. El aspecto es plano y mate, redondeado, sin cristal. La maqueta HTML se mantiene al día con la app. Los huecos conocidos están en la [Hoja de ruta](#hoja-de-ruta).
 
 ## Qué trae
 
@@ -86,8 +79,9 @@ Reportado por upstream para StradaOS 2.43 (no para SKADA OS): Android 4.2 en un 
 
 - [x] Fork de StradaOS, renombrado a SKADA OS, paquete nuevo `cloud.kgb_record.skada`
 - [x] La compilación debug funciona (JDK 21)
-- [ ] Aprobar el diseño nuevo (redondeado, plano, mate; noche y día; horizontal, vertical, cuadrado)
-- [ ] Pasar el diseño y la animación de arranque con la marca roja de KGB Record al código Java
+- [x] Pasar el diseño Dusk al código Java: inicio, todas las apps y ajustes, con el logo KGB
+- [ ] Pasar la animación de arranque con la marca roja de KGB Record al código Java
+- [ ] Cerrar los huecos de diseño: espacio vacío en la tarjeta del clima en vertical, la tarjeta de música y la barra en pantallas anchas
 - [ ] Ejecutarlo en una pantalla de coche real
 - [ ] Volver a encender la CI y publicar una versión firmada
 
